@@ -1,0 +1,9191 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+
+struct Dictionary_2_t7E2B528AFC59C90DE8916832B84A9936D8967195;
+struct Dictionary_2_tD77528C78AECDC8F6DF50F36B79092A52A270629;
+struct Dictionary_2_t29FB78C9E5DF443E2A5880E4E9B7C86E516670E0;
+struct List_1_t491347B1404617671B39DA9325642B0DB8748CB3;
+struct List_1_tD6F1685FEE5A196B3002ACC649A1DF5C65162268;
+struct List_1_t437B6C3879E969156A381BDC3C459CF809D39DDF;
+struct List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E;
+struct List_1_t4225839FAF98FA4E886FF2A1469F9292D739E255;
+struct TypeConverter_2_tAE28C9DC4E06429315D1A83FCC55E3E160492012;
+struct TypeConverter_2_t1B59A5BABF7C3B3EF7FA0AE08F9950AE18B9EB83;
+struct TypeConverter_2_t8FAD6A32E75883F61BABC21A599388AF500A4082;
+struct TypeConverter_2_tED9C5831F75D025BD9C2330C7F5B27F792700229;
+struct TypeConverter_2_tE5AE35A41E59BEA91C40FA98E9F542862F75ACC2;
+struct TypeConverter_2_t18376EDF934BC863388B3302EEE73F5C17AA67BF;
+struct TypeConverter_2_t3D5D0AB9394DF6778218A585BE5177D4C799D826;
+struct TypeConverter_2_t618832D9DAF00458C678B8055F85359BAEB2F8D9;
+struct TypeConverter_2_tD7B477AF950AC1E48607069F3F32F1AA3FEBCE67;
+struct TypeConverter_2_t87EA3C53D340B6BAF09A7C442013EBE6EE62CD07;
+struct TypeConverter_2_tB3C4FD64461BE5C9050F1B8672F8EC0B27F019CA;
+struct TypeConverter_2_tF7C4641600DCF7D220095E745F15CFA21A341125;
+struct TypeConverter_2_t6B56B19BC8E3FEA03615DE9DBDDFD15C70F26AA9;
+struct TypeConverter_2_t064C076E89B3359C39368F7271C74B0E49E9DCC9;
+struct TypeConverter_2_t0571FBA998EE8B3FBD133E8A0FB3D40F57BBD0F5;
+struct TypeConverter_2_t742CC618E624E31CA7A8FD70C91F006D802FBC24;
+struct TypeConverter_2_tAA85D32082714E603A255FE073B8CA82FC56BFF0;
+struct TypeConverter_2_t8F29290D2A6CFB395DB63768D22605F698AD7E46;
+struct TypeConverter_2_t5CB3B34F4F836B5C4CD854EE58E2CA7C6619C924;
+struct TypeConverter_2_t0C200E23A5B14FA27C5841D3AB68D78EF77CB41C;
+struct TypeConverter_2_t0075B67DA1965E69C41D3617B74FE4C82C99203D;
+struct TypeConverter_2_t2965EE3B856504C174DEA32430767E7392B2085A;
+struct TypeConverter_2_tCCD2D39AC783BAE3AC2911E371609EE698D2C1EA;
+struct TypeConverter_2_tE117A0DE517C12EE0C76ADC79A33B4AA0DEEC6DA;
+struct TypeConverter_2_t07831B6B81315F35B8BDE616233094A222E1E171;
+struct TypeConverter_2_t4D40B44008F2D7EC2CE99B305850C3406BD2BE3C;
+struct TypeConverter_2_t62065A76D738D68F3C6C64188686E5C309CE0941;
+struct TypeConverter_2_tBDFB93612499933EFB8092DD838C89CF07DA5F24;
+struct TypeConverter_2_t4FEEFD89BD6CD2054D4C0C4CDA3D6216EC167426;
+struct TypeConverter_2_t0DF8D6A73D7031DB0FC57FCFD671F2FFAC92C1CE;
+struct TypeConverter_2_tB91ECCC66BB0818F85546515B79CF3A702BA53D0;
+struct TypeConverter_2_t5817B9B2528DC3A6C0868908397938A77DC9F431;
+struct TypeConverter_2_tB233B7255DD5EA135E9D5A37072C98F8C7CC25B8;
+struct TypeConverter_2_t246E25AD703C2F21816C791880926DBB16FC196E;
+struct TypeConverter_2_t07C660EC42A372447B6B878D334115EB0C5C9BF3;
+struct TypeConverter_2_t7C4A929D01C295C18E2222C94C9320F450324032;
+struct TypeConverter_2_tADF6A4836725C633BBFA22370870557530E95D1E;
+struct TypeConverter_2_t28A2AFB9492DC656E6C0D6B8D2B102BE228D31D9;
+struct TypeConverter_2_t750F5D145399464DA900F3267F740186CE84C39F;
+struct TypeConverter_2_t8F0A6DE9D980D10EC8B484442BC7F0A28305893F;
+struct TypeConverter_2_t5B0DFF56BC7D989518709E3EEE791C1CE7204689;
+struct TypeConverter_2_t824A116593679BF2D74AE5D1C228556618917EB5;
+struct TypeConverter_2_tF654CA7C25E5FF8033A406AC119158CD784F5F9C;
+struct TypeConverter_2_t92FDFBA20940A3EFD0B7629579F510B0393683D6;
+struct TypeConverter_2_t928497CB1DDBDF5783515B43158AA49EFD7E9287;
+struct TypeConverter_2_tB037E076EA5119513D7191A840C9EC7B6633A636;
+struct TypeConverter_2_t1E887E3C6B96287B7514F8830FB4BC8DEBAF674C;
+struct TypeConverter_2_t4A0146DF9473AB53125952FDEDF3E70C8AE25197;
+struct TypeConverter_2_t1BAB5ACB399E7310BA9F79696DC6E60A0048000E;
+struct TypeConverter_2_tC880EE55B1C8F76FB9ED54B692744B537991F562;
+struct TypeConverter_2_tDCA48907C75FE9C8E88A4C5D2CB9272BC391165F;
+struct TypeConverter_2_t76CF1FEA14E648E0609EC53D6E8290F576E1C93F;
+struct TypeConverter_2_t878C06D4DEC1EE169A9A81F32C0F9EBFAE4D101F;
+struct TypeConverter_2_tCE19234528CFBF3FDB82A52B7F2A4E1BEC812078;
+struct BackgroundGradientStopU5BU5D_t6339A40C381C3D548B1A21B0B3567BE7012E08BE;
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+struct TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB;
+struct Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235;
+struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3;
+struct Delegate_t;
+struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
+struct FilterFunctionDefinition_tFE41DB19FFB74F4D2B54BF44D1D2051B57FC82F2;
+struct Font_tC95270EA3198038970422D78B74A7F2E218A96B6;
+struct FontAsset_t61A6446D934E582651044E33D250EA8D306AB958;
+struct Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3;
+struct MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553;
+struct MethodInfo_t;
+struct RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27;
+struct Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99;
+struct String_t;
+struct Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4;
+struct Type_t;
+struct VectorImage_t7BD8CE948377FFE95FCA0C48014ACDFC13B8F8FC;
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+
+IL2CPP_EXTERN_C RuntimeClass* Type_t_il2cpp_TypeInfo_var;
+struct BackgroundGradientStop_t5A10D57DC52EF30D0D52722B8CA0E53DD409229C_marshaled_com;
+struct BackgroundGradientStop_t5A10D57DC52EF30D0D52722B8CA0E53DD409229C_marshaled_pinvoke;
+struct Delegate_t_marshaled_com;
+struct Delegate_t_marshaled_pinvoke;
+
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct MemberInfo_t  : public RuntimeObject
+{
+};
+struct TypeConversion_tC95A24AF93E22908A5717FBF24E5089C963863E9  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct AnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175 
+{
+	float ___m_Value;
+};
+#pragma pack(push, tp, 1)
+struct BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					uint8_t* ___m_Ptr;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					uint8_t* ___m_Ptr_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					int64_t ___m_Align8Union;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					int64_t ___m_Align8Union_forAlignmentOnly;
+				};
+			};
+		};
+		uint8_t BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998__padding[8];
+	};
+};
+#pragma pack(pop, tp)
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3 
+{
+	uint8_t ___m_value;
+};
+struct Char_t521A6F19B456D956AF452D926C32709DC03D6B17 
+{
+	Il2CppChar ___m_value;
+};
+struct Color_tD001788D726C3A7F1379BEED0260B9591F440C1F 
+{
+	float ___r;
+	float ___g;
+	float ___b;
+	float ___a;
+};
+struct ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426 
+{
+	Dictionary_2_tD77528C78AECDC8F6DF50F36B79092A52A270629* ___m_Converters;
+	Dictionary_2_t7E2B528AFC59C90DE8916832B84A9936D8967195* ___m_LazyConverters;
+};
+struct ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426_marshaled_pinvoke
+{
+	Dictionary_2_tD77528C78AECDC8F6DF50F36B79092A52A270629* ___m_Converters;
+	Dictionary_2_t7E2B528AFC59C90DE8916832B84A9936D8967195* ___m_LazyConverters;
+};
+struct ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426_marshaled_com
+{
+	Dictionary_2_tD77528C78AECDC8F6DF50F36B79092A52A270629* ___m_Converters;
+	Dictionary_2_t7E2B528AFC59C90DE8916832B84A9936D8967195* ___m_LazyConverters;
+};
+struct DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D 
+{
+	uint64_t ____dateData;
+};
+struct Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F 
+{
+	double ___m_value;
+};
+struct Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD 
+{
+	union
+	{
+		struct
+		{
+			uint64_t ___m_RawData;
+		};
+		uint8_t Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD__padding[8];
+	};
+};
+struct EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 
+{
+	union
+	{
+		struct
+		{
+			uint64_t ___m_rawData;
+		};
+		uint8_t EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8__padding[8];
+	};
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+struct FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C 
+{
+	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* ___m_Font;
+	FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* ___m_FontAsset;
+};
+struct FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_marshaled_pinvoke
+{
+	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* ___m_Font;
+	FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* ___m_FontAsset;
+};
+struct FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_marshaled_com
+{
+	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* ___m_Font;
+	FontAsset_t61A6446D934E582651044E33D250EA8D306AB958* ___m_FontAsset;
+};
+struct GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A 
+{
+	int32_t ___m_Value;
+};
+struct Guid_t 
+{
+	int32_t ____a;
+	int16_t ____b;
+	int16_t ____c;
+	uint8_t ____d;
+	uint8_t ____e;
+	uint8_t ____f;
+	uint8_t ____g;
+	uint8_t ____h;
+	uint8_t ____i;
+	uint8_t ____j;
+	uint8_t ____k;
+};
+struct Int16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175 
+{
+	int16_t ___m_value;
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3 
+{
+	int64_t ___m_value;
+};
+struct IntPtr_t 
+{
+	void* ___m_value;
+};
+struct MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD 
+{
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___m_Material;
+	List_1_t491347B1404617671B39DA9325642B0DB8748CB3* ___propertyValues;
+};
+struct MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD_marshaled_pinvoke
+{
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___m_Material;
+	List_1_t491347B1404617671B39DA9325642B0DB8748CB3* ___propertyValues;
+};
+struct MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD_marshaled_com
+{
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___m_Material;
+	List_1_t491347B1404617671B39DA9325642B0DB8748CB3* ___propertyValues;
+};
+struct Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3 
+{
+	float ___m_Value;
+};
+struct SByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5 
+{
+	int8_t ___m_value;
+};
+struct Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C 
+{
+	float ___m_value;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 
+{
+	float ___x;
+	float ___y;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+};
+struct AngleUnit_tBF6F2F35C63DB0F3F4AD8C279B515D1FED86B59F 
+{
+	int32_t ___value__;
+};
+struct BackgroundGradientShape_t3655FCE1F355D95461D404C8739C42497C3102B8 
+{
+	int32_t ___value__;
+};
+struct BackgroundGradientSize_tD710D736A0BB158B7C7A18AE65BC2FD568E055D9 
+{
+	int32_t ___value__;
+};
+struct BackgroundPositionKeyword_tE680A05B983D256AADC8E2CF1CA169D004B8641B 
+{
+	int32_t ___value__;
+};
+struct BackgroundSizeType_tD194B20FF5086D494ABF8D799124D2FC4FFCC674 
+{
+	int32_t ___value__;
+};
+struct BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60 
+{
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___offset;
+	float ___blurRadius;
+	float ___spreadRadius;
+	bool ___inset;
+};
+struct BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60_marshaled_pinvoke
+{
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___offset;
+	float ___blurRadius;
+	float ___spreadRadius;
+	int32_t ___inset;
+};
+struct BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60_marshaled_com
+{
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___offset;
+	float ___blurRadius;
+	float ___spreadRadius;
+	int32_t ___inset;
+};
+struct Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82 
+{
+	union
+	{
+		struct
+		{
+			EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___m_Texture;
+			int32_t ___m_DefaultCursorId;
+			int32_t _____dummy;
+			Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_Hotspot;
+		};
+		uint8_t Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82__padding[24];
+	};
+};
+struct Delegate_t  : public RuntimeObject
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	RuntimeObject* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	bool ___method_is_virtual;
+};
+struct Delegate_t_marshaled_pinvoke
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Delegate_t_marshaled_com
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct EasingMode_tEF87477B9B9EB2524525550AE5ABEBC00FC7B0DF 
+{
+	int32_t ___value__;
+};
+struct FilterFunctionType_tF29290365A61009BE6F2EF6C6C6218E72CB9F64A 
+{
+	int32_t ___value__;
+};
+struct FilterParameterType_t7250262A78079140235AAFF6F4FA3CCB2F99E390 
+{
+	int32_t ___value__;
+};
+struct GradientType_tF6700196CF15D686C2CFC54BDDE6EF4B4B325F22 
+{
+	int32_t ___value__;
+};
+struct LayoutUnit_tF18EC17FE8588A01C72784546410EA0D9B1D2F22 
+{
+	int32_t ___value__;
+};
+struct Repeat_tC0330B75B12D24B063BA5151AF3BB73B85D8B840 
+{
+	int32_t ___value__;
+};
+struct RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B 
+{
+	intptr_t ___value;
+};
+struct Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Scale;
+	bool ___m_IsNone;
+};
+struct Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7_marshaled_pinvoke
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Scale;
+	int32_t ___m_IsNone;
+};
+struct Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7_marshaled_com
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Scale;
+	int32_t ___m_IsNone;
+};
+struct StyleKeyword_t2812E72266C15CBA8927586972DC2FD27B10E705 
+{
+	int32_t ___value__;
+};
+struct StylePropertyId_tA3B8A5213F5BA43F9C5443B27B165D744713BE69 
+{
+	int32_t ___value__;
+};
+struct Unit_t21DCD5C095F7DC1A0B9A47CAF8CAD3E7776CD3DB 
+{
+	int32_t ___value__;
+};
+struct Unit_tAE6456027618FB5F9E5CCB6E5C209250AC5695CC 
+{
+	int32_t ___value__;
+};
+struct StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C 
+{
+	int32_t ___m_Keyword;
+	List_1_tD6F1685FEE5A196B3002ACC649A1DF5C65162268* ___m_Value;
+};
+struct StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4 
+{
+	int32_t ___m_Keyword;
+	List_1_t437B6C3879E969156A381BDC3C459CF809D39DDF* ___m_Value;
+};
+struct StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229 
+{
+	int32_t ___m_Keyword;
+	List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* ___m_Value;
+};
+struct StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877 
+{
+	int32_t ___m_Keyword;
+	List_1_t4225839FAF98FA4E886FF2A1469F9292D739E255* ___m_Value;
+};
+struct Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC 
+{
+	float ___m_Value;
+	int32_t ___m_Unit;
+};
+struct BackgroundGradient_tEE05918F3C2F02C23251D32E739FDCF65EDBD6B6 
+{
+	int32_t ___m_Type;
+	float ___m_Angle;
+	int32_t ___m_AngleUnit;
+	BackgroundGradientStopU5BU5D_t6339A40C381C3D548B1A21B0B3567BE7012E08BE* ___m_Stops;
+	int32_t ___m_Shape;
+	int32_t ___m_Size;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_Position;
+};
+struct BackgroundGradient_tEE05918F3C2F02C23251D32E739FDCF65EDBD6B6_marshaled_pinvoke
+{
+	int32_t ___m_Type;
+	float ___m_Angle;
+	int32_t ___m_AngleUnit;
+	BackgroundGradientStop_t5A10D57DC52EF30D0D52722B8CA0E53DD409229C_marshaled_pinvoke* ___m_Stops;
+	int32_t ___m_Shape;
+	int32_t ___m_Size;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_Position;
+};
+struct BackgroundGradient_tEE05918F3C2F02C23251D32E739FDCF65EDBD6B6_marshaled_com
+{
+	int32_t ___m_Type;
+	float ___m_Angle;
+	int32_t ___m_AngleUnit;
+	BackgroundGradientStop_t5A10D57DC52EF30D0D52722B8CA0E53DD409229C_marshaled_com* ___m_Stops;
+	int32_t ___m_Shape;
+	int32_t ___m_Size;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_Position;
+};
+struct BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F 
+{
+	int32_t ___x;
+	int32_t ___y;
+};
+struct EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4 
+{
+	int32_t ___m_Mode;
+};
+struct FilterParameter_tC6BAE67835BA35634A769B28BF35314AF42BE060 
+{
+	int32_t ___m_Type;
+	float ___m_FloatValue;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_ColorValue;
+	int32_t ___m_Unit;
+};
+struct Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 
+{
+	float ___m_Value;
+	int32_t ___m_Unit;
+};
+struct MulticastDelegate_t  : public Delegate_t
+{
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* ___delegates;
+};
+struct MulticastDelegate_t_marshaled_pinvoke : public Delegate_t_marshaled_pinvoke
+{
+	Delegate_t_marshaled_pinvoke** ___delegates;
+};
+struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
+{
+	Delegate_t_marshaled_com** ___delegates;
+};
+struct StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91 
+{
+	int32_t ___m_Keyword;
+	BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60 ___m_Value;
+};
+struct StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91_marshaled_pinvoke
+{
+	int32_t ___m_Keyword;
+	BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60_marshaled_pinvoke ___m_Value;
+};
+struct StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91_marshaled_com
+{
+	int32_t ___m_Keyword;
+	BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60_marshaled_com ___m_Value;
+};
+struct StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910 
+{
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610 
+{
+	Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82 ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 
+{
+	float ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C 
+{
+	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C_marshaled_pinvoke
+{
+	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C_marshaled_com
+{
+	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4 
+{
+	int32_t ___m_Keyword;
+	FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C ___m_Value;
+};
+struct StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_marshaled_pinvoke
+{
+	int32_t ___m_Keyword;
+	FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_marshaled_pinvoke ___m_Value;
+};
+struct StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_marshaled_com
+{
+	int32_t ___m_Keyword;
+	FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_marshaled_com ___m_Value;
+};
+struct StyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E 
+{
+	GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D 
+{
+	int32_t ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471 
+{
+	MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471_marshaled_pinvoke
+{
+	MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD_marshaled_pinvoke ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471_marshaled_com
+{
+	MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD_marshaled_com ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF 
+{
+	int32_t ___U3CidU3Ek__BackingField;
+	String_t* ___U3CnameU3Ek__BackingField;
+};
+struct StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF_marshaled_pinvoke
+{
+	int32_t ___U3CidU3Ek__BackingField;
+	char* ___U3CnameU3Ek__BackingField;
+};
+struct StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF_marshaled_com
+{
+	int32_t ___U3CidU3Ek__BackingField;
+	Il2CppChar* ___U3CnameU3Ek__BackingField;
+};
+struct StyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906 
+{
+	Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3 ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct Type_t  : public MemberInfo_t
+{
+	RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ____impl;
+};
+struct FixedBuffer4_1_tFD261E0E1A5ECEFC54C0B0B89FA6BFEE477E4D8C 
+{
+	FilterParameter_tC6BAE67835BA35634A769B28BF35314AF42BE060 _____0;
+	FilterParameter_tC6BAE67835BA35634A769B28BF35314AF42BE060 _____1;
+	FilterParameter_tC6BAE67835BA35634A769B28BF35314AF42BE060 _____2;
+	FilterParameter_tC6BAE67835BA35634A769B28BF35314AF42BE060 _____3;
+};
+struct TypeConverter_2_tAE28C9DC4E06429315D1A83FCC55E3E160492012  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t1B59A5BABF7C3B3EF7FA0AE08F9950AE18B9EB83  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t8FAD6A32E75883F61BABC21A599388AF500A4082  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_tED9C5831F75D025BD9C2330C7F5B27F792700229  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_tE5AE35A41E59BEA91C40FA98E9F542862F75ACC2  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t18376EDF934BC863388B3302EEE73F5C17AA67BF  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_tD7B477AF950AC1E48607069F3F32F1AA3FEBCE67  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_tB3C4FD64461BE5C9050F1B8672F8EC0B27F019CA  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_tF7C4641600DCF7D220095E745F15CFA21A341125  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t6B56B19BC8E3FEA03615DE9DBDDFD15C70F26AA9  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t064C076E89B3359C39368F7271C74B0E49E9DCC9  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t0571FBA998EE8B3FBD133E8A0FB3D40F57BBD0F5  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t742CC618E624E31CA7A8FD70C91F006D802FBC24  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_tAA85D32082714E603A255FE073B8CA82FC56BFF0  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t5CB3B34F4F836B5C4CD854EE58E2CA7C6619C924  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t0C200E23A5B14FA27C5841D3AB68D78EF77CB41C  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t0075B67DA1965E69C41D3617B74FE4C82C99203D  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t2965EE3B856504C174DEA32430767E7392B2085A  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_tE117A0DE517C12EE0C76ADC79A33B4AA0DEEC6DA  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t07831B6B81315F35B8BDE616233094A222E1E171  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t4D40B44008F2D7EC2CE99B305850C3406BD2BE3C  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t62065A76D738D68F3C6C64188686E5C309CE0941  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_tBDFB93612499933EFB8092DD838C89CF07DA5F24  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t4FEEFD89BD6CD2054D4C0C4CDA3D6216EC167426  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t0DF8D6A73D7031DB0FC57FCFD671F2FFAC92C1CE  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_tB91ECCC66BB0818F85546515B79CF3A702BA53D0  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t5817B9B2528DC3A6C0868908397938A77DC9F431  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t246E25AD703C2F21816C791880926DBB16FC196E  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t07C660EC42A372447B6B878D334115EB0C5C9BF3  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t7C4A929D01C295C18E2222C94C9320F450324032  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t5B0DFF56BC7D989518709E3EEE791C1CE7204689  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t824A116593679BF2D74AE5D1C228556618917EB5  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_tF654CA7C25E5FF8033A406AC119158CD784F5F9C  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t928497CB1DDBDF5783515B43158AA49EFD7E9287  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_tB037E076EA5119513D7191A840C9EC7B6633A636  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t1E887E3C6B96287B7514F8830FB4BC8DEBAF674C  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t4A0146DF9473AB53125952FDEDF3E70C8AE25197  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t1BAB5ACB399E7310BA9F79696DC6E60A0048000E  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_tDCA48907C75FE9C8E88A4C5D2CB9272BC391165F  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t76CF1FEA14E648E0609EC53D6E8290F576E1C93F  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t878C06D4DEC1EE169A9A81F32C0F9EBFAE4D101F  : public MulticastDelegate_t
+{
+};
+struct Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 
+{
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___m_Texture;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_Sprite;
+	RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* ___m_RenderTexture;
+	VectorImage_t7BD8CE948377FFE95FCA0C48014ACDFC13B8F8FC* ___m_VectorImage;
+	BackgroundGradient_tEE05918F3C2F02C23251D32E739FDCF65EDBD6B6 ___m_Gradient;
+};
+struct Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8_marshaled_pinvoke
+{
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___m_Texture;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_Sprite;
+	RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* ___m_RenderTexture;
+	VectorImage_t7BD8CE948377FFE95FCA0C48014ACDFC13B8F8FC* ___m_VectorImage;
+	BackgroundGradient_tEE05918F3C2F02C23251D32E739FDCF65EDBD6B6_marshaled_pinvoke ___m_Gradient;
+};
+struct Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8_marshaled_com
+{
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___m_Texture;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_Sprite;
+	RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* ___m_RenderTexture;
+	VectorImage_t7BD8CE948377FFE95FCA0C48014ACDFC13B8F8FC* ___m_VectorImage;
+	BackgroundGradient_tEE05918F3C2F02C23251D32E739FDCF65EDBD6B6_marshaled_com ___m_Gradient;
+};
+struct BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56 
+{
+	int32_t ___keyword;
+	Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 ___offset;
+};
+struct BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7 
+{
+	int32_t ___m_SizeType;
+	Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 ___m_X;
+	Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 ___m_Y;
+};
+struct Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6 
+{
+	Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC ___m_X;
+	Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC ___m_Y;
+	bool ___m_IsNone;
+};
+struct Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6_marshaled_pinvoke
+{
+	Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC ___m_X;
+	Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC ___m_Y;
+	int32_t ___m_IsNone;
+};
+struct Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6_marshaled_com
+{
+	Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC ___m_X;
+	Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC ___m_Y;
+	int32_t ___m_IsNone;
+};
+struct Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7 
+{
+	Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC ___m_Angle;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Axis;
+	bool ___m_IsNone;
+};
+struct Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_marshaled_pinvoke
+{
+	Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC ___m_Angle;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Axis;
+	int32_t ___m_IsNone;
+};
+struct Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_marshaled_com
+{
+	Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC ___m_Angle;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Axis;
+	int32_t ___m_IsNone;
+};
+struct StyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866 
+{
+	BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 
+{
+	Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct TypeConverter_2_t3D5D0AB9394DF6778218A585BE5177D4C799D826  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t618832D9DAF00458C678B8055F85359BAEB2F8D9  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t87EA3C53D340B6BAF09A7C442013EBE6EE62CD07  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t8F29290D2A6CFB395DB63768D22605F698AD7E46  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_tB233B7255DD5EA135E9D5A37072C98F8C7CC25B8  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t750F5D145399464DA900F3267F740186CE84C39F  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_tC880EE55B1C8F76FB9ED54B692744B537991F562  : public MulticastDelegate_t
+{
+};
+struct FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF 
+{
+	int32_t ___m_Type;
+	FixedBuffer4_1_tFD261E0E1A5ECEFC54C0B0B89FA6BFEE477E4D8C ___m_Parameters;
+	int32_t ___m_ParameterCount;
+	FilterFunctionDefinition_tFE41DB19FFB74F4D2B54BF44D1D2051B57FC82F2* ___m_CustomDefinition;
+};
+struct FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF_marshaled_pinvoke
+{
+	int32_t ___m_Type;
+	FixedBuffer4_1_tFD261E0E1A5ECEFC54C0B0B89FA6BFEE477E4D8C ___m_Parameters;
+	int32_t ___m_ParameterCount;
+	FilterFunctionDefinition_tFE41DB19FFB74F4D2B54BF44D1D2051B57FC82F2* ___m_CustomDefinition;
+};
+struct FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF_marshaled_com
+{
+	int32_t ___m_Type;
+	FixedBuffer4_1_tFD261E0E1A5ECEFC54C0B0B89FA6BFEE477E4D8C ___m_Parameters;
+	int32_t ___m_ParameterCount;
+	FilterFunctionDefinition_tFE41DB19FFB74F4D2B54BF44D1D2051B57FC82F2* ___m_CustomDefinition;
+};
+struct StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B 
+{
+	Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B_marshaled_pinvoke
+{
+	Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8_marshaled_pinvoke ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B_marshaled_com
+{
+	Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8_marshaled_com ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct StyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3 
+{
+	BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56 ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct StyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008 
+{
+	BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7 ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB 
+{
+	Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6 ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB_marshaled_pinvoke
+{
+	Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6_marshaled_pinvoke ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB_marshaled_com
+{
+	Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6_marshaled_com ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B 
+{
+	Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7 ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B_marshaled_pinvoke
+{
+	Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_marshaled_pinvoke ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B_marshaled_com
+{
+	Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_marshaled_com ___m_Value;
+	int32_t ___m_Keyword;
+};
+struct TypeConverter_2_tCCD2D39AC783BAE3AC2911E371609EE698D2C1EA  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_tADF6A4836725C633BBFA22370870557530E95D1E  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t28A2AFB9492DC656E6C0D6B8D2B102BE228D31D9  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t8F0A6DE9D980D10EC8B484442BC7F0A28305893F  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_t92FDFBA20940A3EFD0B7629579F510B0393683D6  : public MulticastDelegate_t
+{
+};
+struct TypeConverter_2_tCE19234528CFBF3FDB82A52B7F2A4E1BEC812078  : public MulticastDelegate_t
+{
+};
+struct TypeConversion_tC95A24AF93E22908A5717FBF24E5089C963863E9_StaticFields
+{
+	ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426 ___s_GlobalConverters;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticFields
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___s_categoryForLatin1;
+};
+struct DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticFields
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___s_daysToMonth365;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___s_daysToMonth366;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___MinValue;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___MaxValue;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___UnixEpoch;
+};
+struct Guid_t_StaticFields
+{
+	Guid_t ___Empty;
+};
+struct Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC_StaticFields
+{
+	Dictionary_2_t29FB78C9E5DF443E2A5880E4E9B7C86E516670E0* ___s_AngleUnitLookup;
+};
+struct Type_t_StaticFields
+{
+	Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235* ___s_defaultBinder;
+	Il2CppChar ___Delimiter;
+	TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* ___EmptyTypes;
+	RuntimeObject* ___Missing;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterAttribute;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterName;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterNameIgnoreCase;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+
+
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C TypeConverter_2_Invoke_mA6B92539879F7A87A49E514F234E9C5244CDB65E_inline (TypeConverter_2_tAE28C9DC4E06429315D1A83FCC55E3E160492012* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C_mF1F2346665B268EB4A12516231899FCA38D9CBBC (int32_t* ___0_source, StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C_mB2A37A5D26BECEAC8B7808C71C5B1E003B4D809D (int32_t* ___0_source, StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C_m28883DE59B5D796C28DC17B21EA0E024C813ACFB (int32_t* ___0_source, StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C_mA3AC74AD32C5AAF6F2AA1BE78412B483EDD5C03C (int32_t ___0_source, StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4 TypeConverter_2_Invoke_m2CC94CE4BE6E7283EC778D4C3E6059CE5AC01180_inline (TypeConverter_2_t1B59A5BABF7C3B3EF7FA0AE08F9950AE18B9EB83* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4_m80A569D859D5642438CA123F140FA4FCE5CF4EED (int32_t* ___0_source, StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4_mE9ACF50A3675F16262D22F1A0D786D4860E3ACA7 (int32_t* ___0_source, StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4_m21E5D187553BFF1D859784481BF47A691342E8AB (int32_t* ___0_source, StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4_mD800BEE251D500ED7EA262814FF2FA3681435121 (int32_t ___0_source, StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229 TypeConverter_2_Invoke_m79B5AD2D57C97D70D0DD64566328A3C3391DD594_gshared_inline (TypeConverter_2_t8FAD6A32E75883F61BABC21A599388AF500A4082* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229* UnsafeUtility_As_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229_mC1122615E6D3843B7A060771800222CAAFBB8BC5_gshared_inline (int32_t* ___0_from, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229_mE882E2C228FBF17E5A0A322AE2394526B1045697_gshared (int32_t* ___0_source, StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229_m4B5F30084A18898A153A3484D136DD2BB555D7F0_gshared (int32_t* ___0_source, StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229_mD91360057413321C1601182F0EB6399076859FC8_gshared (int32_t* ___0_source, StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229_mEA3C84220D05755AC180FC1D7C88AD14323FF314_gshared (int32_t ___0_source, StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877 TypeConverter_2_Invoke_m7AD9C6EBA8918271316225976D091E2289EDB5B1_gshared_inline (TypeConverter_2_tED9C5831F75D025BD9C2330C7F5B27F792700229* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877* UnsafeUtility_As_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877_m1068C1A982BDE6DA346B610AA50A976C99C09360_gshared_inline (int32_t* ___0_from, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877_mE7AB34C0288BE19306E81A86B10121730A2DF8AE_gshared (int32_t* ___0_source, StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877_m6FD8FE628D27AA611FF778F4E74A5E39039FB830_gshared (int32_t* ___0_source, StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877_m8CE71FE7155B2ECDEF2F54AD5F681CD873046647_gshared (int32_t* ___0_source, StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877_mDF38EDB1534413C30BC288423FA8685C660F7B73_gshared (int32_t ___0_source, StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC TypeConverter_2_Invoke_m5605C5CB6D6279BEB748D39C6FC8167D21395FED_inline (TypeConverter_2_tE5AE35A41E59BEA91C40FA98E9F542862F75ACC2* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAngle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC_m13C2CEB692327A5A5DC3C7DBD25D665E94C1C323 (int32_t* ___0_source, Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAngle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC_mC99E72DB728408E3A7C360694F29BBDAADBB1861 (int32_t* ___0_source, Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAngle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC_m878E35AF29DE708120BFD31F16A006C08210208B (int32_t* ___0_source, Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAngle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC_mF06EFA5CB661CE159F22939F3A3D25E390139A86 (int32_t ___0_source, Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175 TypeConverter_2_Invoke_m894CBDA9C87B1A8D4330ECEB0863BD63DC0C0E45_inline (TypeConverter_2_t18376EDF934BC863388B3302EEE73F5C17AA67BF* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175_mDD1BB91B8500CA0ABA0936E5B6608FD0493D1B45 (int32_t* ___0_source, AnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175_mBB5AF8AEC80A477366CD5E47881BA30213F33592 (int32_t* ___0_source, AnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175_mC3A736EF12C039F425D36279785F45FB95B665E6 (int32_t* ___0_source, AnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175_m9D8F6DDAD5CF4F856A2428BD43EE970C8B2F0980 (int32_t ___0_source, AnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 TypeConverter_2_Invoke_m5F78108A1E58D6F68CBFD53FFAA2D29AB64A15DC_inline (TypeConverter_2_t3D5D0AB9394DF6778218A585BE5177D4C799D826* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackground_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8_mD25C860C59A92D948D888945A65824ED9B1D2580 (int32_t* ___0_source, Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackground_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8_mC891B40657B0361439A7DBE123104C7F59C70D4A (int32_t* ___0_source, Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackground_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8_mEDF8B11A63DEE5396C74AFB83F4D8F7415DAEB62 (int32_t* ___0_source, Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackground_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8_m1B53C95E9CBF13D4F7C12EB809CAEE5C6F1BE750 (int32_t ___0_source, Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56 TypeConverter_2_Invoke_mD95AAB09927001F83AFC75827E1005C11BF2CFB3_inline (TypeConverter_2_t618832D9DAF00458C678B8055F85359BAEB2F8D9* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56_mDCC096AB21B661CEA6C62A6CCE66E9D5D8597194 (int32_t* ___0_source, BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56_m126F5065FC70992A5E2060E3C6E1ED91C68A4971 (int32_t* ___0_source, BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56_m455DE3482EEFF4E94BFBE2B74213FA85567DAF70 (int32_t* ___0_source, BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56_mA199335F429E31F6096F80644855A0445BD13E87 (int32_t ___0_source, BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F TypeConverter_2_Invoke_mFE5D21A84D8DA1F01702AB40329AFFC0C262B6BE_inline (TypeConverter_2_tD7B477AF950AC1E48607069F3F32F1AA3FEBCE67* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F_m0F4B89CD634AAA5912897054B711ADC4A75A8322 (int32_t* ___0_source, BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F_m71E4C610E95022CCBCEBDDD3BD1196F30C55EABC (int32_t* ___0_source, BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F_mC5977135FAE5E1081F65F639E7BF9DF556623E06 (int32_t* ___0_source, BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F_m2B2BCFD0A41C4E3D2C8D4D2B8B7E4B78DEE07E4E (int32_t ___0_source, BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7 TypeConverter_2_Invoke_mACA87B063EABC1406EE8B1410769339D459F01B4_inline (TypeConverter_2_t87EA3C53D340B6BAF09A7C442013EBE6EE62CD07* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7_mE1145BECE9EE46562481C65C745A00293A2F546E (int32_t* ___0_source, BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7_m2AC6774735A6AC9177F5FC1133C31BE58D227C8F (int32_t* ___0_source, BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7_mA284E29E716C5FD1109C07E8B8BAA0BB600619A4 (int32_t* ___0_source, BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7_m76875FE6399A150B65B09B6A47EF5A450C3E90FF (int32_t ___0_source, BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998 TypeConverter_2_Invoke_m9BAF39F16E6AAD4EF8C162573DE8703099C94110_inline (TypeConverter_2_tB3C4FD64461BE5C9050F1B8672F8EC0B27F019CA* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998_m349F2C992100545D3A45D2D5D7CFB161547DBCB2 (int32_t* ___0_source, BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998_m8258BAAAE3124B27EED89C161232E357461B5861 (int32_t* ___0_source, BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998_mAEC5945B0233C8451765FB8153AD8B3E8D905E8B (int32_t* ___0_source, BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998_mAB5FED75B9EDF1ED519ADB538467A5EE56A4ECEC (int32_t ___0_source, BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool TypeConverter_2_Invoke_mFE2C4875035E0451188B947B0B3F1AA3A1580099_inline (TypeConverter_2_tF7C4641600DCF7D220095E745F15CFA21A341125* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mDCCC3A4DE2430F5E439D6F81C9A3E1E25D5DF3BF (int32_t* ___0_source, bool* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m4B49283E1EBF4BE0A54F56FD56F7DC4103F0CE00 (int32_t* ___0_source, bool* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mEEF4F98963F133EB672FBEF01F6A79E7252DB216 (int32_t* ___0_source, bool* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m2E3AAA53151D3B1FB77768C2EA57729B5E9AC592 (int32_t ___0_source, bool* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60 TypeConverter_2_Invoke_m44DFCD82EEC62D232FBE29F6276092C9D3F14D03_inline (TypeConverter_2_t6B56B19BC8E3FEA03615DE9DBDDFD15C70F26AA9* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60_mC06A50526464EDAFC9FC0D2087BE33885AC6A095 (int32_t* ___0_source, BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60_m48C39D667CED18C9FB411EAE227F39FEE9FFC176 (int32_t* ___0_source, BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60_m0AF8E65156A0777098F2939BC88D231A0C9840DC (int32_t* ___0_source, BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60_m70128DB770939DF8442D679AA9483A869029D6C9 (int32_t ___0_source, BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint8_t TypeConverter_2_Invoke_m2CF2029C5EDDA4D5A9F727BA606631E2572C3479_inline (TypeConverter_2_t064C076E89B3359C39368F7271C74B0E49E9DCC9* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m8341D9CAB942615B3D7004F94BB6C8A1F5296F03 (int32_t* ___0_source, uint8_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m4EF48C93AD11A9D4A5678D538C55AC416B29438B (int32_t* ___0_source, uint8_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mA32E2AC6A79F41D055EC9CDA08750C6B61CD5B59 (int32_t* ___0_source, uint8_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mE1A87940DE30AC26106DDFE00018665C5BD21AA3 (int32_t ___0_source, uint8_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppChar TypeConverter_2_Invoke_m67155F5B2652DD86F87987823F901B6DE6C14DFC_inline (TypeConverter_2_t0571FBA998EE8B3FBD133E8A0FB3D40F57BBD0F5* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisChar_t521A6F19B456D956AF452D926C32709DC03D6B17_m5B0740625333DF3E3537BFA74B94A7C4BE0BB223 (int32_t* ___0_source, Il2CppChar* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisChar_t521A6F19B456D956AF452D926C32709DC03D6B17_m1878D426B9C6C6D08072A321A04941ED31219D11 (int32_t* ___0_source, Il2CppChar* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisChar_t521A6F19B456D956AF452D926C32709DC03D6B17_m3F5C96829BF738914F62DFD5FDCE7675B67CDAB7 (int32_t* ___0_source, Il2CppChar* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisChar_t521A6F19B456D956AF452D926C32709DC03D6B17_m1CF1D301C8B996E5233CAC5B93CD468FD67BD1EE (int32_t ___0_source, Il2CppChar* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F TypeConverter_2_Invoke_m7F757FBE02F17CA8834B8501BEB762CC4B708AD3_inline (TypeConverter_2_t742CC618E624E31CA7A8FD70C91F006D802FBC24* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m03BC2EB95E1D8865B0FBF5DD759845512BF11C17 (int32_t* ___0_source, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m22F51D84DC130B53063C0F73397C723B3D4521BC (int32_t* ___0_source, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m2C1A31826162CD9AA4AE1A948EBB5EE0D4784CEA (int32_t* ___0_source, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m25D19BB4377DF3E8E38193A597C99A389D0A5040 (int32_t ___0_source, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82 TypeConverter_2_Invoke_m86EBFF3A0C9CC79E17F81DA8E2812FFAFF89B4F4_inline (TypeConverter_2_tAA85D32082714E603A255FE073B8CA82FC56BFF0* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82_mFFFBC13DAFD6F87DC2DE0A29E751DB28326C2DD8 (int32_t* ___0_source, Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82_mD915C39E141FB04E4528E8158A1608787B327F0A (int32_t* ___0_source, Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82_mC747C5EBB6FE8B7BC4EB11BD277BFE8B41B9BF1C (int32_t* ___0_source, Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82_m722FB3D44E86674DE6E194849D943E31CFB24FF1 (int32_t ___0_source, Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6 TypeConverter_2_Invoke_m2A3CBB857C642175F78E5147E800B18894B5ABFA_inline (TypeConverter_2_t8F29290D2A6CFB395DB63768D22605F698AD7E46* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCurvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6_m873E7C83A330D28F2A60FB3C9F7F70A524594536 (int32_t* ___0_source, Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCurvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6_mBB5A3406B9E08ADD38A47AAA1AE88BD5EA29B655 (int32_t* ___0_source, Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCurvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6_m8261A54B582FC5C6B6E8E4A66195B0C4CEB3B951 (int32_t* ___0_source, Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCurvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6_m22BF4DEB441652075F221ECE1C49BD52700ACA0E (int32_t ___0_source, Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D TypeConverter_2_Invoke_m4B2E9739CD96755CB7FE902E9F31B7451DB8E45B_inline (TypeConverter_2_t5CB3B34F4F836B5C4CD854EE58E2CA7C6619C924* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_m1407734DFB46A6D600DBCC911D628265236D8095 (int32_t* ___0_source, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_m5B16755007A6C0B339FEB417752694120849D25A (int32_t* ___0_source, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_m2F279AF02AAAD47E4F02E4C60E80EA21DE53BC90 (int32_t* ___0_source, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_mC8C94E6B5BED77FE2EF097E4C1B801EC2B42FD9F (int32_t ___0_source, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double TypeConverter_2_Invoke_m28904EA5BBF4EA42514540DFD8BBA7AAE670273D_inline (TypeConverter_2_t0C200E23A5B14FA27C5841D3AB68D78EF77CB41C* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDouble_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_m2C9638E3369A0F77863059A260C79565DB0C5A0C (int32_t* ___0_source, double* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDouble_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_mA35F62C648B5C4E2CDDC58B04443F5DC52A55F9C (int32_t* ___0_source, double* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDouble_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_m13AF7228AD6ECD91E33088C51325C5B5E8F32247 (int32_t* ___0_source, double* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDouble_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_m004040191BC14D32EFF1884D579535E60DFB1131 (int32_t ___0_source, double* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4 TypeConverter_2_Invoke_m6AE1CA0669958859410D9F1E9567B0DB0FB7E4AB_inline (TypeConverter_2_t0075B67DA1965E69C41D3617B74FE4C82C99203D* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4_mFC72900B0D46A4C3E02C4430DD500D83A1885934 (int32_t* ___0_source, EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4_mD8AAEF78644EAC56BE1CD4C769F57AD4A7F15679 (int32_t* ___0_source, EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4_mBBF28CB0A6A5813224A0F3F5032CD3FFC834F2F0 (int32_t* ___0_source, EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4_mB92708EAD1F0F60AD815EB2C5EEC6AB83E5226EA (int32_t ___0_source, EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD TypeConverter_2_Invoke_m00B108AC8361A5DA90CA4B2C6BBF5778CDB35DAD_inline (TypeConverter_2_t2965EE3B856504C174DEA32430767E7392B2085A* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m878C060DB16A24547D0708C2BB3E8FA52B9DB1A7 (int32_t* ___0_source, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m87DF0FA7F96420F4540F30403FE486825D026CF7 (int32_t* ___0_source, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m8EF76EE5FC92542221BB4278061AAFD4DCF4F4C5 (int32_t* ___0_source, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_mD99E245726FB71C406B4F31BB8E1BB9C1FC59022 (int32_t ___0_source, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF TypeConverter_2_Invoke_mB56F38F6180A28DCACD72C023A02F24D5CF88CCF_inline (TypeConverter_2_tCCD2D39AC783BAE3AC2911E371609EE698D2C1EA* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF_m877DE5D8625D122F17B8A6AF5704B524D12379FC (int32_t* ___0_source, FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF_m819F1D2F71EAD6084417336F431B384AAD99DFF6 (int32_t* ___0_source, FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF_mCCC5F55F3B9393F0F45D4B6D6D9863CDBC72BAB8 (int32_t* ___0_source, FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF_mB808A79334D411D88C7D1CEEB0D4C6E27CEDCF87 (int32_t ___0_source, FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C TypeConverter_2_Invoke_m61A9CCBB74647A6E2D9613CD9717E2C06D38E8C7_inline (TypeConverter_2_tE117A0DE517C12EE0C76ADC79A33B4AA0DEEC6DA* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_mE4FE1C6E9030E39274153BA86B7B1518D82F8745 (int32_t* ___0_source, FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_m297921A2B3A8D947D6A1F02990149FA80B49C166 (int32_t* ___0_source, FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_mAD0BC0818384587D1634D137929074AA81B3D780 (int32_t* ___0_source, FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_m8F299583038BB2858B374123F274C53A6154A24C (int32_t ___0_source, FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A TypeConverter_2_Invoke_m6B255B440D8D0E7AF89BE118EFDEE0BA1C48E96A_inline (TypeConverter_2_t07831B6B81315F35B8BDE616233094A222E1E171* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A_mB3D93EA3B2A87E9C8A2576750A96B14815FF9F0C (int32_t* ___0_source, GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A_mB429F462376F3EA1791FFC687F6C76FF9285CA6F (int32_t* ___0_source, GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A_mE1C9C241E52F4DCBF9D3BD7F9FD73E60E495359E (int32_t* ___0_source, GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A_m24053D250619624DD5740A87C4A92FE4B4260B6C (int32_t ___0_source, GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Guid_t TypeConverter_2_Invoke_mF1AC27A132F7193A8F18E0AED8E5D9B08EF3DDC7_inline (TypeConverter_2_t4D40B44008F2D7EC2CE99B305850C3406BD2BE3C* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGuid_t_m915B15569DA743E00621E7178E133AAE7D46DFB3 (int32_t* ___0_source, Guid_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGuid_t_m889719314F67ABBB25CFC602C468F6BBF40F5BD1 (int32_t* ___0_source, Guid_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGuid_t_mDFE1D40A7311F672BA879A4ADF7E738392DAE9C3 (int32_t* ___0_source, Guid_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGuid_t_m35F6B1A24DAF886328238C05A51AF5AC18EF83BD (int32_t ___0_source, Guid_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int16_t TypeConverter_2_Invoke_mC99B35CD5DDE29D9F22B6DE627925F19DDB448FD_inline (TypeConverter_2_t62065A76D738D68F3C6C64188686E5C309CE0941* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_m03F95667D57EB1315995E5D0A7C44036348493F8 (int32_t* ___0_source, int16_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_m407258EF86D9B5BD5101E8D64D87788C4E3E25C0 (int32_t* ___0_source, int16_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_mD159B1D8E93724C0E17F2D0C6BFFD4858F44728A (int32_t* ___0_source, int16_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_mA5E0FD81738C7009CBA13449D0CBF43C850A691B (int32_t ___0_source, int16_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t TypeConverter_2_Invoke_mB486BEADD177C4BDD6ED5E3CBDA9300C91CA01FB_inline (TypeConverter_2_tBDFB93612499933EFB8092DD838C89CF07DA5F24* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t* UnsafeUtility_As_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mAD0A99B4A7614246088B61143162AC88988615BA_inline (int32_t* ___0_from, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int64_t TypeConverter_2_Invoke_mC5B1A921A941FE6DD262F3C1943B254BAF49A339_inline (TypeConverter_2_t4FEEFD89BD6CD2054D4C0C4CDA3D6216EC167426* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_m4CD18FFAB35D8625A8ABB214B7E1E218BB20BF84 (int32_t* ___0_source, int64_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_mA4CA644E460171A93F984499EE54CF214D8789E8 (int32_t* ___0_source, int64_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_m2F3709F54094AEF9A2FE7BEFD59AC582E26D6FBE (int32_t* ___0_source, int64_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_mFD566D3DE095A6D931085FA1E6C5762BDE4E26AA (int32_t ___0_source, int64_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 TypeConverter_2_Invoke_m2F856A2D255950051F7B7CAE27F1E9373265021D_inline (TypeConverter_2_t0DF8D6A73D7031DB0FC57FCFD671F2FFAC92C1CE* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisLength_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256_mCE4BB373A3F6C05A23303408C061489711223BB5 (int32_t* ___0_source, Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisLength_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256_m0B61150C685C9F2B4A0FF90601DEADE933FF8A47 (int32_t* ___0_source, Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisLength_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256_m59DDBB447ED508BE8B9B356B7DB3B22E7C3A599B (int32_t* ___0_source, Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisLength_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256_m5EBA82F56295B3F3CAA50BC3A90FF96D8242EEA8 (int32_t ___0_source, Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD TypeConverter_2_Invoke_mF28A40EF74F93D36CBCFC3F341E3BC3E4B65673C_inline (TypeConverter_2_tB91ECCC66BB0818F85546515B79CF3A702BA53D0* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisMaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD_m0BF323475A90F330DEAFF1DD5AA5D32623F18DBF (int32_t* ___0_source, MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisMaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD_m132FC3ADDB0875394F7FD310DB3ACC114ED7ADA3 (int32_t* ___0_source, MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisMaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD_m9C5935C9E77EDFEEB432CFB91BA9529E01E8D401 (int32_t* ___0_source, MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisMaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD_m5BB5781EF701E8273036967F5BFA265AE72F2740 (int32_t ___0_source, MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3 TypeConverter_2_Invoke_mB88CA073695095C002A75ABF1A2ABDD7ECD01EB1_inline (TypeConverter_2_t5817B9B2528DC3A6C0868908397938A77DC9F431* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRatio_t66C366BD5A2636748B25C00FD6A63F40A09712B3_m2F386F38583319B1D99A3728B1961408B4C1A2EB (int32_t* ___0_source, Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRatio_t66C366BD5A2636748B25C00FD6A63F40A09712B3_mC4E9BB85D0B3B41BE9831DD7B49642ACBDD64DC0 (int32_t* ___0_source, Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRatio_t66C366BD5A2636748B25C00FD6A63F40A09712B3_mD4F05F6A51CD0024591EEBC8866373A5BD58D60C (int32_t* ___0_source, Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRatio_t66C366BD5A2636748B25C00FD6A63F40A09712B3_m0667FF2D298ACD0F43423D51B8461DF7B82A80A4 (int32_t ___0_source, Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7 TypeConverter_2_Invoke_mDCB1A65694319FFD88681D12A7C32DC522C30AD9_inline (TypeConverter_2_tB233B7255DD5EA135E9D5A37072C98F8C7CC25B8* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_mBA14B31FFD2AADD36359FD06E5AC4222B7171AEC (int32_t* ___0_source, Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_m0EB7C412F7ECDA193875B19EC1B927D92AC77C30 (int32_t* ___0_source, Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_m1B68B87A43E1DB373016DC3382A14556D2B20105 (int32_t* ___0_source, Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_m73481310478A1675EB5CD22E4496502EDE88E09A (int32_t ___0_source, Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int8_t TypeConverter_2_Invoke_mEFFDC0591A778EB64C06F2660748E72EA283EB27_inline (TypeConverter_2_t246E25AD703C2F21816C791880926DBB16FC196E* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_mDFE3BABBA5F8B584C64E7873F56CC49471E8D72E (int32_t* ___0_source, int8_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_m407A8C2ED3FE146BA003C2325B4165D7D3CBBC59 (int32_t* ___0_source, int8_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_m27E4863699E41A3296270E89B47DFE6CE5CFBB7E (int32_t* ___0_source, int8_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_mB2A220C89F39971C9F126E87602FAA5820BD306A (int32_t ___0_source, int8_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7 TypeConverter_2_Invoke_mB39848F5D7228AE6775CD6DC2F226A96E65C6A3C_inline (TypeConverter_2_t07C660EC42A372447B6B878D334115EB0C5C9BF3* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisScale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7_mCFD7302CB56867B0B66659E628B45F1CCED415A2 (int32_t* ___0_source, Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisScale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7_mF70FD83DE4332261045714FC0EC153BB0223C644 (int32_t* ___0_source, Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisScale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7_mF5CC2424F84EB66A8E032E0AA6E2FBD7F50C5923 (int32_t* ___0_source, Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisScale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7_m05CA29B752EEA9A1A194EDDDB34D1DCF88F8ECBB (int32_t ___0_source, Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float TypeConverter_2_Invoke_m3E766EACB87E60B05C879A81E78C34B33873673C_inline (TypeConverter_2_t7C4A929D01C295C18E2222C94C9320F450324032* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m9E4081EBBDE11A952906BA44DDF4D4CD51DD9755 (int32_t* ___0_source, float* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m01864C9664D71F284D59ED75417D67D7FF6D8CAD (int32_t* ___0_source, float* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mC823CDD617790CD75601D4F893433C760BCA11AE (int32_t* ___0_source, float* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m8A67722CB728FF436A9F8CE7BE4DFD1760860362 (int32_t ___0_source, float* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B TypeConverter_2_Invoke_m66A4EE3BFF354874CC0ED0992A2725B45D68E575_inline (TypeConverter_2_tADF6A4836725C633BBFA22370870557530E95D1E* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B_m1F0DFBA9246D76F07B3DC48A266013A9FF27F11E (int32_t* ___0_source, StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B_mF1F7E5F7B13EB7037A93757EB40546B0DFD07271 (int32_t* ___0_source, StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B_mD175CD771F33A91B27AD97764CD303AF2666241F (int32_t* ___0_source, StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B_m0F6BF55995C3A66749F399301CFD006ACAC385BB (int32_t ___0_source, StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3 TypeConverter_2_Invoke_mB2B7052FA06A3A976F0EE7302EF275F61F5779E5_inline (TypeConverter_2_t28A2AFB9492DC656E6C0D6B8D2B102BE228D31D9* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3_mF962DC771A47E7AAC970A88D35AF7C2F28193CAD (int32_t* ___0_source, StyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3_mEA9623BF718222DC3780078A85F1D2FED7F00475 (int32_t* ___0_source, StyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3_m25E9864F33694014B5F6469FC49DBE50E70FD46E (int32_t* ___0_source, StyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3_mB66155B0A19A80CC26DD6A78776F7C041DA355EF (int32_t ___0_source, StyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866 TypeConverter_2_Invoke_m99014FD900810C25DFA39D083B14934BD251560C_inline (TypeConverter_2_t750F5D145399464DA900F3267F740186CE84C39F* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866_m152B8496687FC26F53CCF31340542DEC177BB650 (int32_t* ___0_source, StyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866_m83A076ABF4B1D28F102D033E026070F553D8DCED (int32_t* ___0_source, StyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866_mD41EBC6075E62065E3BB2FCEE05EBF71F972C2E5 (int32_t* ___0_source, StyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866_m6F3AD31723AA7BE643DB103B821444124B660FF8 (int32_t ___0_source, StyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008 TypeConverter_2_Invoke_mD5C9EF9BE346CE42AFD7D7FBF6337419255BBBD7_inline (TypeConverter_2_t8F0A6DE9D980D10EC8B484442BC7F0A28305893F* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008_m212CC81DEDEAF372BF0305CE1D625B5D3DDF2408 (int32_t* ___0_source, StyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008_m031E70507789DF67296A7A21386B327DDAD05DD8 (int32_t* ___0_source, StyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008_m657356E77DCADC17224764B08803EAF6A6E6079A (int32_t* ___0_source, StyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008_m72CFC54A4E15FFEBB4BB534CD055A25D0AAF790B (int32_t ___0_source, StyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91 TypeConverter_2_Invoke_mF79C9B0F965A29117A1C37FCE289EB981C877354_inline (TypeConverter_2_t5B0DFF56BC7D989518709E3EEE791C1CE7204689* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91_mDD9FB7F771560B71FD6E5F381CD6A7CCA71B0112 (int32_t* ___0_source, StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91_mCE1F3AA25AC8B9DA9A5A73E283C073A25C683263 (int32_t* ___0_source, StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91_mC4914512300380A8E827A3885F9E997518826732 (int32_t* ___0_source, StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91_mEF665F641232133E7A66E625A2852E2DC01D33C3 (int32_t ___0_source, StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910 TypeConverter_2_Invoke_m945CC0F3EA23BC25A6F690E45CCD26303D1F0A64_inline (TypeConverter_2_t824A116593679BF2D74AE5D1C228556618917EB5* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910_m2CAB542FF89D83BB92976D5FC0153D95681D3E73 (int32_t* ___0_source, StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910_m38E69BD551441C55D3D907A1444122A11C10B69F (int32_t* ___0_source, StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910_mAF79F64884E1714BB728475F7B6F1A4BB4E06AA5 (int32_t* ___0_source, StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910_m251BB650C3B39657E3489DB264B7CD133006E727 (int32_t ___0_source, StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610 TypeConverter_2_Invoke_m761D3D76B34038C69263CCF93B4A47F1062D1FB4_inline (TypeConverter_2_tF654CA7C25E5FF8033A406AC119158CD784F5F9C* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610_mCDAF905C0164414EC80130BCF5EAE14AC016532B (int32_t* ___0_source, StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610_mF3A96EC9431368F3B06B989EA24A6C6E42107DF3 (int32_t* ___0_source, StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610_mB326DD38302C5E856971D0340B2EFAA3C81B8EA9 (int32_t* ___0_source, StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610_mBDA4A862434C9DD6129E4ACC663357B71F509E28 (int32_t ___0_source, StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB TypeConverter_2_Invoke_m039630E2469B34A8F346A75092E4C8C56A7B662F_inline (TypeConverter_2_t92FDFBA20940A3EFD0B7629579F510B0393683D6* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCurvature_tF452D70186064738327498A306939590ACD3B5EB_m840B78ED42643EEE2681CD1D3BC355F65EECFAD6 (int32_t* ___0_source, StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCurvature_tF452D70186064738327498A306939590ACD3B5EB_mA031A07477B0AB4BE8963771DBC59DD6543443D4 (int32_t* ___0_source, StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCurvature_tF452D70186064738327498A306939590ACD3B5EB_m8DB71A4D4F1C96143EEFBC6845E955EEF73EC311 (int32_t* ___0_source, StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCurvature_tF452D70186064738327498A306939590ACD3B5EB_m40B033D076E2B864DCF39C5AE3C6B0DE411FDE7B (int32_t ___0_source, StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 TypeConverter_2_Invoke_mEC9DBF777FFF073AE83AE1066F270FEFB01AF947_inline (TypeConverter_2_t928497CB1DDBDF5783515B43158AA49EFD7E9287* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841_m9921AFF4FF3BC49D0299A6DF5845B6CE2585B16F (int32_t* ___0_source, StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841_m323E3DB04B9F440FBB4E63DF16C09917B88C769D (int32_t* ___0_source, StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841_m70A0BF250259F10BEE1B58B6885AA07582779038 (int32_t* ___0_source, StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841_m8EE7B2994655DB78A28D7D448E7E3AD34AA39087 (int32_t ___0_source, StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C TypeConverter_2_Invoke_mD82EC942C86E10589375D856FD12E21BD69A3B3F_inline (TypeConverter_2_tB037E076EA5119513D7191A840C9EC7B6633A636* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C_m4B363BF0638E1933A26C5615871909668A9C66D4 (int32_t* ___0_source, StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C_mD2136F4F4A212A80216AAC340453461B31803D11 (int32_t* ___0_source, StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C_mC39D9BE8C722D2179E76CCD03885921C0D6C8B89 (int32_t* ___0_source, StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C_m91E669E5414D38E436B0C4028498AB4C317CC658 (int32_t ___0_source, StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4 TypeConverter_2_Invoke_m68F3897024BAE5461C4D7A1615FB6F1EC7F0DA30_inline (TypeConverter_2_t1E887E3C6B96287B7514F8830FB4BC8DEBAF674C* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_mC220B40B6E2BAA26A1B042C59BAF2ED5E0E7135D (int32_t* ___0_source, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_mB3BA6926D12222B00EC45A6EC228187B7F6902BB (int32_t* ___0_source, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_m1CC4517AAD7CA68334ECF93FF0BBD717017DF6F6 (int32_t* ___0_source, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_m942DC2E4727CFDBC3B506F159FD6D76AC2F421C7 (int32_t ___0_source, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E TypeConverter_2_Invoke_m05ED68EFC67368382A81D4B48ECEB5BF0D8D0AFB_inline (TypeConverter_2_t4A0146DF9473AB53125952FDEDF3E70C8AE25197* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E_m663B6134EDE1918F6B07DE6538C8354634806415 (int32_t* ___0_source, StyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E_mE74446835CE1FB833426855775F647F563BA0B15 (int32_t* ___0_source, StyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E_m026B474ACEBC4F6AFD2FC66968AE1CB541370B4E (int32_t* ___0_source, StyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E_m1B065353447C852E3139C67DD9220C96C2928E1F (int32_t ___0_source, StyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D TypeConverter_2_Invoke_mC7C4E5D40F22F5956E03CEAEEC2178BC9417985C_inline (TypeConverter_2_t1BAB5ACB399E7310BA9F79696DC6E60A0048000E* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D_m34E960DF56C46BBCCD68C6DF4BEE39FC662791DF (int32_t* ___0_source, StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D_m6EC4B5AE135C4E00EBEF37B8EC0319E36458980D (int32_t* ___0_source, StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D_m46B288F51CFDAF47C2197CB0CC4E6859920ED00E (int32_t* ___0_source, StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D_m18EF38731F6F299089E89292E276617F10063094 (int32_t ___0_source, StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 TypeConverter_2_Invoke_m3834238AE01F8DE35133B8296A5A701BD94E1B5C_inline (TypeConverter_2_tC880EE55B1C8F76FB9ED54B692744B537991F562* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8_m672E8025CAB2CF5ADA4B83452C83426796F27CE8 (int32_t* ___0_source, StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8_m77E90E29C346A2282EC8094662A7641D6258B878 (int32_t* ___0_source, StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8_m11EBDE5002529E67A4DA14466F6B6378E95D1A1C (int32_t* ___0_source, StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8_m067A1EB57D65DAF3E6FD037EDA2D103541C633AA (int32_t ___0_source, StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471 TypeConverter_2_Invoke_m5A31116C94A9762E74952E69BC459B8CB06EEB27_inline (TypeConverter_2_tDCA48907C75FE9C8E88A4C5D2CB9272BC391165F* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471_mB1E770A2993C597513139DBA619DA5B6AC58BD96 (int32_t* ___0_source, StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471_mBFFF3C1AB6F335FCDD940613C9E158078404D784 (int32_t* ___0_source, StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471_mF84644C8BEDCC318722CEAE188DE988B64AA6EC4 (int32_t* ___0_source, StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471_mA8EC3E5254C1654EAF72E1B2243AF01B9735600B (int32_t ___0_source, StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF TypeConverter_2_Invoke_m6E553E3250270EB918BC8363185463FA15C37EE6_inline (TypeConverter_2_t76CF1FEA14E648E0609EC53D6E8290F576E1C93F* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF_m474B421680061B9B2FDA01078D3365744DD91EFB (int32_t* ___0_source, StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF_m8F20379383E32D6F036F5B3F3B1992F04FDC90C7 (int32_t* ___0_source, StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF_mE2C8C0ABC16F8CE33C55D7E9B647DEE109B4E9EF (int32_t* ___0_source, StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF_mFC1EE7CA9F178064261E2E035888A9C5E9B653E5 (int32_t ___0_source, StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906 TypeConverter_2_Invoke_m14DE7719F8D336D7F7744B9774EAA11E2BD5C1C5_inline (TypeConverter_2_t878C06D4DEC1EE169A9A81F32C0F9EBFAE4D101F* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906_mB33CF4AF09E1C332869D923EDC20B436E4366771 (int32_t* ___0_source, StyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906_m48807DD58D47D1C057B98295B35925FB4138CB0C (int32_t* ___0_source, StyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906_m5A31524ED97C404D0A054D703CF972AF102F968B (int32_t* ___0_source, StyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906_mF8804FF84224675E37376E37C60C4829C7828DDC (int32_t ___0_source, StyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B TypeConverter_2_Invoke_mD1A02136E71D7CC4B5BA2963BC651D46D81EAF14_inline (TypeConverter_2_tCE19234528CFBF3FDB82A52B7F2A4E1BEC812078* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B_m538F2087ACA78140BB3AD55F3FFE51CD0756CE46 (int32_t* ___0_source, StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B_mAC0273C1F9ACDA3BDF0BC3D5EDE2D94A987BD6FD (int32_t* ___0_source, StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B_mB30080D73032AE87B79675B499D83654C66AC0E5 (int32_t* ___0_source, StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B_m56AD3D67D5B677D2A5DA4C0040FA4373E80C7AF3 (int32_t ___0_source, StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppFullySharedGenericAny* UnsafeUtilityInternal_As_TisIl2CppFullySharedGenericAny_TisIl2CppFullySharedGenericAny_mE1CA751887466B801BE69083C2B0EA3EDE41FF9B_fshared_inline (Il2CppFullySharedGenericAny* ___0_from, const RuntimeMethod* method) ;
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57 (RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ___0_handle, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* __this, Type_t* ___0_source, Type_t* ___1_destination, Delegate_t** ___2_converter, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C TypeConverter_2_Invoke_mA6B92539879F7A87A49E514F234E9C5244CDB65E_inline (TypeConverter_2_tAE28C9DC4E06429315D1A83FCC55E3E160492012* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C_mF1F2346665B268EB4A12516231899FCA38D9CBBC (int32_t* ___0_source, StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C_mB2A37A5D26BECEAC8B7808C71C5B1E003B4D809D (int32_t* ___0_source, StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C_m28883DE59B5D796C28DC17B21EA0E024C813ACFB (int32_t* ___0_source, StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C_mA3AC74AD32C5AAF6F2AA1BE78412B483EDD5C03C (int32_t ___0_source, StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4 TypeConverter_2_Invoke_m2CC94CE4BE6E7283EC778D4C3E6059CE5AC01180_inline (TypeConverter_2_t1B59A5BABF7C3B3EF7FA0AE08F9950AE18B9EB83* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4_m80A569D859D5642438CA123F140FA4FCE5CF4EED (int32_t* ___0_source, StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4_mE9ACF50A3675F16262D22F1A0D786D4860E3ACA7 (int32_t* ___0_source, StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4_m21E5D187553BFF1D859784481BF47A691342E8AB (int32_t* ___0_source, StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4_mD800BEE251D500ED7EA262814FF2FA3681435121 (int32_t ___0_source, StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4* ___1_destination, const RuntimeMethod* method) ;
+inline StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229 TypeConverter_2_Invoke_m79B5AD2D57C97D70D0DD64566328A3C3391DD594_inline (TypeConverter_2_t8FAD6A32E75883F61BABC21A599388AF500A4082* __this, int32_t* ___0_value, const RuntimeMethod* method)
+{
+	return ((  StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229 (*) (TypeConverter_2_t8FAD6A32E75883F61BABC21A599388AF500A4082*, int32_t*, const RuntimeMethod*))TypeConverter_2_Invoke_m79B5AD2D57C97D70D0DD64566328A3C3391DD594_gshared_inline)(__this, ___0_value, method);
+}
+inline StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229* UnsafeUtility_As_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229_mC1122615E6D3843B7A060771800222CAAFBB8BC5_inline (int32_t* ___0_from, const RuntimeMethod* method)
+{
+	return ((  StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229* (*) (int32_t*, const RuntimeMethod*))UnsafeUtility_As_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229_mC1122615E6D3843B7A060771800222CAAFBB8BC5_gshared_inline)(___0_from, method);
+}
+inline bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229_mE882E2C228FBF17E5A0A322AE2394526B1045697 (int32_t* ___0_source, StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229* ___1_destination, const RuntimeMethod* method)
+{
+	return ((  bool (*) (int32_t*, StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229*, const RuntimeMethod*))PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229_mE882E2C228FBF17E5A0A322AE2394526B1045697_gshared)(___0_source, ___1_destination, method);
+}
+inline bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229_m4B5F30084A18898A153A3484D136DD2BB555D7F0 (int32_t* ___0_source, StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229* ___1_destination, const RuntimeMethod* method)
+{
+	return ((  bool (*) (int32_t*, StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229*, const RuntimeMethod*))TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229_m4B5F30084A18898A153A3484D136DD2BB555D7F0_gshared)(___0_source, ___1_destination, method);
+}
+inline bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229_mD91360057413321C1601182F0EB6399076859FC8 (int32_t* ___0_source, StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229* ___1_destination, const RuntimeMethod* method)
+{
+	return ((  bool (*) (int32_t*, StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229*, const RuntimeMethod*))TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229_mD91360057413321C1601182F0EB6399076859FC8_gshared)(___0_source, ___1_destination, method);
+}
+inline bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229_mEA3C84220D05755AC180FC1D7C88AD14323FF314 (int32_t ___0_source, StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229* ___1_destination, const RuntimeMethod* method)
+{
+	return ((  bool (*) (int32_t, StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229*, const RuntimeMethod*))TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229_mEA3C84220D05755AC180FC1D7C88AD14323FF314_gshared)(___0_source, ___1_destination, method);
+}
+inline StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877 TypeConverter_2_Invoke_m7AD9C6EBA8918271316225976D091E2289EDB5B1_inline (TypeConverter_2_tED9C5831F75D025BD9C2330C7F5B27F792700229* __this, int32_t* ___0_value, const RuntimeMethod* method)
+{
+	return ((  StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877 (*) (TypeConverter_2_tED9C5831F75D025BD9C2330C7F5B27F792700229*, int32_t*, const RuntimeMethod*))TypeConverter_2_Invoke_m7AD9C6EBA8918271316225976D091E2289EDB5B1_gshared_inline)(__this, ___0_value, method);
+}
+inline StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877* UnsafeUtility_As_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877_m1068C1A982BDE6DA346B610AA50A976C99C09360_inline (int32_t* ___0_from, const RuntimeMethod* method)
+{
+	return ((  StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877* (*) (int32_t*, const RuntimeMethod*))UnsafeUtility_As_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877_m1068C1A982BDE6DA346B610AA50A976C99C09360_gshared_inline)(___0_from, method);
+}
+inline bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877_mE7AB34C0288BE19306E81A86B10121730A2DF8AE (int32_t* ___0_source, StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877* ___1_destination, const RuntimeMethod* method)
+{
+	return ((  bool (*) (int32_t*, StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877*, const RuntimeMethod*))PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877_mE7AB34C0288BE19306E81A86B10121730A2DF8AE_gshared)(___0_source, ___1_destination, method);
+}
+inline bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877_m6FD8FE628D27AA611FF778F4E74A5E39039FB830 (int32_t* ___0_source, StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877* ___1_destination, const RuntimeMethod* method)
+{
+	return ((  bool (*) (int32_t*, StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877*, const RuntimeMethod*))TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877_m6FD8FE628D27AA611FF778F4E74A5E39039FB830_gshared)(___0_source, ___1_destination, method);
+}
+inline bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877_m8CE71FE7155B2ECDEF2F54AD5F681CD873046647 (int32_t* ___0_source, StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877* ___1_destination, const RuntimeMethod* method)
+{
+	return ((  bool (*) (int32_t*, StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877*, const RuntimeMethod*))TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877_m8CE71FE7155B2ECDEF2F54AD5F681CD873046647_gshared)(___0_source, ___1_destination, method);
+}
+inline bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877_mDF38EDB1534413C30BC288423FA8685C660F7B73 (int32_t ___0_source, StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877* ___1_destination, const RuntimeMethod* method)
+{
+	return ((  bool (*) (int32_t, StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877*, const RuntimeMethod*))TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877_mDF38EDB1534413C30BC288423FA8685C660F7B73_gshared)(___0_source, ___1_destination, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC TypeConverter_2_Invoke_m5605C5CB6D6279BEB748D39C6FC8167D21395FED_inline (TypeConverter_2_tE5AE35A41E59BEA91C40FA98E9F542862F75ACC2* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAngle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC_m13C2CEB692327A5A5DC3C7DBD25D665E94C1C323 (int32_t* ___0_source, Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAngle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC_mC99E72DB728408E3A7C360694F29BBDAADBB1861 (int32_t* ___0_source, Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAngle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC_m878E35AF29DE708120BFD31F16A006C08210208B (int32_t* ___0_source, Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAngle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC_mF06EFA5CB661CE159F22939F3A3D25E390139A86 (int32_t ___0_source, Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175 TypeConverter_2_Invoke_m894CBDA9C87B1A8D4330ECEB0863BD63DC0C0E45_inline (TypeConverter_2_t18376EDF934BC863388B3302EEE73F5C17AA67BF* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175_mDD1BB91B8500CA0ABA0936E5B6608FD0493D1B45 (int32_t* ___0_source, AnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175_mBB5AF8AEC80A477366CD5E47881BA30213F33592 (int32_t* ___0_source, AnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175_mC3A736EF12C039F425D36279785F45FB95B665E6 (int32_t* ___0_source, AnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175_m9D8F6DDAD5CF4F856A2428BD43EE970C8B2F0980 (int32_t ___0_source, AnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 TypeConverter_2_Invoke_m5F78108A1E58D6F68CBFD53FFAA2D29AB64A15DC_inline (TypeConverter_2_t3D5D0AB9394DF6778218A585BE5177D4C799D826* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackground_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8_mD25C860C59A92D948D888945A65824ED9B1D2580 (int32_t* ___0_source, Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackground_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8_mC891B40657B0361439A7DBE123104C7F59C70D4A (int32_t* ___0_source, Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackground_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8_mEDF8B11A63DEE5396C74AFB83F4D8F7415DAEB62 (int32_t* ___0_source, Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackground_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8_m1B53C95E9CBF13D4F7C12EB809CAEE5C6F1BE750 (int32_t ___0_source, Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56 TypeConverter_2_Invoke_mD95AAB09927001F83AFC75827E1005C11BF2CFB3_inline (TypeConverter_2_t618832D9DAF00458C678B8055F85359BAEB2F8D9* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56_mDCC096AB21B661CEA6C62A6CCE66E9D5D8597194 (int32_t* ___0_source, BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56_m126F5065FC70992A5E2060E3C6E1ED91C68A4971 (int32_t* ___0_source, BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56_m455DE3482EEFF4E94BFBE2B74213FA85567DAF70 (int32_t* ___0_source, BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56_mA199335F429E31F6096F80644855A0445BD13E87 (int32_t ___0_source, BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F TypeConverter_2_Invoke_mFE5D21A84D8DA1F01702AB40329AFFC0C262B6BE_inline (TypeConverter_2_tD7B477AF950AC1E48607069F3F32F1AA3FEBCE67* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F_m0F4B89CD634AAA5912897054B711ADC4A75A8322 (int32_t* ___0_source, BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F_m71E4C610E95022CCBCEBDDD3BD1196F30C55EABC (int32_t* ___0_source, BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F_mC5977135FAE5E1081F65F639E7BF9DF556623E06 (int32_t* ___0_source, BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F_m2B2BCFD0A41C4E3D2C8D4D2B8B7E4B78DEE07E4E (int32_t ___0_source, BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7 TypeConverter_2_Invoke_mACA87B063EABC1406EE8B1410769339D459F01B4_inline (TypeConverter_2_t87EA3C53D340B6BAF09A7C442013EBE6EE62CD07* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7_mE1145BECE9EE46562481C65C745A00293A2F546E (int32_t* ___0_source, BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7_m2AC6774735A6AC9177F5FC1133C31BE58D227C8F (int32_t* ___0_source, BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7_mA284E29E716C5FD1109C07E8B8BAA0BB600619A4 (int32_t* ___0_source, BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7_m76875FE6399A150B65B09B6A47EF5A450C3E90FF (int32_t ___0_source, BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998 TypeConverter_2_Invoke_m9BAF39F16E6AAD4EF8C162573DE8703099C94110_inline (TypeConverter_2_tB3C4FD64461BE5C9050F1B8672F8EC0B27F019CA* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998_m349F2C992100545D3A45D2D5D7CFB161547DBCB2 (int32_t* ___0_source, BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998_m8258BAAAE3124B27EED89C161232E357461B5861 (int32_t* ___0_source, BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998_mAEC5945B0233C8451765FB8153AD8B3E8D905E8B (int32_t* ___0_source, BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998_mAB5FED75B9EDF1ED519ADB538467A5EE56A4ECEC (int32_t ___0_source, BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool TypeConverter_2_Invoke_mFE2C4875035E0451188B947B0B3F1AA3A1580099_inline (TypeConverter_2_tF7C4641600DCF7D220095E745F15CFA21A341125* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mDCCC3A4DE2430F5E439D6F81C9A3E1E25D5DF3BF (int32_t* ___0_source, bool* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m4B49283E1EBF4BE0A54F56FD56F7DC4103F0CE00 (int32_t* ___0_source, bool* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mEEF4F98963F133EB672FBEF01F6A79E7252DB216 (int32_t* ___0_source, bool* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m2E3AAA53151D3B1FB77768C2EA57729B5E9AC592 (int32_t ___0_source, bool* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60 TypeConverter_2_Invoke_m44DFCD82EEC62D232FBE29F6276092C9D3F14D03_inline (TypeConverter_2_t6B56B19BC8E3FEA03615DE9DBDDFD15C70F26AA9* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60_mC06A50526464EDAFC9FC0D2087BE33885AC6A095 (int32_t* ___0_source, BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60_m48C39D667CED18C9FB411EAE227F39FEE9FFC176 (int32_t* ___0_source, BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60_m0AF8E65156A0777098F2939BC88D231A0C9840DC (int32_t* ___0_source, BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60_m70128DB770939DF8442D679AA9483A869029D6C9 (int32_t ___0_source, BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint8_t TypeConverter_2_Invoke_m2CF2029C5EDDA4D5A9F727BA606631E2572C3479_inline (TypeConverter_2_t064C076E89B3359C39368F7271C74B0E49E9DCC9* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m8341D9CAB942615B3D7004F94BB6C8A1F5296F03 (int32_t* ___0_source, uint8_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m4EF48C93AD11A9D4A5678D538C55AC416B29438B (int32_t* ___0_source, uint8_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mA32E2AC6A79F41D055EC9CDA08750C6B61CD5B59 (int32_t* ___0_source, uint8_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mE1A87940DE30AC26106DDFE00018665C5BD21AA3 (int32_t ___0_source, uint8_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppChar TypeConverter_2_Invoke_m67155F5B2652DD86F87987823F901B6DE6C14DFC_inline (TypeConverter_2_t0571FBA998EE8B3FBD133E8A0FB3D40F57BBD0F5* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisChar_t521A6F19B456D956AF452D926C32709DC03D6B17_m5B0740625333DF3E3537BFA74B94A7C4BE0BB223 (int32_t* ___0_source, Il2CppChar* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisChar_t521A6F19B456D956AF452D926C32709DC03D6B17_m1878D426B9C6C6D08072A321A04941ED31219D11 (int32_t* ___0_source, Il2CppChar* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisChar_t521A6F19B456D956AF452D926C32709DC03D6B17_m3F5C96829BF738914F62DFD5FDCE7675B67CDAB7 (int32_t* ___0_source, Il2CppChar* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisChar_t521A6F19B456D956AF452D926C32709DC03D6B17_m1CF1D301C8B996E5233CAC5B93CD468FD67BD1EE (int32_t ___0_source, Il2CppChar* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F TypeConverter_2_Invoke_m7F757FBE02F17CA8834B8501BEB762CC4B708AD3_inline (TypeConverter_2_t742CC618E624E31CA7A8FD70C91F006D802FBC24* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m03BC2EB95E1D8865B0FBF5DD759845512BF11C17 (int32_t* ___0_source, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m22F51D84DC130B53063C0F73397C723B3D4521BC (int32_t* ___0_source, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m2C1A31826162CD9AA4AE1A948EBB5EE0D4784CEA (int32_t* ___0_source, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m25D19BB4377DF3E8E38193A597C99A389D0A5040 (int32_t ___0_source, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82 TypeConverter_2_Invoke_m86EBFF3A0C9CC79E17F81DA8E2812FFAFF89B4F4_inline (TypeConverter_2_tAA85D32082714E603A255FE073B8CA82FC56BFF0* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82_mFFFBC13DAFD6F87DC2DE0A29E751DB28326C2DD8 (int32_t* ___0_source, Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82_mD915C39E141FB04E4528E8158A1608787B327F0A (int32_t* ___0_source, Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82_mC747C5EBB6FE8B7BC4EB11BD277BFE8B41B9BF1C (int32_t* ___0_source, Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82_m722FB3D44E86674DE6E194849D943E31CFB24FF1 (int32_t ___0_source, Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6 TypeConverter_2_Invoke_m2A3CBB857C642175F78E5147E800B18894B5ABFA_inline (TypeConverter_2_t8F29290D2A6CFB395DB63768D22605F698AD7E46* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCurvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6_m873E7C83A330D28F2A60FB3C9F7F70A524594536 (int32_t* ___0_source, Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCurvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6_mBB5A3406B9E08ADD38A47AAA1AE88BD5EA29B655 (int32_t* ___0_source, Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCurvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6_m8261A54B582FC5C6B6E8E4A66195B0C4CEB3B951 (int32_t* ___0_source, Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCurvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6_m22BF4DEB441652075F221ECE1C49BD52700ACA0E (int32_t ___0_source, Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D TypeConverter_2_Invoke_m4B2E9739CD96755CB7FE902E9F31B7451DB8E45B_inline (TypeConverter_2_t5CB3B34F4F836B5C4CD854EE58E2CA7C6619C924* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_m1407734DFB46A6D600DBCC911D628265236D8095 (int32_t* ___0_source, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_m5B16755007A6C0B339FEB417752694120849D25A (int32_t* ___0_source, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_m2F279AF02AAAD47E4F02E4C60E80EA21DE53BC90 (int32_t* ___0_source, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_mC8C94E6B5BED77FE2EF097E4C1B801EC2B42FD9F (int32_t ___0_source, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double TypeConverter_2_Invoke_m28904EA5BBF4EA42514540DFD8BBA7AAE670273D_inline (TypeConverter_2_t0C200E23A5B14FA27C5841D3AB68D78EF77CB41C* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDouble_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_m2C9638E3369A0F77863059A260C79565DB0C5A0C (int32_t* ___0_source, double* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDouble_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_mA35F62C648B5C4E2CDDC58B04443F5DC52A55F9C (int32_t* ___0_source, double* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDouble_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_m13AF7228AD6ECD91E33088C51325C5B5E8F32247 (int32_t* ___0_source, double* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDouble_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_m004040191BC14D32EFF1884D579535E60DFB1131 (int32_t ___0_source, double* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4 TypeConverter_2_Invoke_m6AE1CA0669958859410D9F1E9567B0DB0FB7E4AB_inline (TypeConverter_2_t0075B67DA1965E69C41D3617B74FE4C82C99203D* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4_mFC72900B0D46A4C3E02C4430DD500D83A1885934 (int32_t* ___0_source, EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4_mD8AAEF78644EAC56BE1CD4C769F57AD4A7F15679 (int32_t* ___0_source, EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4_mBBF28CB0A6A5813224A0F3F5032CD3FFC834F2F0 (int32_t* ___0_source, EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4_mB92708EAD1F0F60AD815EB2C5EEC6AB83E5226EA (int32_t ___0_source, EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD TypeConverter_2_Invoke_m00B108AC8361A5DA90CA4B2C6BBF5778CDB35DAD_inline (TypeConverter_2_t2965EE3B856504C174DEA32430767E7392B2085A* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m878C060DB16A24547D0708C2BB3E8FA52B9DB1A7 (int32_t* ___0_source, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m87DF0FA7F96420F4540F30403FE486825D026CF7 (int32_t* ___0_source, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m8EF76EE5FC92542221BB4278061AAFD4DCF4F4C5 (int32_t* ___0_source, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_mD99E245726FB71C406B4F31BB8E1BB9C1FC59022 (int32_t ___0_source, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF TypeConverter_2_Invoke_mB56F38F6180A28DCACD72C023A02F24D5CF88CCF_inline (TypeConverter_2_tCCD2D39AC783BAE3AC2911E371609EE698D2C1EA* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF_m877DE5D8625D122F17B8A6AF5704B524D12379FC (int32_t* ___0_source, FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF_m819F1D2F71EAD6084417336F431B384AAD99DFF6 (int32_t* ___0_source, FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF_mCCC5F55F3B9393F0F45D4B6D6D9863CDBC72BAB8 (int32_t* ___0_source, FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF_mB808A79334D411D88C7D1CEEB0D4C6E27CEDCF87 (int32_t ___0_source, FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C TypeConverter_2_Invoke_m61A9CCBB74647A6E2D9613CD9717E2C06D38E8C7_inline (TypeConverter_2_tE117A0DE517C12EE0C76ADC79A33B4AA0DEEC6DA* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_mE4FE1C6E9030E39274153BA86B7B1518D82F8745 (int32_t* ___0_source, FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_m297921A2B3A8D947D6A1F02990149FA80B49C166 (int32_t* ___0_source, FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_mAD0BC0818384587D1634D137929074AA81B3D780 (int32_t* ___0_source, FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_m8F299583038BB2858B374123F274C53A6154A24C (int32_t ___0_source, FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A TypeConverter_2_Invoke_m6B255B440D8D0E7AF89BE118EFDEE0BA1C48E96A_inline (TypeConverter_2_t07831B6B81315F35B8BDE616233094A222E1E171* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A_mB3D93EA3B2A87E9C8A2576750A96B14815FF9F0C (int32_t* ___0_source, GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A_mB429F462376F3EA1791FFC687F6C76FF9285CA6F (int32_t* ___0_source, GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A_mE1C9C241E52F4DCBF9D3BD7F9FD73E60E495359E (int32_t* ___0_source, GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A_m24053D250619624DD5740A87C4A92FE4B4260B6C (int32_t ___0_source, GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Guid_t TypeConverter_2_Invoke_mF1AC27A132F7193A8F18E0AED8E5D9B08EF3DDC7_inline (TypeConverter_2_t4D40B44008F2D7EC2CE99B305850C3406BD2BE3C* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGuid_t_m915B15569DA743E00621E7178E133AAE7D46DFB3 (int32_t* ___0_source, Guid_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGuid_t_m889719314F67ABBB25CFC602C468F6BBF40F5BD1 (int32_t* ___0_source, Guid_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGuid_t_mDFE1D40A7311F672BA879A4ADF7E738392DAE9C3 (int32_t* ___0_source, Guid_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGuid_t_m35F6B1A24DAF886328238C05A51AF5AC18EF83BD (int32_t ___0_source, Guid_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int16_t TypeConverter_2_Invoke_mC99B35CD5DDE29D9F22B6DE627925F19DDB448FD_inline (TypeConverter_2_t62065A76D738D68F3C6C64188686E5C309CE0941* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_m03F95667D57EB1315995E5D0A7C44036348493F8 (int32_t* ___0_source, int16_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_m407258EF86D9B5BD5101E8D64D87788C4E3E25C0 (int32_t* ___0_source, int16_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_mD159B1D8E93724C0E17F2D0C6BFFD4858F44728A (int32_t* ___0_source, int16_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_mA5E0FD81738C7009CBA13449D0CBF43C850A691B (int32_t ___0_source, int16_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t TypeConverter_2_Invoke_mB486BEADD177C4BDD6ED5E3CBDA9300C91CA01FB_inline (TypeConverter_2_tBDFB93612499933EFB8092DD838C89CF07DA5F24* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t* UnsafeUtility_As_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mAD0A99B4A7614246088B61143162AC88988615BA_inline (int32_t* ___0_from, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int64_t TypeConverter_2_Invoke_mC5B1A921A941FE6DD262F3C1943B254BAF49A339_inline (TypeConverter_2_t4FEEFD89BD6CD2054D4C0C4CDA3D6216EC167426* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_m4CD18FFAB35D8625A8ABB214B7E1E218BB20BF84 (int32_t* ___0_source, int64_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_mA4CA644E460171A93F984499EE54CF214D8789E8 (int32_t* ___0_source, int64_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_m2F3709F54094AEF9A2FE7BEFD59AC582E26D6FBE (int32_t* ___0_source, int64_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_mFD566D3DE095A6D931085FA1E6C5762BDE4E26AA (int32_t ___0_source, int64_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 TypeConverter_2_Invoke_m2F856A2D255950051F7B7CAE27F1E9373265021D_inline (TypeConverter_2_t0DF8D6A73D7031DB0FC57FCFD671F2FFAC92C1CE* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisLength_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256_mCE4BB373A3F6C05A23303408C061489711223BB5 (int32_t* ___0_source, Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisLength_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256_m0B61150C685C9F2B4A0FF90601DEADE933FF8A47 (int32_t* ___0_source, Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisLength_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256_m59DDBB447ED508BE8B9B356B7DB3B22E7C3A599B (int32_t* ___0_source, Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisLength_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256_m5EBA82F56295B3F3CAA50BC3A90FF96D8242EEA8 (int32_t ___0_source, Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD TypeConverter_2_Invoke_mF28A40EF74F93D36CBCFC3F341E3BC3E4B65673C_inline (TypeConverter_2_tB91ECCC66BB0818F85546515B79CF3A702BA53D0* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisMaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD_m0BF323475A90F330DEAFF1DD5AA5D32623F18DBF (int32_t* ___0_source, MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisMaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD_m132FC3ADDB0875394F7FD310DB3ACC114ED7ADA3 (int32_t* ___0_source, MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisMaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD_m9C5935C9E77EDFEEB432CFB91BA9529E01E8D401 (int32_t* ___0_source, MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisMaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD_m5BB5781EF701E8273036967F5BFA265AE72F2740 (int32_t ___0_source, MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3 TypeConverter_2_Invoke_mB88CA073695095C002A75ABF1A2ABDD7ECD01EB1_inline (TypeConverter_2_t5817B9B2528DC3A6C0868908397938A77DC9F431* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRatio_t66C366BD5A2636748B25C00FD6A63F40A09712B3_m2F386F38583319B1D99A3728B1961408B4C1A2EB (int32_t* ___0_source, Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRatio_t66C366BD5A2636748B25C00FD6A63F40A09712B3_mC4E9BB85D0B3B41BE9831DD7B49642ACBDD64DC0 (int32_t* ___0_source, Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRatio_t66C366BD5A2636748B25C00FD6A63F40A09712B3_mD4F05F6A51CD0024591EEBC8866373A5BD58D60C (int32_t* ___0_source, Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRatio_t66C366BD5A2636748B25C00FD6A63F40A09712B3_m0667FF2D298ACD0F43423D51B8461DF7B82A80A4 (int32_t ___0_source, Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7 TypeConverter_2_Invoke_mDCB1A65694319FFD88681D12A7C32DC522C30AD9_inline (TypeConverter_2_tB233B7255DD5EA135E9D5A37072C98F8C7CC25B8* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_mBA14B31FFD2AADD36359FD06E5AC4222B7171AEC (int32_t* ___0_source, Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_m0EB7C412F7ECDA193875B19EC1B927D92AC77C30 (int32_t* ___0_source, Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_m1B68B87A43E1DB373016DC3382A14556D2B20105 (int32_t* ___0_source, Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_m73481310478A1675EB5CD22E4496502EDE88E09A (int32_t ___0_source, Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int8_t TypeConverter_2_Invoke_mEFFDC0591A778EB64C06F2660748E72EA283EB27_inline (TypeConverter_2_t246E25AD703C2F21816C791880926DBB16FC196E* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_mDFE3BABBA5F8B584C64E7873F56CC49471E8D72E (int32_t* ___0_source, int8_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_m407A8C2ED3FE146BA003C2325B4165D7D3CBBC59 (int32_t* ___0_source, int8_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_m27E4863699E41A3296270E89B47DFE6CE5CFBB7E (int32_t* ___0_source, int8_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_mB2A220C89F39971C9F126E87602FAA5820BD306A (int32_t ___0_source, int8_t* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7 TypeConverter_2_Invoke_mB39848F5D7228AE6775CD6DC2F226A96E65C6A3C_inline (TypeConverter_2_t07C660EC42A372447B6B878D334115EB0C5C9BF3* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisScale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7_mCFD7302CB56867B0B66659E628B45F1CCED415A2 (int32_t* ___0_source, Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisScale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7_mF70FD83DE4332261045714FC0EC153BB0223C644 (int32_t* ___0_source, Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisScale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7_mF5CC2424F84EB66A8E032E0AA6E2FBD7F50C5923 (int32_t* ___0_source, Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisScale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7_m05CA29B752EEA9A1A194EDDDB34D1DCF88F8ECBB (int32_t ___0_source, Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float TypeConverter_2_Invoke_m3E766EACB87E60B05C879A81E78C34B33873673C_inline (TypeConverter_2_t7C4A929D01C295C18E2222C94C9320F450324032* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m9E4081EBBDE11A952906BA44DDF4D4CD51DD9755 (int32_t* ___0_source, float* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m01864C9664D71F284D59ED75417D67D7FF6D8CAD (int32_t* ___0_source, float* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mC823CDD617790CD75601D4F893433C760BCA11AE (int32_t* ___0_source, float* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m8A67722CB728FF436A9F8CE7BE4DFD1760860362 (int32_t ___0_source, float* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B TypeConverter_2_Invoke_m66A4EE3BFF354874CC0ED0992A2725B45D68E575_inline (TypeConverter_2_tADF6A4836725C633BBFA22370870557530E95D1E* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B_m1F0DFBA9246D76F07B3DC48A266013A9FF27F11E (int32_t* ___0_source, StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B_mF1F7E5F7B13EB7037A93757EB40546B0DFD07271 (int32_t* ___0_source, StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B_mD175CD771F33A91B27AD97764CD303AF2666241F (int32_t* ___0_source, StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B_m0F6BF55995C3A66749F399301CFD006ACAC385BB (int32_t ___0_source, StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3 TypeConverter_2_Invoke_mB2B7052FA06A3A976F0EE7302EF275F61F5779E5_inline (TypeConverter_2_t28A2AFB9492DC656E6C0D6B8D2B102BE228D31D9* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3_mF962DC771A47E7AAC970A88D35AF7C2F28193CAD (int32_t* ___0_source, StyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3_mEA9623BF718222DC3780078A85F1D2FED7F00475 (int32_t* ___0_source, StyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3_m25E9864F33694014B5F6469FC49DBE50E70FD46E (int32_t* ___0_source, StyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3_mB66155B0A19A80CC26DD6A78776F7C041DA355EF (int32_t ___0_source, StyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866 TypeConverter_2_Invoke_m99014FD900810C25DFA39D083B14934BD251560C_inline (TypeConverter_2_t750F5D145399464DA900F3267F740186CE84C39F* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866_m152B8496687FC26F53CCF31340542DEC177BB650 (int32_t* ___0_source, StyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866_m83A076ABF4B1D28F102D033E026070F553D8DCED (int32_t* ___0_source, StyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866_mD41EBC6075E62065E3BB2FCEE05EBF71F972C2E5 (int32_t* ___0_source, StyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866_m6F3AD31723AA7BE643DB103B821444124B660FF8 (int32_t ___0_source, StyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008 TypeConverter_2_Invoke_mD5C9EF9BE346CE42AFD7D7FBF6337419255BBBD7_inline (TypeConverter_2_t8F0A6DE9D980D10EC8B484442BC7F0A28305893F* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008_m212CC81DEDEAF372BF0305CE1D625B5D3DDF2408 (int32_t* ___0_source, StyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008_m031E70507789DF67296A7A21386B327DDAD05DD8 (int32_t* ___0_source, StyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008_m657356E77DCADC17224764B08803EAF6A6E6079A (int32_t* ___0_source, StyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008_m72CFC54A4E15FFEBB4BB534CD055A25D0AAF790B (int32_t ___0_source, StyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91 TypeConverter_2_Invoke_mF79C9B0F965A29117A1C37FCE289EB981C877354_inline (TypeConverter_2_t5B0DFF56BC7D989518709E3EEE791C1CE7204689* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91_mDD9FB7F771560B71FD6E5F381CD6A7CCA71B0112 (int32_t* ___0_source, StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91_mCE1F3AA25AC8B9DA9A5A73E283C073A25C683263 (int32_t* ___0_source, StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91_mC4914512300380A8E827A3885F9E997518826732 (int32_t* ___0_source, StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91_mEF665F641232133E7A66E625A2852E2DC01D33C3 (int32_t ___0_source, StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910 TypeConverter_2_Invoke_m945CC0F3EA23BC25A6F690E45CCD26303D1F0A64_inline (TypeConverter_2_t824A116593679BF2D74AE5D1C228556618917EB5* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910_m2CAB542FF89D83BB92976D5FC0153D95681D3E73 (int32_t* ___0_source, StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910_m38E69BD551441C55D3D907A1444122A11C10B69F (int32_t* ___0_source, StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910_mAF79F64884E1714BB728475F7B6F1A4BB4E06AA5 (int32_t* ___0_source, StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910_m251BB650C3B39657E3489DB264B7CD133006E727 (int32_t ___0_source, StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610 TypeConverter_2_Invoke_m761D3D76B34038C69263CCF93B4A47F1062D1FB4_inline (TypeConverter_2_tF654CA7C25E5FF8033A406AC119158CD784F5F9C* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610_mCDAF905C0164414EC80130BCF5EAE14AC016532B (int32_t* ___0_source, StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610_mF3A96EC9431368F3B06B989EA24A6C6E42107DF3 (int32_t* ___0_source, StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610_mB326DD38302C5E856971D0340B2EFAA3C81B8EA9 (int32_t* ___0_source, StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610_mBDA4A862434C9DD6129E4ACC663357B71F509E28 (int32_t ___0_source, StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB TypeConverter_2_Invoke_m039630E2469B34A8F346A75092E4C8C56A7B662F_inline (TypeConverter_2_t92FDFBA20940A3EFD0B7629579F510B0393683D6* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCurvature_tF452D70186064738327498A306939590ACD3B5EB_m840B78ED42643EEE2681CD1D3BC355F65EECFAD6 (int32_t* ___0_source, StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCurvature_tF452D70186064738327498A306939590ACD3B5EB_mA031A07477B0AB4BE8963771DBC59DD6543443D4 (int32_t* ___0_source, StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCurvature_tF452D70186064738327498A306939590ACD3B5EB_m8DB71A4D4F1C96143EEFBC6845E955EEF73EC311 (int32_t* ___0_source, StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCurvature_tF452D70186064738327498A306939590ACD3B5EB_m40B033D076E2B864DCF39C5AE3C6B0DE411FDE7B (int32_t ___0_source, StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 TypeConverter_2_Invoke_mEC9DBF777FFF073AE83AE1066F270FEFB01AF947_inline (TypeConverter_2_t928497CB1DDBDF5783515B43158AA49EFD7E9287* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841_m9921AFF4FF3BC49D0299A6DF5845B6CE2585B16F (int32_t* ___0_source, StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841_m323E3DB04B9F440FBB4E63DF16C09917B88C769D (int32_t* ___0_source, StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841_m70A0BF250259F10BEE1B58B6885AA07582779038 (int32_t* ___0_source, StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841_m8EE7B2994655DB78A28D7D448E7E3AD34AA39087 (int32_t ___0_source, StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C TypeConverter_2_Invoke_mD82EC942C86E10589375D856FD12E21BD69A3B3F_inline (TypeConverter_2_tB037E076EA5119513D7191A840C9EC7B6633A636* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C_m4B363BF0638E1933A26C5615871909668A9C66D4 (int32_t* ___0_source, StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C_mD2136F4F4A212A80216AAC340453461B31803D11 (int32_t* ___0_source, StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C_mC39D9BE8C722D2179E76CCD03885921C0D6C8B89 (int32_t* ___0_source, StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C_m91E669E5414D38E436B0C4028498AB4C317CC658 (int32_t ___0_source, StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4 TypeConverter_2_Invoke_m68F3897024BAE5461C4D7A1615FB6F1EC7F0DA30_inline (TypeConverter_2_t1E887E3C6B96287B7514F8830FB4BC8DEBAF674C* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_mC220B40B6E2BAA26A1B042C59BAF2ED5E0E7135D (int32_t* ___0_source, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_mB3BA6926D12222B00EC45A6EC228187B7F6902BB (int32_t* ___0_source, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_m1CC4517AAD7CA68334ECF93FF0BBD717017DF6F6 (int32_t* ___0_source, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_m942DC2E4727CFDBC3B506F159FD6D76AC2F421C7 (int32_t ___0_source, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E TypeConverter_2_Invoke_m05ED68EFC67368382A81D4B48ECEB5BF0D8D0AFB_inline (TypeConverter_2_t4A0146DF9473AB53125952FDEDF3E70C8AE25197* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E_m663B6134EDE1918F6B07DE6538C8354634806415 (int32_t* ___0_source, StyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E_mE74446835CE1FB833426855775F647F563BA0B15 (int32_t* ___0_source, StyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E_m026B474ACEBC4F6AFD2FC66968AE1CB541370B4E (int32_t* ___0_source, StyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E_m1B065353447C852E3139C67DD9220C96C2928E1F (int32_t ___0_source, StyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D TypeConverter_2_Invoke_mC7C4E5D40F22F5956E03CEAEEC2178BC9417985C_inline (TypeConverter_2_t1BAB5ACB399E7310BA9F79696DC6E60A0048000E* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D_m34E960DF56C46BBCCD68C6DF4BEE39FC662791DF (int32_t* ___0_source, StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D_m6EC4B5AE135C4E00EBEF37B8EC0319E36458980D (int32_t* ___0_source, StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D_m46B288F51CFDAF47C2197CB0CC4E6859920ED00E (int32_t* ___0_source, StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D_m18EF38731F6F299089E89292E276617F10063094 (int32_t ___0_source, StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 TypeConverter_2_Invoke_m3834238AE01F8DE35133B8296A5A701BD94E1B5C_inline (TypeConverter_2_tC880EE55B1C8F76FB9ED54B692744B537991F562* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8_m672E8025CAB2CF5ADA4B83452C83426796F27CE8 (int32_t* ___0_source, StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8_m77E90E29C346A2282EC8094662A7641D6258B878 (int32_t* ___0_source, StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8_m11EBDE5002529E67A4DA14466F6B6378E95D1A1C (int32_t* ___0_source, StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8_m067A1EB57D65DAF3E6FD037EDA2D103541C633AA (int32_t ___0_source, StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471 TypeConverter_2_Invoke_m5A31116C94A9762E74952E69BC459B8CB06EEB27_inline (TypeConverter_2_tDCA48907C75FE9C8E88A4C5D2CB9272BC391165F* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471_mB1E770A2993C597513139DBA619DA5B6AC58BD96 (int32_t* ___0_source, StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471_mBFFF3C1AB6F335FCDD940613C9E158078404D784 (int32_t* ___0_source, StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471_mF84644C8BEDCC318722CEAE188DE988B64AA6EC4 (int32_t* ___0_source, StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471_mA8EC3E5254C1654EAF72E1B2243AF01B9735600B (int32_t ___0_source, StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF TypeConverter_2_Invoke_m6E553E3250270EB918BC8363185463FA15C37EE6_inline (TypeConverter_2_t76CF1FEA14E648E0609EC53D6E8290F576E1C93F* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF_m474B421680061B9B2FDA01078D3365744DD91EFB (int32_t* ___0_source, StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF_m8F20379383E32D6F036F5B3F3B1992F04FDC90C7 (int32_t* ___0_source, StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF_mE2C8C0ABC16F8CE33C55D7E9B647DEE109B4E9EF (int32_t* ___0_source, StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF_mFC1EE7CA9F178064261E2E035888A9C5E9B653E5 (int32_t ___0_source, StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906 TypeConverter_2_Invoke_m14DE7719F8D336D7F7744B9774EAA11E2BD5C1C5_inline (TypeConverter_2_t878C06D4DEC1EE169A9A81F32C0F9EBFAE4D101F* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906_mB33CF4AF09E1C332869D923EDC20B436E4366771 (int32_t* ___0_source, StyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906_m48807DD58D47D1C057B98295B35925FB4138CB0C (int32_t* ___0_source, StyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906_m5A31524ED97C404D0A054D703CF972AF102F968B (int32_t* ___0_source, StyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906_mF8804FF84224675E37376E37C60C4829C7828DDC (int32_t ___0_source, StyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B TypeConverter_2_Invoke_mD1A02136E71D7CC4B5BA2963BC651D46D81EAF14_inline (TypeConverter_2_tCE19234528CFBF3FDB82A52B7F2A4E1BEC812078* __this, int32_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B_m538F2087ACA78140BB3AD55F3FFE51CD0756CE46 (int32_t* ___0_source, StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B_mAC0273C1F9ACDA3BDF0BC3D5EDE2D94A987BD6FD (int32_t* ___0_source, StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B_mB30080D73032AE87B79675B499D83654C66AC0E5 (int32_t* ___0_source, StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B* ___1_destination, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B_m56AD3D67D5B677D2A5DA4C0040FA4373E80C7AF3 (int32_t ___0_source, StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B* ___1_destination, const RuntimeMethod* method) ;
+inline StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229* UnsafeUtilityInternal_As_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229_mE31F24E0A9127AAE699086CE8223B478606BFFF6_inline (int32_t* ___0_from, const RuntimeMethod* method)
+{
+	return ((  StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229* (*) (int32_t*, const RuntimeMethod*))UnsafeUtilityInternal_As_TisIl2CppFullySharedGenericAny_TisIl2CppFullySharedGenericAny_mE1CA751887466B801BE69083C2B0EA3EDE41FF9B_fshared_inline)(___0_from, method);
+}
+inline StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877* UnsafeUtilityInternal_As_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877_m6AB93FAC6BBD54C3899FB3A16C5F1C05826E390C_inline (int32_t* ___0_from, const RuntimeMethod* method)
+{
+	return ((  StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877* (*) (int32_t*, const RuntimeMethod*))UnsafeUtilityInternal_As_TisIl2CppFullySharedGenericAny_TisIl2CppFullySharedGenericAny_mE1CA751887466B801BE69083C2B0EA3EDE41FF9B_fshared_inline)(___0_from, method);
+}
+inline int32_t* UnsafeUtilityInternal_As_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mE69F70BA8B1ACDD13A1618C8AD81256FE391509A_inline (int32_t* ___0_from, const RuntimeMethod* method)
+{
+	return ((  int32_t* (*) (int32_t*, const RuntimeMethod*))UnsafeUtilityInternal_As_TisIl2CppFullySharedGenericAny_TisIl2CppFullySharedGenericAny_mE1CA751887466B801BE69083C2B0EA3EDE41FF9B_fshared_inline)(___0_from, method);
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C_m582C6CF0E4AAB8BE11D8F0F0930CB2AFB1D8DD3C (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_tAE28C9DC4E06429315D1A83FCC55E3E160492012* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_tAE28C9DC4E06429315D1A83FCC55E3E160492012*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C* L_7 = ___2_destination;
+		TypeConverter_2_tAE28C9DC4E06429315D1A83FCC55E3E160492012* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C L_10;
+		L_10 = TypeConverter_2_Invoke_mA6B92539879F7A87A49E514F234E9C5244CDB65E_inline(L_8, L_9, NULL);
+		*(StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C*)L_7 = L_10;
+		Il2CppCodeGenWriteBarrier((void**)&(((StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C*)L_7)->___m_Value), (void*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C_mF1F2346665B268EB4A12516231899FCA38D9CBBC(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C_mB2A37A5D26BECEAC8B7808C71C5B1E003B4D809D(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C_m28883DE59B5D796C28DC17B21EA0E024C813ACFB(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C_mA3AC74AD32C5AAF6F2AA1BE78412B483EDD5C03C(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4_mBC29E92A56977D0FB2C40AFB528A97D7E1A74239 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t1B59A5BABF7C3B3EF7FA0AE08F9950AE18B9EB83* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t1B59A5BABF7C3B3EF7FA0AE08F9950AE18B9EB83*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4* L_7 = ___2_destination;
+		TypeConverter_2_t1B59A5BABF7C3B3EF7FA0AE08F9950AE18B9EB83* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4 L_10;
+		L_10 = TypeConverter_2_Invoke_m2CC94CE4BE6E7283EC778D4C3E6059CE5AC01180_inline(L_8, L_9, NULL);
+		*(StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4*)L_7 = L_10;
+		Il2CppCodeGenWriteBarrier((void**)&(((StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4*)L_7)->___m_Value), (void*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4_m80A569D859D5642438CA123F140FA4FCE5CF4EED(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4_mE9ACF50A3675F16262D22F1A0D786D4860E3ACA7(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4_m21E5D187553BFF1D859784481BF47A691342E8AB(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4_mD800BEE251D500ED7EA262814FF2FA3681435121(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229_mB25A9E5CDF6636324CC223BC2550435B31C09EC2_gshared (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t8FAD6A32E75883F61BABC21A599388AF500A4082* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t8FAD6A32E75883F61BABC21A599388AF500A4082*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229* L_7 = ___2_destination;
+		TypeConverter_2_t8FAD6A32E75883F61BABC21A599388AF500A4082* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229 L_10;
+		L_10 = TypeConverter_2_Invoke_m79B5AD2D57C97D70D0DD64566328A3C3391DD594_inline(L_8, L_9, NULL);
+		*(StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229*)L_7 = L_10;
+		Il2CppCodeGenWriteBarrier((void**)&(((StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229*)L_7)->___m_Value), (void*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		bool L_11 = (il2cpp_rgctx_data(method->rgctx_data, 3)) == (il2cpp_rgctx_data(method->rgctx_data, 1));
+		if (!L_11)
+		{
+			goto IL_0062;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:289>
+		StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229* L_12 = ___2_destination;
+		int32_t* L_13 = ___1_source;
+		StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229* L_14;
+		L_14 = UnsafeUtility_As_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229_mC1122615E6D3843B7A060771800222CAAFBB8BC5_inline(L_13, NULL);
+		StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229 L_15 = (*(StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229*)L_14);
+		*(StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229*)L_12 = L_15;
+		Il2CppCodeGenWriteBarrier((void**)&(((StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229*)L_12)->___m_Value), (void*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:290>
+		return (bool)1;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_16 = ___1_source;
+		StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229* L_17 = ___2_destination;
+		bool L_18;
+		L_18 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229_mE882E2C228FBF17E5A0A322AE2394526B1045697(L_16, L_17, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_18)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_19 = ___1_source;
+		StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229* L_20 = ___2_destination;
+		bool L_21;
+		L_21 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229_m4B5F30084A18898A153A3484D136DD2BB555D7F0(L_19, L_20, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_21)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_22 = ___1_source;
+		StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229* L_23 = ___2_destination;
+		bool L_24;
+		L_24 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229_mD91360057413321C1601182F0EB6399076859FC8(L_22, L_23, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_24)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_25 = ___1_source;
+		int32_t L_26 = (*(int32_t*)L_25);
+		StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229* L_27 = ___2_destination;
+		bool L_28;
+		L_28 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229_mEA3C84220D05755AC180FC1D7C88AD14323FF314(L_26, L_27, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_28)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229* L_29 = ___2_destination;
+		il2cpp_codegen_initobj(L_29, sizeof(StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877_mF72FD47224A8D916074B15CEE77D7C7D32DED821_gshared (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_tED9C5831F75D025BD9C2330C7F5B27F792700229* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_tED9C5831F75D025BD9C2330C7F5B27F792700229*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877* L_7 = ___2_destination;
+		TypeConverter_2_tED9C5831F75D025BD9C2330C7F5B27F792700229* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877 L_10;
+		L_10 = TypeConverter_2_Invoke_m7AD9C6EBA8918271316225976D091E2289EDB5B1_inline(L_8, L_9, NULL);
+		*(StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877*)L_7 = L_10;
+		Il2CppCodeGenWriteBarrier((void**)&(((StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877*)L_7)->___m_Value), (void*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		bool L_11 = (il2cpp_rgctx_data(method->rgctx_data, 3)) == (il2cpp_rgctx_data(method->rgctx_data, 1));
+		if (!L_11)
+		{
+			goto IL_0062;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:289>
+		StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877* L_12 = ___2_destination;
+		int32_t* L_13 = ___1_source;
+		StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877* L_14;
+		L_14 = UnsafeUtility_As_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877_m1068C1A982BDE6DA346B610AA50A976C99C09360_inline(L_13, NULL);
+		StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877 L_15 = (*(StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877*)L_14);
+		*(StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877*)L_12 = L_15;
+		Il2CppCodeGenWriteBarrier((void**)&(((StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877*)L_12)->___m_Value), (void*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:290>
+		return (bool)1;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_16 = ___1_source;
+		StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877* L_17 = ___2_destination;
+		bool L_18;
+		L_18 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877_mE7AB34C0288BE19306E81A86B10121730A2DF8AE(L_16, L_17, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_18)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_19 = ___1_source;
+		StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877* L_20 = ___2_destination;
+		bool L_21;
+		L_21 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877_m6FD8FE628D27AA611FF778F4E74A5E39039FB830(L_19, L_20, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_21)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_22 = ___1_source;
+		StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877* L_23 = ___2_destination;
+		bool L_24;
+		L_24 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877_m8CE71FE7155B2ECDEF2F54AD5F681CD873046647(L_22, L_23, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_24)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_25 = ___1_source;
+		int32_t L_26 = (*(int32_t*)L_25);
+		StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877* L_27 = ___2_destination;
+		bool L_28;
+		L_28 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877_mDF38EDB1534413C30BC288423FA8685C660F7B73(L_26, L_27, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_28)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877* L_29 = ___2_destination;
+		il2cpp_codegen_initobj(L_29, sizeof(StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAngle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC_mA8F5A34F98AD1D72AC6A966CBD1435A81D2E04F4 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_tE5AE35A41E59BEA91C40FA98E9F542862F75ACC2* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_tE5AE35A41E59BEA91C40FA98E9F542862F75ACC2*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC* L_7 = ___2_destination;
+		TypeConverter_2_tE5AE35A41E59BEA91C40FA98E9F542862F75ACC2* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC L_10;
+		L_10 = TypeConverter_2_Invoke_m5605C5CB6D6279BEB748D39C6FC8167D21395FED_inline(L_8, L_9, NULL);
+		*(Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAngle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC_m13C2CEB692327A5A5DC3C7DBD25D665E94C1C323(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAngle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC_mC99E72DB728408E3A7C360694F29BBDAADBB1861(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAngle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC_m878E35AF29DE708120BFD31F16A006C08210208B(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAngle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC_mF06EFA5CB661CE159F22939F3A3D25E390139A86(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175_m526E70A7821DEF58F0247808EA1A5FFBE0925110 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, AnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	AnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t18376EDF934BC863388B3302EEE73F5C17AA67BF* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t18376EDF934BC863388B3302EEE73F5C17AA67BF*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		AnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175* L_7 = ___2_destination;
+		TypeConverter_2_t18376EDF934BC863388B3302EEE73F5C17AA67BF* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		AnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175 L_10;
+		L_10 = TypeConverter_2_Invoke_m894CBDA9C87B1A8D4330ECEB0863BD63DC0C0E45_inline(L_8, L_9, NULL);
+		*(AnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		AnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175_mDD1BB91B8500CA0ABA0936E5B6608FD0493D1B45(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		AnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175_mBB5AF8AEC80A477366CD5E47881BA30213F33592(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		AnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175_mC3A736EF12C039F425D36279785F45FB95B665E6(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		AnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisAnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175_m9D8F6DDAD5CF4F856A2428BD43EE970C8B2F0980(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		AnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(AnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackground_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8_m51ED425ECF93B5AF65D5A3334CC13B571E7E058F (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t3D5D0AB9394DF6778218A585BE5177D4C799D826* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t3D5D0AB9394DF6778218A585BE5177D4C799D826*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8* L_7 = ___2_destination;
+		TypeConverter_2_t3D5D0AB9394DF6778218A585BE5177D4C799D826* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 L_10;
+		L_10 = TypeConverter_2_Invoke_m5F78108A1E58D6F68CBFD53FFAA2D29AB64A15DC_inline(L_8, L_9, NULL);
+		*(Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8*)L_7 = L_10;
+		Il2CppCodeGenWriteBarrier((void**)&(((Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8*)L_7)->___m_Texture), (void*)NULL);
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&(((Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8*)L_7)->___m_Sprite), (void*)NULL);
+		#endif
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&(((Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8*)L_7)->___m_RenderTexture), (void*)NULL);
+		#endif
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&(((Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8*)L_7)->___m_VectorImage), (void*)NULL);
+		#endif
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&((&(((Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8*)L_7)->___m_Gradient))->___m_Stops), (void*)NULL);
+		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackground_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8_mD25C860C59A92D948D888945A65824ED9B1D2580(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackground_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8_mC891B40657B0361439A7DBE123104C7F59C70D4A(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackground_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8_mEDF8B11A63DEE5396C74AFB83F4D8F7415DAEB62(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackground_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8_m1B53C95E9CBF13D4F7C12EB809CAEE5C6F1BE750(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56_mE7ECCC7419DF2A00A99BBA874187E75678795F2E (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t618832D9DAF00458C678B8055F85359BAEB2F8D9* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t618832D9DAF00458C678B8055F85359BAEB2F8D9*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56* L_7 = ___2_destination;
+		TypeConverter_2_t618832D9DAF00458C678B8055F85359BAEB2F8D9* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56 L_10;
+		L_10 = TypeConverter_2_Invoke_mD95AAB09927001F83AFC75827E1005C11BF2CFB3_inline(L_8, L_9, NULL);
+		*(BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56_mDCC096AB21B661CEA6C62A6CCE66E9D5D8597194(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56_m126F5065FC70992A5E2060E3C6E1ED91C68A4971(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56_m455DE3482EEFF4E94BFBE2B74213FA85567DAF70(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56_mA199335F429E31F6096F80644855A0445BD13E87(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F_mBEDA78474E1D2F38011614DF2B22504A3F9226D6 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_tD7B477AF950AC1E48607069F3F32F1AA3FEBCE67* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_tD7B477AF950AC1E48607069F3F32F1AA3FEBCE67*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F* L_7 = ___2_destination;
+		TypeConverter_2_tD7B477AF950AC1E48607069F3F32F1AA3FEBCE67* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F L_10;
+		L_10 = TypeConverter_2_Invoke_mFE5D21A84D8DA1F01702AB40329AFFC0C262B6BE_inline(L_8, L_9, NULL);
+		*(BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F_m0F4B89CD634AAA5912897054B711ADC4A75A8322(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F_m71E4C610E95022CCBCEBDDD3BD1196F30C55EABC(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F_mC5977135FAE5E1081F65F639E7BF9DF556623E06(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F_m2B2BCFD0A41C4E3D2C8D4D2B8B7E4B78DEE07E4E(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7_m926BEBBF95C99B2EBD126301798594461DDEED53 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t87EA3C53D340B6BAF09A7C442013EBE6EE62CD07* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t87EA3C53D340B6BAF09A7C442013EBE6EE62CD07*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7* L_7 = ___2_destination;
+		TypeConverter_2_t87EA3C53D340B6BAF09A7C442013EBE6EE62CD07* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7 L_10;
+		L_10 = TypeConverter_2_Invoke_mACA87B063EABC1406EE8B1410769339D459F01B4_inline(L_8, L_9, NULL);
+		*(BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7_mE1145BECE9EE46562481C65C745A00293A2F546E(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7_m2AC6774735A6AC9177F5FC1133C31BE58D227C8F(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7_mA284E29E716C5FD1109C07E8B8BAA0BB600619A4(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7_m76875FE6399A150B65B09B6A47EF5A450C3E90FF(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998_mCFF93168CFBECCF81C2D7360ADE9BC7EB5A19183 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_tB3C4FD64461BE5C9050F1B8672F8EC0B27F019CA* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_tB3C4FD64461BE5C9050F1B8672F8EC0B27F019CA*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998* L_7 = ___2_destination;
+		TypeConverter_2_tB3C4FD64461BE5C9050F1B8672F8EC0B27F019CA* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998 L_10;
+		L_10 = TypeConverter_2_Invoke_m9BAF39F16E6AAD4EF8C162573DE8703099C94110_inline(L_8, L_9, NULL);
+		*(BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998_m349F2C992100545D3A45D2D5D7CFB161547DBCB2(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998_m8258BAAAE3124B27EED89C161232E357461B5861(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998_mAEC5945B0233C8451765FB8153AD8B3E8D905E8B(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998_mAB5FED75B9EDF1ED519ADB538467A5EE56A4ECEC(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m53BE07772251B96C0FD9FA8EE540E2B5D7BBD3A1 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, bool* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	bool V_1 = false;
+	TypeConverter_2_tF7C4641600DCF7D220095E745F15CFA21A341125* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_tF7C4641600DCF7D220095E745F15CFA21A341125*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		bool* L_7 = ___2_destination;
+		TypeConverter_2_tF7C4641600DCF7D220095E745F15CFA21A341125* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		bool L_10;
+		L_10 = TypeConverter_2_Invoke_mFE2C4875035E0451188B947B0B3F1AA3A1580099_inline(L_8, L_9, NULL);
+		*(bool*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		bool* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mDCCC3A4DE2430F5E439D6F81C9A3E1E25D5DF3BF(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		bool* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m4B49283E1EBF4BE0A54F56FD56F7DC4103F0CE00(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		bool* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mEEF4F98963F133EB672FBEF01F6A79E7252DB216(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		bool* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m2E3AAA53151D3B1FB77768C2EA57729B5E9AC592(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		bool* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(bool));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60_m570DC9EC9BCE957EAA95104FCC18B3207C583238 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t6B56B19BC8E3FEA03615DE9DBDDFD15C70F26AA9* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t6B56B19BC8E3FEA03615DE9DBDDFD15C70F26AA9*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60* L_7 = ___2_destination;
+		TypeConverter_2_t6B56B19BC8E3FEA03615DE9DBDDFD15C70F26AA9* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60 L_10;
+		L_10 = TypeConverter_2_Invoke_m44DFCD82EEC62D232FBE29F6276092C9D3F14D03_inline(L_8, L_9, NULL);
+		*(BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60_mC06A50526464EDAFC9FC0D2087BE33885AC6A095(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60_m48C39D667CED18C9FB411EAE227F39FEE9FFC176(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60_m0AF8E65156A0777098F2939BC88D231A0C9840DC(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisBoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60_m70128DB770939DF8442D679AA9483A869029D6C9(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m3AAFF208AF6DC80F5DC1731B9C0E596DAA07ACD1 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, uint8_t* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	uint8_t V_1 = 0x0;
+	TypeConverter_2_t064C076E89B3359C39368F7271C74B0E49E9DCC9* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t064C076E89B3359C39368F7271C74B0E49E9DCC9*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		uint8_t* L_7 = ___2_destination;
+		TypeConverter_2_t064C076E89B3359C39368F7271C74B0E49E9DCC9* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		uint8_t L_10;
+		L_10 = TypeConverter_2_Invoke_m2CF2029C5EDDA4D5A9F727BA606631E2572C3479_inline(L_8, L_9, NULL);
+		*(uint8_t*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		uint8_t* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m8341D9CAB942615B3D7004F94BB6C8A1F5296F03(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		uint8_t* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m4EF48C93AD11A9D4A5678D538C55AC416B29438B(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		uint8_t* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mA32E2AC6A79F41D055EC9CDA08750C6B61CD5B59(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		uint8_t* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mE1A87940DE30AC26106DDFE00018665C5BD21AA3(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		uint8_t* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(uint8_t));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisChar_t521A6F19B456D956AF452D926C32709DC03D6B17_mC73C401E09387AC385484AC50997B1AC80DD6DA9 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, Il2CppChar* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	Il2CppChar V_1 = 0x0;
+	TypeConverter_2_t0571FBA998EE8B3FBD133E8A0FB3D40F57BBD0F5* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t0571FBA998EE8B3FBD133E8A0FB3D40F57BBD0F5*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		Il2CppChar* L_7 = ___2_destination;
+		TypeConverter_2_t0571FBA998EE8B3FBD133E8A0FB3D40F57BBD0F5* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		Il2CppChar L_10;
+		L_10 = TypeConverter_2_Invoke_m67155F5B2652DD86F87987823F901B6DE6C14DFC_inline(L_8, L_9, NULL);
+		*(Il2CppChar*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		Il2CppChar* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisChar_t521A6F19B456D956AF452D926C32709DC03D6B17_m5B0740625333DF3E3537BFA74B94A7C4BE0BB223(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		Il2CppChar* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisChar_t521A6F19B456D956AF452D926C32709DC03D6B17_m1878D426B9C6C6D08072A321A04941ED31219D11(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		Il2CppChar* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisChar_t521A6F19B456D956AF452D926C32709DC03D6B17_m3F5C96829BF738914F62DFD5FDCE7675B67CDAB7(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		Il2CppChar* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisChar_t521A6F19B456D956AF452D926C32709DC03D6B17_m1CF1D301C8B996E5233CAC5B93CD468FD67BD1EE(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		Il2CppChar* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(Il2CppChar));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_mCFD76014444B270F9171256FE8B8C9AD989CD4E0 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t742CC618E624E31CA7A8FD70C91F006D802FBC24* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t742CC618E624E31CA7A8FD70C91F006D802FBC24*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_7 = ___2_destination;
+		TypeConverter_2_t742CC618E624E31CA7A8FD70C91F006D802FBC24* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_10;
+		L_10 = TypeConverter_2_Invoke_m7F757FBE02F17CA8834B8501BEB762CC4B708AD3_inline(L_8, L_9, NULL);
+		*(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m03BC2EB95E1D8865B0FBF5DD759845512BF11C17(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m22F51D84DC130B53063C0F73397C723B3D4521BC(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m2C1A31826162CD9AA4AE1A948EBB5EE0D4784CEA(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m25D19BB4377DF3E8E38193A597C99A389D0A5040(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82_m35A55B73324528CC26597FEADE44B49475C95BC3 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_tAA85D32082714E603A255FE073B8CA82FC56BFF0* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_tAA85D32082714E603A255FE073B8CA82FC56BFF0*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82* L_7 = ___2_destination;
+		TypeConverter_2_tAA85D32082714E603A255FE073B8CA82FC56BFF0* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82 L_10;
+		L_10 = TypeConverter_2_Invoke_m86EBFF3A0C9CC79E17F81DA8E2812FFAFF89B4F4_inline(L_8, L_9, NULL);
+		*(Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82_mFFFBC13DAFD6F87DC2DE0A29E751DB28326C2DD8(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82_mD915C39E141FB04E4528E8158A1608787B327F0A(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82_mC747C5EBB6FE8B7BC4EB11BD277BFE8B41B9BF1C(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82_m722FB3D44E86674DE6E194849D943E31CFB24FF1(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCurvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6_mCEFACD09B88D316A48BEEDE1779BE7B22E6A95B9 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t8F29290D2A6CFB395DB63768D22605F698AD7E46* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t8F29290D2A6CFB395DB63768D22605F698AD7E46*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6* L_7 = ___2_destination;
+		TypeConverter_2_t8F29290D2A6CFB395DB63768D22605F698AD7E46* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6 L_10;
+		L_10 = TypeConverter_2_Invoke_m2A3CBB857C642175F78E5147E800B18894B5ABFA_inline(L_8, L_9, NULL);
+		*(Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCurvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6_m873E7C83A330D28F2A60FB3C9F7F70A524594536(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCurvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6_mBB5A3406B9E08ADD38A47AAA1AE88BD5EA29B655(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCurvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6_m8261A54B582FC5C6B6E8E4A66195B0C4CEB3B951(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisCurvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6_m22BF4DEB441652075F221ECE1C49BD52700ACA0E(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_m40724B3471BF668A0FC6487CDC8D4B9D8311E164 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t5CB3B34F4F836B5C4CD854EE58E2CA7C6619C924* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t5CB3B34F4F836B5C4CD854EE58E2CA7C6619C924*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D* L_7 = ___2_destination;
+		TypeConverter_2_t5CB3B34F4F836B5C4CD854EE58E2CA7C6619C924* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_10;
+		L_10 = TypeConverter_2_Invoke_m4B2E9739CD96755CB7FE902E9F31B7451DB8E45B_inline(L_8, L_9, NULL);
+		*(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_m1407734DFB46A6D600DBCC911D628265236D8095(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_m5B16755007A6C0B339FEB417752694120849D25A(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_m2F279AF02AAAD47E4F02E4C60E80EA21DE53BC90(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_mC8C94E6B5BED77FE2EF097E4C1B801EC2B42FD9F(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDouble_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_m3146075B70E4929401748DCEF0F89B336536BECE (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, double* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	double V_1 = 0.0;
+	TypeConverter_2_t0C200E23A5B14FA27C5841D3AB68D78EF77CB41C* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t0C200E23A5B14FA27C5841D3AB68D78EF77CB41C*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		double* L_7 = ___2_destination;
+		TypeConverter_2_t0C200E23A5B14FA27C5841D3AB68D78EF77CB41C* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		double L_10;
+		L_10 = TypeConverter_2_Invoke_m28904EA5BBF4EA42514540DFD8BBA7AAE670273D_inline(L_8, L_9, NULL);
+		*(double*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		double* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDouble_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_m2C9638E3369A0F77863059A260C79565DB0C5A0C(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		double* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDouble_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_mA35F62C648B5C4E2CDDC58B04443F5DC52A55F9C(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		double* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDouble_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_m13AF7228AD6ECD91E33088C51325C5B5E8F32247(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		double* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisDouble_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_m004040191BC14D32EFF1884D579535E60DFB1131(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		double* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(double));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4_mC7A605009558914C3EC0E8297DFDED42F7B6ED79 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t0075B67DA1965E69C41D3617B74FE4C82C99203D* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t0075B67DA1965E69C41D3617B74FE4C82C99203D*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4* L_7 = ___2_destination;
+		TypeConverter_2_t0075B67DA1965E69C41D3617B74FE4C82C99203D* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4 L_10;
+		L_10 = TypeConverter_2_Invoke_m6AE1CA0669958859410D9F1E9567B0DB0FB7E4AB_inline(L_8, L_9, NULL);
+		*(EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4_mFC72900B0D46A4C3E02C4430DD500D83A1885934(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4_mD8AAEF78644EAC56BE1CD4C769F57AD4A7F15679(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4_mBBF28CB0A6A5813224A0F3F5032CD3FFC834F2F0(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4_mB92708EAD1F0F60AD815EB2C5EEC6AB83E5226EA(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m398D03000FC9600577C7434B0509BDE4C13EA951 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t2965EE3B856504C174DEA32430767E7392B2085A* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t2965EE3B856504C174DEA32430767E7392B2085A*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* L_7 = ___2_destination;
+		TypeConverter_2_t2965EE3B856504C174DEA32430767E7392B2085A* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD L_10;
+		L_10 = TypeConverter_2_Invoke_m00B108AC8361A5DA90CA4B2C6BBF5778CDB35DAD_inline(L_8, L_9, NULL);
+		*(Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m878C060DB16A24547D0708C2BB3E8FA52B9DB1A7(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m87DF0FA7F96420F4540F30403FE486825D026CF7(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m8EF76EE5FC92542221BB4278061AAFD4DCF4F4C5(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_mD99E245726FB71C406B4F31BB8E1BB9C1FC59022(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF_m25172CB806D74A2F9B1BFEEEE6CA9DA5A07F6115 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_tCCD2D39AC783BAE3AC2911E371609EE698D2C1EA* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_tCCD2D39AC783BAE3AC2911E371609EE698D2C1EA*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF* L_7 = ___2_destination;
+		TypeConverter_2_tCCD2D39AC783BAE3AC2911E371609EE698D2C1EA* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF L_10;
+		L_10 = TypeConverter_2_Invoke_mB56F38F6180A28DCACD72C023A02F24D5CF88CCF_inline(L_8, L_9, NULL);
+		*(FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF*)L_7 = L_10;
+		Il2CppCodeGenWriteBarrier((void**)&(((FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF*)L_7)->___m_CustomDefinition), (void*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF_m877DE5D8625D122F17B8A6AF5704B524D12379FC(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF_m819F1D2F71EAD6084417336F431B384AAD99DFF6(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF_mCCC5F55F3B9393F0F45D4B6D6D9863CDBC72BAB8(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF_mB808A79334D411D88C7D1CEEB0D4C6E27CEDCF87(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_m245ADF30EF4834C416B1C3CFC9BBFFAFDF559034 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_tE117A0DE517C12EE0C76ADC79A33B4AA0DEEC6DA* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_tE117A0DE517C12EE0C76ADC79A33B4AA0DEEC6DA*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* L_7 = ___2_destination;
+		TypeConverter_2_tE117A0DE517C12EE0C76ADC79A33B4AA0DEEC6DA* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C L_10;
+		L_10 = TypeConverter_2_Invoke_m61A9CCBB74647A6E2D9613CD9717E2C06D38E8C7_inline(L_8, L_9, NULL);
+		*(FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C*)L_7 = L_10;
+		Il2CppCodeGenWriteBarrier((void**)&(((FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C*)L_7)->___m_Font), (void*)NULL);
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&(((FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C*)L_7)->___m_FontAsset), (void*)NULL);
+		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_mE4FE1C6E9030E39274153BA86B7B1518D82F8745(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_m297921A2B3A8D947D6A1F02990149FA80B49C166(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_mAD0BC0818384587D1634D137929074AA81B3D780(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisFontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C_m8F299583038BB2858B374123F274C53A6154A24C(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A_m4C0A40EB661085A7D6E7CF19A5BFF2E3798CFA58 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t07831B6B81315F35B8BDE616233094A222E1E171* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t07831B6B81315F35B8BDE616233094A222E1E171*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A* L_7 = ___2_destination;
+		TypeConverter_2_t07831B6B81315F35B8BDE616233094A222E1E171* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A L_10;
+		L_10 = TypeConverter_2_Invoke_m6B255B440D8D0E7AF89BE118EFDEE0BA1C48E96A_inline(L_8, L_9, NULL);
+		*(GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A_mB3D93EA3B2A87E9C8A2576750A96B14815FF9F0C(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A_mB429F462376F3EA1791FFC687F6C76FF9285CA6F(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A_mE1C9C241E52F4DCBF9D3BD7F9FD73E60E495359E(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A_m24053D250619624DD5740A87C4A92FE4B4260B6C(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGuid_t_m60636F25E74555A5160F0370C63F29C88453F0EB (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, Guid_t* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	Guid_t V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t4D40B44008F2D7EC2CE99B305850C3406BD2BE3C* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t4D40B44008F2D7EC2CE99B305850C3406BD2BE3C*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		Guid_t* L_7 = ___2_destination;
+		TypeConverter_2_t4D40B44008F2D7EC2CE99B305850C3406BD2BE3C* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		Guid_t L_10;
+		L_10 = TypeConverter_2_Invoke_mF1AC27A132F7193A8F18E0AED8E5D9B08EF3DDC7_inline(L_8, L_9, NULL);
+		*(Guid_t*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		Guid_t* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGuid_t_m915B15569DA743E00621E7178E133AAE7D46DFB3(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		Guid_t* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGuid_t_m889719314F67ABBB25CFC602C468F6BBF40F5BD1(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		Guid_t* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGuid_t_mDFE1D40A7311F672BA879A4ADF7E738392DAE9C3(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		Guid_t* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisGuid_t_m35F6B1A24DAF886328238C05A51AF5AC18EF83BD(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		Guid_t* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(Guid_t));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_m122EBFDC7C3D21C2275CC0E52D9CE46DCF9D37C6 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, int16_t* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	int16_t V_1 = 0;
+	TypeConverter_2_t62065A76D738D68F3C6C64188686E5C309CE0941* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t62065A76D738D68F3C6C64188686E5C309CE0941*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		int16_t* L_7 = ___2_destination;
+		TypeConverter_2_t62065A76D738D68F3C6C64188686E5C309CE0941* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		int16_t L_10;
+		L_10 = TypeConverter_2_Invoke_mC99B35CD5DDE29D9F22B6DE627925F19DDB448FD_inline(L_8, L_9, NULL);
+		*(int16_t*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		int16_t* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_m03F95667D57EB1315995E5D0A7C44036348493F8(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		int16_t* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_m407258EF86D9B5BD5101E8D64D87788C4E3E25C0(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		int16_t* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_mD159B1D8E93724C0E17F2D0C6BFFD4858F44728A(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		int16_t* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_mA5E0FD81738C7009CBA13449D0CBF43C850A691B(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		int16_t* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(int16_t));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mD7F2912F380D06432EC9B878E5EB8961B46E20D7 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, int32_t* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	int32_t V_1 = 0;
+	TypeConverter_2_tBDFB93612499933EFB8092DD838C89CF07DA5F24* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_tBDFB93612499933EFB8092DD838C89CF07DA5F24*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		int32_t* L_7 = ___2_destination;
+		TypeConverter_2_tBDFB93612499933EFB8092DD838C89CF07DA5F24* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		int32_t L_10;
+		L_10 = TypeConverter_2_Invoke_mB486BEADD177C4BDD6ED5E3CBDA9300C91CA01FB_inline(L_8, L_9, NULL);
+		*(int32_t*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:289>
+		int32_t* L_11 = ___2_destination;
+		int32_t* L_12 = ___1_source;
+		int32_t* L_13;
+		L_13 = UnsafeUtility_As_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mAD0A99B4A7614246088B61143162AC88988615BA_inline(L_12, NULL);
+		int32_t L_14 = (*(int32_t*)L_13);
+		*(int32_t*)L_11 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:290>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_m949E2E401845AF0F0F822602BA2E4A84C400FB8F (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, int64_t* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	int64_t V_1 = 0;
+	TypeConverter_2_t4FEEFD89BD6CD2054D4C0C4CDA3D6216EC167426* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t4FEEFD89BD6CD2054D4C0C4CDA3D6216EC167426*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		int64_t* L_7 = ___2_destination;
+		TypeConverter_2_t4FEEFD89BD6CD2054D4C0C4CDA3D6216EC167426* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		int64_t L_10;
+		L_10 = TypeConverter_2_Invoke_mC5B1A921A941FE6DD262F3C1943B254BAF49A339_inline(L_8, L_9, NULL);
+		*(int64_t*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		int64_t* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_m4CD18FFAB35D8625A8ABB214B7E1E218BB20BF84(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		int64_t* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_mA4CA644E460171A93F984499EE54CF214D8789E8(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		int64_t* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_m2F3709F54094AEF9A2FE7BEFD59AC582E26D6FBE(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		int64_t* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_mFD566D3DE095A6D931085FA1E6C5762BDE4E26AA(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		int64_t* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(int64_t));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisLength_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256_m3F507AF40729A72CA5DB5593AB0AAD1A2B6A6997 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t0DF8D6A73D7031DB0FC57FCFD671F2FFAC92C1CE* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t0DF8D6A73D7031DB0FC57FCFD671F2FFAC92C1CE*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256* L_7 = ___2_destination;
+		TypeConverter_2_t0DF8D6A73D7031DB0FC57FCFD671F2FFAC92C1CE* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 L_10;
+		L_10 = TypeConverter_2_Invoke_m2F856A2D255950051F7B7CAE27F1E9373265021D_inline(L_8, L_9, NULL);
+		*(Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisLength_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256_mCE4BB373A3F6C05A23303408C061489711223BB5(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisLength_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256_m0B61150C685C9F2B4A0FF90601DEADE933FF8A47(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisLength_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256_m59DDBB447ED508BE8B9B356B7DB3B22E7C3A599B(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisLength_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256_m5EBA82F56295B3F3CAA50BC3A90FF96D8242EEA8(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisMaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD_m45A77964F140DB6DB975B49772B5F594C7EE02D7 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_tB91ECCC66BB0818F85546515B79CF3A702BA53D0* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_tB91ECCC66BB0818F85546515B79CF3A702BA53D0*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD* L_7 = ___2_destination;
+		TypeConverter_2_tB91ECCC66BB0818F85546515B79CF3A702BA53D0* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD L_10;
+		L_10 = TypeConverter_2_Invoke_mF28A40EF74F93D36CBCFC3F341E3BC3E4B65673C_inline(L_8, L_9, NULL);
+		*(MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD*)L_7 = L_10;
+		Il2CppCodeGenWriteBarrier((void**)&(((MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD*)L_7)->___m_Material), (void*)NULL);
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&(((MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD*)L_7)->___propertyValues), (void*)NULL);
+		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisMaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD_m0BF323475A90F330DEAFF1DD5AA5D32623F18DBF(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisMaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD_m132FC3ADDB0875394F7FD310DB3ACC114ED7ADA3(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisMaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD_m9C5935C9E77EDFEEB432CFB91BA9529E01E8D401(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisMaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD_m5BB5781EF701E8273036967F5BFA265AE72F2740(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRatio_t66C366BD5A2636748B25C00FD6A63F40A09712B3_m6900506DF5E06267A9443BEA1373B35B64C94370 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t5817B9B2528DC3A6C0868908397938A77DC9F431* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t5817B9B2528DC3A6C0868908397938A77DC9F431*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3* L_7 = ___2_destination;
+		TypeConverter_2_t5817B9B2528DC3A6C0868908397938A77DC9F431* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3 L_10;
+		L_10 = TypeConverter_2_Invoke_mB88CA073695095C002A75ABF1A2ABDD7ECD01EB1_inline(L_8, L_9, NULL);
+		*(Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRatio_t66C366BD5A2636748B25C00FD6A63F40A09712B3_m2F386F38583319B1D99A3728B1961408B4C1A2EB(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRatio_t66C366BD5A2636748B25C00FD6A63F40A09712B3_mC4E9BB85D0B3B41BE9831DD7B49642ACBDD64DC0(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRatio_t66C366BD5A2636748B25C00FD6A63F40A09712B3_mD4F05F6A51CD0024591EEBC8866373A5BD58D60C(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRatio_t66C366BD5A2636748B25C00FD6A63F40A09712B3_m0667FF2D298ACD0F43423D51B8461DF7B82A80A4(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_m6C430648D7DB3E38F2F5028F8D5048C8E7EC6B05 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_tB233B7255DD5EA135E9D5A37072C98F8C7CC25B8* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_tB233B7255DD5EA135E9D5A37072C98F8C7CC25B8*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7* L_7 = ___2_destination;
+		TypeConverter_2_tB233B7255DD5EA135E9D5A37072C98F8C7CC25B8* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7 L_10;
+		L_10 = TypeConverter_2_Invoke_mDCB1A65694319FFD88681D12A7C32DC522C30AD9_inline(L_8, L_9, NULL);
+		*(Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_mBA14B31FFD2AADD36359FD06E5AC4222B7171AEC(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_m0EB7C412F7ECDA193875B19EC1B927D92AC77C30(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_m1B68B87A43E1DB373016DC3382A14556D2B20105(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisRotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7_m73481310478A1675EB5CD22E4496502EDE88E09A(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_m17290C32273014859CF2D6AF241905F84BD9263C (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, int8_t* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	int8_t V_1 = 0x0;
+	TypeConverter_2_t246E25AD703C2F21816C791880926DBB16FC196E* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t246E25AD703C2F21816C791880926DBB16FC196E*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		int8_t* L_7 = ___2_destination;
+		TypeConverter_2_t246E25AD703C2F21816C791880926DBB16FC196E* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		int8_t L_10;
+		L_10 = TypeConverter_2_Invoke_mEFFDC0591A778EB64C06F2660748E72EA283EB27_inline(L_8, L_9, NULL);
+		*(int8_t*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		int8_t* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_mDFE3BABBA5F8B584C64E7873F56CC49471E8D72E(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		int8_t* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_m407A8C2ED3FE146BA003C2325B4165D7D3CBBC59(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		int8_t* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_m27E4863699E41A3296270E89B47DFE6CE5CFBB7E(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		int8_t* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_mB2A220C89F39971C9F126E87602FAA5820BD306A(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		int8_t* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(int8_t));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisScale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7_m72FC74D3C61A57A9C129D51FBC87BB8D2E29F751 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t07C660EC42A372447B6B878D334115EB0C5C9BF3* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t07C660EC42A372447B6B878D334115EB0C5C9BF3*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7* L_7 = ___2_destination;
+		TypeConverter_2_t07C660EC42A372447B6B878D334115EB0C5C9BF3* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7 L_10;
+		L_10 = TypeConverter_2_Invoke_mB39848F5D7228AE6775CD6DC2F226A96E65C6A3C_inline(L_8, L_9, NULL);
+		*(Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisScale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7_mCFD7302CB56867B0B66659E628B45F1CCED415A2(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisScale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7_mF70FD83DE4332261045714FC0EC153BB0223C644(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisScale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7_mF5CC2424F84EB66A8E032E0AA6E2FBD7F50C5923(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisScale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7_m05CA29B752EEA9A1A194EDDDB34D1DCF88F8ECBB(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mC68292A729090596A16E8CA6B0C1EB1CD7DB7517 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, float* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	float V_1 = 0.0f;
+	TypeConverter_2_t7C4A929D01C295C18E2222C94C9320F450324032* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t7C4A929D01C295C18E2222C94C9320F450324032*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		float* L_7 = ___2_destination;
+		TypeConverter_2_t7C4A929D01C295C18E2222C94C9320F450324032* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		float L_10;
+		L_10 = TypeConverter_2_Invoke_m3E766EACB87E60B05C879A81E78C34B33873673C_inline(L_8, L_9, NULL);
+		*(float*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		float* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m9E4081EBBDE11A952906BA44DDF4D4CD51DD9755(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		float* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m01864C9664D71F284D59ED75417D67D7FF6D8CAD(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		float* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mC823CDD617790CD75601D4F893433C760BCA11AE(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		float* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m8A67722CB728FF436A9F8CE7BE4DFD1760860362(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		float* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(float));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B_mD01AD46E06D86A46F4B4A6A41267C1AD0FDE11A5 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_tADF6A4836725C633BBFA22370870557530E95D1E* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_tADF6A4836725C633BBFA22370870557530E95D1E*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* L_7 = ___2_destination;
+		TypeConverter_2_tADF6A4836725C633BBFA22370870557530E95D1E* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B L_10;
+		L_10 = TypeConverter_2_Invoke_m66A4EE3BFF354874CC0ED0992A2725B45D68E575_inline(L_8, L_9, NULL);
+		*(StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B*)L_7 = L_10;
+		Il2CppCodeGenWriteBarrier((void**)&((&(((StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B*)L_7)->___m_Value))->___m_Texture), (void*)NULL);
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&((&(((StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B*)L_7)->___m_Value))->___m_Sprite), (void*)NULL);
+		#endif
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&((&(((StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B*)L_7)->___m_Value))->___m_RenderTexture), (void*)NULL);
+		#endif
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&((&(((StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B*)L_7)->___m_Value))->___m_VectorImage), (void*)NULL);
+		#endif
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&((&((&(((StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B*)L_7)->___m_Value))->___m_Gradient))->___m_Stops), (void*)NULL);
+		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B_m1F0DFBA9246D76F07B3DC48A266013A9FF27F11E(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B_mF1F7E5F7B13EB7037A93757EB40546B0DFD07271(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B_mD175CD771F33A91B27AD97764CD303AF2666241F(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B_m0F6BF55995C3A66749F399301CFD006ACAC385BB(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3_m3D5CD74BF287367CA71AC3ACCDAC400A67392635 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, StyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	StyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t28A2AFB9492DC656E6C0D6B8D2B102BE228D31D9* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t28A2AFB9492DC656E6C0D6B8D2B102BE228D31D9*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		StyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3* L_7 = ___2_destination;
+		TypeConverter_2_t28A2AFB9492DC656E6C0D6B8D2B102BE228D31D9* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		StyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3 L_10;
+		L_10 = TypeConverter_2_Invoke_mB2B7052FA06A3A976F0EE7302EF275F61F5779E5_inline(L_8, L_9, NULL);
+		*(StyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		StyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3_mF962DC771A47E7AAC970A88D35AF7C2F28193CAD(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		StyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3_mEA9623BF718222DC3780078A85F1D2FED7F00475(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		StyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3_m25E9864F33694014B5F6469FC49DBE50E70FD46E(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		StyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3_mB66155B0A19A80CC26DD6A78776F7C041DA355EF(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		StyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(StyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866_m603DAD7D636F941DE8A042CFA68A3EFEE6E0F79C (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, StyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	StyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t750F5D145399464DA900F3267F740186CE84C39F* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t750F5D145399464DA900F3267F740186CE84C39F*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		StyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866* L_7 = ___2_destination;
+		TypeConverter_2_t750F5D145399464DA900F3267F740186CE84C39F* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		StyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866 L_10;
+		L_10 = TypeConverter_2_Invoke_m99014FD900810C25DFA39D083B14934BD251560C_inline(L_8, L_9, NULL);
+		*(StyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		StyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866_m152B8496687FC26F53CCF31340542DEC177BB650(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		StyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866_m83A076ABF4B1D28F102D033E026070F553D8DCED(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		StyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866_mD41EBC6075E62065E3BB2FCEE05EBF71F972C2E5(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		StyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866_m6F3AD31723AA7BE643DB103B821444124B660FF8(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		StyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(StyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008_m9E5359CC593C6F3A478090E8B5114A30EC1520E3 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, StyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	StyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t8F0A6DE9D980D10EC8B484442BC7F0A28305893F* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t8F0A6DE9D980D10EC8B484442BC7F0A28305893F*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		StyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008* L_7 = ___2_destination;
+		TypeConverter_2_t8F0A6DE9D980D10EC8B484442BC7F0A28305893F* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		StyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008 L_10;
+		L_10 = TypeConverter_2_Invoke_mD5C9EF9BE346CE42AFD7D7FBF6337419255BBBD7_inline(L_8, L_9, NULL);
+		*(StyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		StyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008_m212CC81DEDEAF372BF0305CE1D625B5D3DDF2408(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		StyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008_m031E70507789DF67296A7A21386B327DDAD05DD8(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		StyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008_m657356E77DCADC17224764B08803EAF6A6E6079A(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		StyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008_m72CFC54A4E15FFEBB4BB534CD055A25D0AAF790B(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		StyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(StyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91_m9E76CCFDB7A4FBE1BA00920FC163C9C315D6EC25 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t5B0DFF56BC7D989518709E3EEE791C1CE7204689* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t5B0DFF56BC7D989518709E3EEE791C1CE7204689*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91* L_7 = ___2_destination;
+		TypeConverter_2_t5B0DFF56BC7D989518709E3EEE791C1CE7204689* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91 L_10;
+		L_10 = TypeConverter_2_Invoke_mF79C9B0F965A29117A1C37FCE289EB981C877354_inline(L_8, L_9, NULL);
+		*(StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91_mDD9FB7F771560B71FD6E5F381CD6A7CCA71B0112(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91_mCE1F3AA25AC8B9DA9A5A73E283C073A25C683263(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91_mC4914512300380A8E827A3885F9E997518826732(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91_mEF665F641232133E7A66E625A2852E2DC01D33C3(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910_m8610431324DBA91E26A98204CC243E7B2E9B3995 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t824A116593679BF2D74AE5D1C228556618917EB5* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t824A116593679BF2D74AE5D1C228556618917EB5*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910* L_7 = ___2_destination;
+		TypeConverter_2_t824A116593679BF2D74AE5D1C228556618917EB5* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910 L_10;
+		L_10 = TypeConverter_2_Invoke_m945CC0F3EA23BC25A6F690E45CCD26303D1F0A64_inline(L_8, L_9, NULL);
+		*(StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910_m2CAB542FF89D83BB92976D5FC0153D95681D3E73(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910_m38E69BD551441C55D3D907A1444122A11C10B69F(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910_mAF79F64884E1714BB728475F7B6F1A4BB4E06AA5(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910_m251BB650C3B39657E3489DB264B7CD133006E727(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610_m18DFA2E698A1ACDAB0F6F7C1730C693398B9E3A5 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_tF654CA7C25E5FF8033A406AC119158CD784F5F9C* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_tF654CA7C25E5FF8033A406AC119158CD784F5F9C*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610* L_7 = ___2_destination;
+		TypeConverter_2_tF654CA7C25E5FF8033A406AC119158CD784F5F9C* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610 L_10;
+		L_10 = TypeConverter_2_Invoke_m761D3D76B34038C69263CCF93B4A47F1062D1FB4_inline(L_8, L_9, NULL);
+		*(StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610_mCDAF905C0164414EC80130BCF5EAE14AC016532B(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610_mF3A96EC9431368F3B06B989EA24A6C6E42107DF3(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610_mB326DD38302C5E856971D0340B2EFAA3C81B8EA9(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610_mBDA4A862434C9DD6129E4ACC663357B71F509E28(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCurvature_tF452D70186064738327498A306939590ACD3B5EB_m3628E1D6520FBB7411FDC8AEF97D39A9B7C4EB4B (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t92FDFBA20940A3EFD0B7629579F510B0393683D6* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t92FDFBA20940A3EFD0B7629579F510B0393683D6*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB* L_7 = ___2_destination;
+		TypeConverter_2_t92FDFBA20940A3EFD0B7629579F510B0393683D6* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB L_10;
+		L_10 = TypeConverter_2_Invoke_m039630E2469B34A8F346A75092E4C8C56A7B662F_inline(L_8, L_9, NULL);
+		*(StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCurvature_tF452D70186064738327498A306939590ACD3B5EB_m840B78ED42643EEE2681CD1D3BC355F65EECFAD6(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCurvature_tF452D70186064738327498A306939590ACD3B5EB_mA031A07477B0AB4BE8963771DBC59DD6543443D4(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCurvature_tF452D70186064738327498A306939590ACD3B5EB_m8DB71A4D4F1C96143EEFBC6845E955EEF73EC311(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleCurvature_tF452D70186064738327498A306939590ACD3B5EB_m40B033D076E2B864DCF39C5AE3C6B0DE411FDE7B(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841_m49E1903333590EA2E157D4DB4CBA02BCE21F1656 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t928497CB1DDBDF5783515B43158AA49EFD7E9287* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t928497CB1DDBDF5783515B43158AA49EFD7E9287*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841* L_7 = ___2_destination;
+		TypeConverter_2_t928497CB1DDBDF5783515B43158AA49EFD7E9287* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 L_10;
+		L_10 = TypeConverter_2_Invoke_mEC9DBF777FFF073AE83AE1066F270FEFB01AF947_inline(L_8, L_9, NULL);
+		*(StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841_m9921AFF4FF3BC49D0299A6DF5845B6CE2585B16F(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841_m323E3DB04B9F440FBB4E63DF16C09917B88C769D(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841_m70A0BF250259F10BEE1B58B6885AA07582779038(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841_m8EE7B2994655DB78A28D7D448E7E3AD34AA39087(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C_m68A23D472B5BDA142A98D043CE8A735485663EFA (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_tB037E076EA5119513D7191A840C9EC7B6633A636* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_tB037E076EA5119513D7191A840C9EC7B6633A636*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C* L_7 = ___2_destination;
+		TypeConverter_2_tB037E076EA5119513D7191A840C9EC7B6633A636* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C L_10;
+		L_10 = TypeConverter_2_Invoke_mD82EC942C86E10589375D856FD12E21BD69A3B3F_inline(L_8, L_9, NULL);
+		*(StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C*)L_7 = L_10;
+		Il2CppCodeGenWriteBarrier((void**)&(((StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C*)L_7)->___m_Value), (void*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C_m4B363BF0638E1933A26C5615871909668A9C66D4(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C_mD2136F4F4A212A80216AAC340453461B31803D11(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C_mC39D9BE8C722D2179E76CCD03885921C0D6C8B89(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C_m91E669E5414D38E436B0C4028498AB4C317CC658(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_mA12BD28803BD933660FA5F338518A49E4C157D17 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t1E887E3C6B96287B7514F8830FB4BC8DEBAF674C* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t1E887E3C6B96287B7514F8830FB4BC8DEBAF674C*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* L_7 = ___2_destination;
+		TypeConverter_2_t1E887E3C6B96287B7514F8830FB4BC8DEBAF674C* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4 L_10;
+		L_10 = TypeConverter_2_Invoke_m68F3897024BAE5461C4D7A1615FB6F1EC7F0DA30_inline(L_8, L_9, NULL);
+		*(StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4*)L_7 = L_10;
+		Il2CppCodeGenWriteBarrier((void**)&((&(((StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4*)L_7)->___m_Value))->___m_Font), (void*)NULL);
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&((&(((StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4*)L_7)->___m_Value))->___m_FontAsset), (void*)NULL);
+		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_mC220B40B6E2BAA26A1B042C59BAF2ED5E0E7135D(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_mB3BA6926D12222B00EC45A6EC228187B7F6902BB(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_m1CC4517AAD7CA68334ECF93FF0BBD717017DF6F6(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4_m942DC2E4727CFDBC3B506F159FD6D76AC2F421C7(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E_m42997E410FB24C910895BF3727C22DAD70BD02DF (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, StyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	StyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t4A0146DF9473AB53125952FDEDF3E70C8AE25197* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t4A0146DF9473AB53125952FDEDF3E70C8AE25197*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		StyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E* L_7 = ___2_destination;
+		TypeConverter_2_t4A0146DF9473AB53125952FDEDF3E70C8AE25197* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		StyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E L_10;
+		L_10 = TypeConverter_2_Invoke_m05ED68EFC67368382A81D4B48ECEB5BF0D8D0AFB_inline(L_8, L_9, NULL);
+		*(StyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		StyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E_m663B6134EDE1918F6B07DE6538C8354634806415(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		StyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E_mE74446835CE1FB833426855775F647F563BA0B15(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		StyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E_m026B474ACEBC4F6AFD2FC66968AE1CB541370B4E(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		StyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E_m1B065353447C852E3139C67DD9220C96C2928E1F(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		StyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(StyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D_m11BCC8A5FD27A02686AAD22D3ACAD0504C151B3E (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t1BAB5ACB399E7310BA9F79696DC6E60A0048000E* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t1BAB5ACB399E7310BA9F79696DC6E60A0048000E*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D* L_7 = ___2_destination;
+		TypeConverter_2_t1BAB5ACB399E7310BA9F79696DC6E60A0048000E* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D L_10;
+		L_10 = TypeConverter_2_Invoke_mC7C4E5D40F22F5956E03CEAEEC2178BC9417985C_inline(L_8, L_9, NULL);
+		*(StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D_m34E960DF56C46BBCCD68C6DF4BEE39FC662791DF(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D_m6EC4B5AE135C4E00EBEF37B8EC0319E36458980D(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D_m46B288F51CFDAF47C2197CB0CC4E6859920ED00E(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D_m18EF38731F6F299089E89292E276617F10063094(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8_mD08AEC0D01822C98981FCC80EA28BBE6CAC8347F (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_tC880EE55B1C8F76FB9ED54B692744B537991F562* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_tC880EE55B1C8F76FB9ED54B692744B537991F562*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8* L_7 = ___2_destination;
+		TypeConverter_2_tC880EE55B1C8F76FB9ED54B692744B537991F562* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 L_10;
+		L_10 = TypeConverter_2_Invoke_m3834238AE01F8DE35133B8296A5A701BD94E1B5C_inline(L_8, L_9, NULL);
+		*(StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8_m672E8025CAB2CF5ADA4B83452C83426796F27CE8(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8_m77E90E29C346A2282EC8094662A7641D6258B878(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8_m11EBDE5002529E67A4DA14466F6B6378E95D1A1C(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8_m067A1EB57D65DAF3E6FD037EDA2D103541C633AA(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471_m60038F4E3440829C047A61A3E0504860B84CC35D (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_tDCA48907C75FE9C8E88A4C5D2CB9272BC391165F* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_tDCA48907C75FE9C8E88A4C5D2CB9272BC391165F*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471* L_7 = ___2_destination;
+		TypeConverter_2_tDCA48907C75FE9C8E88A4C5D2CB9272BC391165F* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471 L_10;
+		L_10 = TypeConverter_2_Invoke_m5A31116C94A9762E74952E69BC459B8CB06EEB27_inline(L_8, L_9, NULL);
+		*(StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471*)L_7 = L_10;
+		Il2CppCodeGenWriteBarrier((void**)&((&(((StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471*)L_7)->___m_Value))->___m_Material), (void*)NULL);
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&((&(((StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471*)L_7)->___m_Value))->___propertyValues), (void*)NULL);
+		#endif
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471_mB1E770A2993C597513139DBA619DA5B6AC58BD96(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471_mBFFF3C1AB6F335FCDD940613C9E158078404D784(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471_mF84644C8BEDCC318722CEAE188DE988B64AA6EC4(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471_mA8EC3E5254C1654EAF72E1B2243AF01B9735600B(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF_mE0F188C480DBE8F0E14E2F9ECA9C308A6D298DDE (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t76CF1FEA14E648E0609EC53D6E8290F576E1C93F* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t76CF1FEA14E648E0609EC53D6E8290F576E1C93F*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF* L_7 = ___2_destination;
+		TypeConverter_2_t76CF1FEA14E648E0609EC53D6E8290F576E1C93F* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF L_10;
+		L_10 = TypeConverter_2_Invoke_m6E553E3250270EB918BC8363185463FA15C37EE6_inline(L_8, L_9, NULL);
+		*(StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF*)L_7 = L_10;
+		Il2CppCodeGenWriteBarrier((void**)&(((StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF*)L_7)->___U3CnameU3Ek__BackingField), (void*)NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF_m474B421680061B9B2FDA01078D3365744DD91EFB(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF_m8F20379383E32D6F036F5B3F3B1992F04FDC90C7(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF_mE2C8C0ABC16F8CE33C55D7E9B647DEE109B4E9EF(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF_mFC1EE7CA9F178064261E2E035888A9C5E9B653E5(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906_m91111173B2C984F1D2EA2BF76F6E1620DC964717 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, StyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	StyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_t878C06D4DEC1EE169A9A81F32C0F9EBFAE4D101F* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_t878C06D4DEC1EE169A9A81F32C0F9EBFAE4D101F*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		StyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906* L_7 = ___2_destination;
+		TypeConverter_2_t878C06D4DEC1EE169A9A81F32C0F9EBFAE4D101F* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		StyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906 L_10;
+		L_10 = TypeConverter_2_Invoke_m14DE7719F8D336D7F7744B9774EAA11E2BD5C1C5_inline(L_8, L_9, NULL);
+		*(StyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		StyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906_mB33CF4AF09E1C332869D923EDC20B436E4366771(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		StyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906_m48807DD58D47D1C057B98295B35925FB4138CB0C(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		StyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906_m5A31524ED97C404D0A054D703CF972AF102F968B(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		StyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906_mF8804FF84224675E37376E37C60C4829C7828DDC(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		StyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(StyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TypeConversion_TryConvert_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B_mB2BCA5C970D174EB7167DE5786A570C5CB0CC943 (ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* ___0_registry, int32_t* ___1_source, StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B* ___2_destination, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	Delegate_t* V_0 = NULL;
+	StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	TypeConverter_2_tCE19234528CFBF3FDB82A52B7F2A4E1BEC812078* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:280>
+		ConversionRegistry_tBB92E13DAE967B31A341845C05EC88A2603E6426* L_0 = ___0_registry;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 0)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_2;
+		L_2 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_1, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 2)) };
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		bool L_5;
+		L_5 = ConversionRegistry_TryGetConverter_mA5C88244D7C991C10AE5940EA5829BC20B3781CD(L_0, L_2, L_4, (&V_0), NULL);
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:282>
+		Delegate_t* L_6 = V_0;
+		V_2 = ((TypeConverter_2_tCE19234528CFBF3FDB82A52B7F2A4E1BEC812078*)Castclass((RuntimeObject*)L_6, il2cpp_rgctx_data(method->rgctx_data, 4)));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:283>
+		StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B* L_7 = ___2_destination;
+		TypeConverter_2_tCE19234528CFBF3FDB82A52B7F2A4E1BEC812078* L_8 = V_2;
+		int32_t* L_9 = ___1_source;
+		NullCheck(L_8);
+		StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B L_10;
+		L_10 = TypeConverter_2_Invoke_mD1A02136E71D7CC4B5BA2963BC651D46D81EAF14_inline(L_8, L_9, NULL);
+		*(StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B*)L_7 = L_10;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:284>
+		return (bool)1;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:287>
+		goto IL_0062;
+	}
+
+IL_0062:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:293>
+		int32_t* L_11 = ___1_source;
+		StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B* L_12 = ___2_destination;
+		bool L_13;
+		L_13 = PrimitivesConverters_TryConvertPrimitiveOrString_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B_m538F2087ACA78140BB3AD55F3FFE51CD0756CE46(L_11, L_12, il2cpp_rgctx_method(method->rgctx_data, 7));
+		if (!L_13)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:294>
+		return (bool)1;
+	}
+
+IL_006d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:296>
+		int32_t* L_14 = ___1_source;
+		StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B* L_15 = ___2_destination;
+		bool L_16;
+		L_16 = TypeConversion_TryConvertNullable_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B_mAC0273C1F9ACDA3BDF0BC3D5EDE2D94A987BD6FD(L_14, L_15, il2cpp_rgctx_method(method->rgctx_data, 8));
+		if (!L_16)
+		{
+			goto IL_0078;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:297>
+		return (bool)1;
+	}
+
+IL_0078:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:299>
+		int32_t* L_17 = ___1_source;
+		StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B* L_18 = ___2_destination;
+		bool L_19;
+		L_19 = TypeConversion_TryConvertEnum_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B_mB30080D73032AE87B79675B499D83654C66AC0E5(L_17, L_18, il2cpp_rgctx_method(method->rgctx_data, 9));
+		if (!L_19)
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:300>
+		return (bool)1;
+	}
+
+IL_0083:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:302>
+		int32_t* L_20 = ___1_source;
+		int32_t L_21 = (*(int32_t*)L_20);
+		StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B* L_22 = ___2_destination;
+		bool L_23;
+		L_23 = TypeConversion_TryConvertToUnityEngineObject_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B_m56AD3D67D5B677D2A5DA4C0040FA4373E80C7AF3(L_21, L_22, il2cpp_rgctx_method(method->rgctx_data, 10));
+		if (!L_23)
+		{
+			goto IL_0093;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:303>
+		return (bool)1;
+	}
+
+IL_0093:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:305>
+	}
+	{
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:307>
+		StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B* L_24 = ___2_destination;
+		il2cpp_codegen_initobj(L_24, sizeof(StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Properties/Runtime/Utility/TypeConversion.cs:308>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C TypeConverter_2_Invoke_mA6B92539879F7A87A49E514F234E9C5244CDB65E_inline (TypeConverter_2_tAE28C9DC4E06429315D1A83FCC55E3E160492012* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4 TypeConverter_2_Invoke_m2CC94CE4BE6E7283EC778D4C3E6059CE5AC01180_inline (TypeConverter_2_t1B59A5BABF7C3B3EF7FA0AE08F9950AE18B9EB83* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229 TypeConverter_2_Invoke_m79B5AD2D57C97D70D0DD64566328A3C3391DD594_gshared_inline (TypeConverter_2_t8FAD6A32E75883F61BABC21A599388AF500A4082* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 114327
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229* UnsafeUtility_As_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229_mC1122615E6D3843B7A060771800222CAAFBB8BC5_gshared_inline (int32_t* ___0_from, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:272>
+		int32_t* L_0 = ___0_from;
+		StyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229* L_1;
+		L_1 = UnsafeUtilityInternal_As_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t80149EC6E43AF4B6007F949C81AB13A156D43229_mE31F24E0A9127AAE699086CE8223B478606BFFF6_inline(L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877 TypeConverter_2_Invoke_m7AD9C6EBA8918271316225976D091E2289EDB5B1_gshared_inline (TypeConverter_2_tED9C5831F75D025BD9C2330C7F5B27F792700229* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 114327
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877* UnsafeUtility_As_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877_m1068C1A982BDE6DA346B610AA50A976C99C09360_gshared_inline (int32_t* ___0_from, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:272>
+		int32_t* L_0 = ___0_from;
+		StyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877* L_1;
+		L_1 = UnsafeUtilityInternal_As_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisStyleList_1_t12E0825A40FECAAD27FED64107FFACBDA248C877_m6AB93FAC6BBD54C3899FB3A16C5F1C05826E390C_inline(L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC TypeConverter_2_Invoke_m5605C5CB6D6279BEB748D39C6FC8167D21395FED_inline (TypeConverter_2_tE5AE35A41E59BEA91C40FA98E9F542862F75ACC2* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175 TypeConverter_2_Invoke_m894CBDA9C87B1A8D4330ECEB0863BD63DC0C0E45_inline (TypeConverter_2_t18376EDF934BC863388B3302EEE73F5C17AA67BF* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef AnimationIterationCount_t1D0A8AF3CE63C2137B4F2EF63DEE706370C20175 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 TypeConverter_2_Invoke_m5F78108A1E58D6F68CBFD53FFAA2D29AB64A15DC_inline (TypeConverter_2_t3D5D0AB9394DF6778218A585BE5177D4C799D826* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56 TypeConverter_2_Invoke_mD95AAB09927001F83AFC75827E1005C11BF2CFB3_inline (TypeConverter_2_t618832D9DAF00458C678B8055F85359BAEB2F8D9* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F TypeConverter_2_Invoke_mFE5D21A84D8DA1F01702AB40329AFFC0C262B6BE_inline (TypeConverter_2_tD7B477AF950AC1E48607069F3F32F1AA3FEBCE67* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7 TypeConverter_2_Invoke_mACA87B063EABC1406EE8B1410769339D459F01B4_inline (TypeConverter_2_t87EA3C53D340B6BAF09A7C442013EBE6EE62CD07* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998 TypeConverter_2_Invoke_m9BAF39F16E6AAD4EF8C162573DE8703099C94110_inline (TypeConverter_2_tB3C4FD64461BE5C9050F1B8672F8EC0B27F019CA* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef BlobAssetReferenceData_tF4066C18E41A2817A3C1144C8A2AE91A33894998 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool TypeConverter_2_Invoke_mFE2C4875035E0451188B947B0B3F1AA3A1580099_inline (TypeConverter_2_tF7C4641600DCF7D220095E745F15CFA21A341125* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef bool (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60 TypeConverter_2_Invoke_m44DFCD82EEC62D232FBE29F6276092C9D3F14D03_inline (TypeConverter_2_t6B56B19BC8E3FEA03615DE9DBDDFD15C70F26AA9* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef BoxShadow_tCA68A6F47B077BA8033993E4C8A2F1A31885CF60 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint8_t TypeConverter_2_Invoke_m2CF2029C5EDDA4D5A9F727BA606631E2572C3479_inline (TypeConverter_2_t064C076E89B3359C39368F7271C74B0E49E9DCC9* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef uint8_t (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppChar TypeConverter_2_Invoke_m67155F5B2652DD86F87987823F901B6DE6C14DFC_inline (TypeConverter_2_t0571FBA998EE8B3FBD133E8A0FB3D40F57BBD0F5* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef Il2CppChar (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F TypeConverter_2_Invoke_m7F757FBE02F17CA8834B8501BEB762CC4B708AD3_inline (TypeConverter_2_t742CC618E624E31CA7A8FD70C91F006D802FBC24* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef Color_tD001788D726C3A7F1379BEED0260B9591F440C1F (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82 TypeConverter_2_Invoke_m86EBFF3A0C9CC79E17F81DA8E2812FFAFF89B4F4_inline (TypeConverter_2_tAA85D32082714E603A255FE073B8CA82FC56BFF0* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6 TypeConverter_2_Invoke_m2A3CBB857C642175F78E5147E800B18894B5ABFA_inline (TypeConverter_2_t8F29290D2A6CFB395DB63768D22605F698AD7E46* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef Curvature_tA4AFC03E6D65B5922FF18F113BBB84D47B866DD6 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D TypeConverter_2_Invoke_m4B2E9739CD96755CB7FE902E9F31B7451DB8E45B_inline (TypeConverter_2_t5CB3B34F4F836B5C4CD854EE58E2CA7C6619C924* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double TypeConverter_2_Invoke_m28904EA5BBF4EA42514540DFD8BBA7AAE670273D_inline (TypeConverter_2_t0C200E23A5B14FA27C5841D3AB68D78EF77CB41C* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef double (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4 TypeConverter_2_Invoke_m6AE1CA0669958859410D9F1E9567B0DB0FB7E4AB_inline (TypeConverter_2_t0075B67DA1965E69C41D3617B74FE4C82C99203D* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD TypeConverter_2_Invoke_m00B108AC8361A5DA90CA4B2C6BBF5778CDB35DAD_inline (TypeConverter_2_t2965EE3B856504C174DEA32430767E7392B2085A* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF TypeConverter_2_Invoke_mB56F38F6180A28DCACD72C023A02F24D5CF88CCF_inline (TypeConverter_2_tCCD2D39AC783BAE3AC2911E371609EE698D2C1EA* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef FilterFunction_t32E0707BD9D9F770A2A7578985A5C163FC1AAEFF (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C TypeConverter_2_Invoke_m61A9CCBB74647A6E2D9613CD9717E2C06D38E8C7_inline (TypeConverter_2_tE117A0DE517C12EE0C76ADC79A33B4AA0DEEC6DA* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A TypeConverter_2_Invoke_m6B255B440D8D0E7AF89BE118EFDEE0BA1C48E96A_inline (TypeConverter_2_t07831B6B81315F35B8BDE616233094A222E1E171* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef GridLine_t3E8E5E85E11A305F4670055888DFBC8722DD1F7A (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Guid_t TypeConverter_2_Invoke_mF1AC27A132F7193A8F18E0AED8E5D9B08EF3DDC7_inline (TypeConverter_2_t4D40B44008F2D7EC2CE99B305850C3406BD2BE3C* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef Guid_t (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int16_t TypeConverter_2_Invoke_mC99B35CD5DDE29D9F22B6DE627925F19DDB448FD_inline (TypeConverter_2_t62065A76D738D68F3C6C64188686E5C309CE0941* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef int16_t (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t TypeConverter_2_Invoke_mB486BEADD177C4BDD6ED5E3CBDA9300C91CA01FB_inline (TypeConverter_2_tBDFB93612499933EFB8092DD838C89CF07DA5F24* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef int32_t (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 114327
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t* UnsafeUtility_As_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mAD0A99B4A7614246088B61143162AC88988615BA_inline (int32_t* ___0_from, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:272>
+		int32_t* L_0 = ___0_from;
+		int32_t* L_1;
+		L_1 = UnsafeUtilityInternal_As_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mE69F70BA8B1ACDD13A1618C8AD81256FE391509A_inline(L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int64_t TypeConverter_2_Invoke_mC5B1A921A941FE6DD262F3C1943B254BAF49A339_inline (TypeConverter_2_t4FEEFD89BD6CD2054D4C0C4CDA3D6216EC167426* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef int64_t (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 TypeConverter_2_Invoke_m2F856A2D255950051F7B7CAE27F1E9373265021D_inline (TypeConverter_2_t0DF8D6A73D7031DB0FC57FCFD671F2FFAC92C1CE* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD TypeConverter_2_Invoke_mF28A40EF74F93D36CBCFC3F341E3BC3E4B65673C_inline (TypeConverter_2_tB91ECCC66BB0818F85546515B79CF3A702BA53D0* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3 TypeConverter_2_Invoke_mB88CA073695095C002A75ABF1A2ABDD7ECD01EB1_inline (TypeConverter_2_t5817B9B2528DC3A6C0868908397938A77DC9F431* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7 TypeConverter_2_Invoke_mDCB1A65694319FFD88681D12A7C32DC522C30AD9_inline (TypeConverter_2_tB233B7255DD5EA135E9D5A37072C98F8C7CC25B8* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef Rotate_tE965CA0281A547AB38B881A3416FF97756D3F4D7 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int8_t TypeConverter_2_Invoke_mEFFDC0591A778EB64C06F2660748E72EA283EB27_inline (TypeConverter_2_t246E25AD703C2F21816C791880926DBB16FC196E* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef int8_t (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7 TypeConverter_2_Invoke_mB39848F5D7228AE6775CD6DC2F226A96E65C6A3C_inline (TypeConverter_2_t07C660EC42A372447B6B878D334115EB0C5C9BF3* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef Scale_t5594C69C1AC9398B57ABF6C4FA0D4E791B7A4DC7 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float TypeConverter_2_Invoke_m3E766EACB87E60B05C879A81E78C34B33873673C_inline (TypeConverter_2_t7C4A929D01C295C18E2222C94C9320F450324032* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef float (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B TypeConverter_2_Invoke_m66A4EE3BFF354874CC0ED0992A2725B45D68E575_inline (TypeConverter_2_tADF6A4836725C633BBFA22370870557530E95D1E* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef StyleBackground_t28A4439F46056BAFA6F4450CD1DE8F333571C97B (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3 TypeConverter_2_Invoke_mB2B7052FA06A3A976F0EE7302EF275F61F5779E5_inline (TypeConverter_2_t28A2AFB9492DC656E6C0D6B8D2B102BE228D31D9* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef StyleBackgroundPosition_t707AF9D66EF808C1B1DE174CAB623D97A653C3F3 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866 TypeConverter_2_Invoke_m99014FD900810C25DFA39D083B14934BD251560C_inline (TypeConverter_2_t750F5D145399464DA900F3267F740186CE84C39F* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef StyleBackgroundRepeat_t38B84958D5608FAA86B06F513716444EA06DB866 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008 TypeConverter_2_Invoke_mD5C9EF9BE346CE42AFD7D7FBF6337419255BBBD7_inline (TypeConverter_2_t8F0A6DE9D980D10EC8B484442BC7F0A28305893F* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef StyleBackgroundSize_t0904929E2E236696CEC8DBD4B1082E8313F84008 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91 TypeConverter_2_Invoke_mF79C9B0F965A29117A1C37FCE289EB981C877354_inline (TypeConverter_2_t5B0DFF56BC7D989518709E3EEE791C1CE7204689* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef StyleBoxShadow_t6D169E3377D9DB11C4B4E97A8EBCD17CB1608A91 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910 TypeConverter_2_Invoke_m945CC0F3EA23BC25A6F690E45CCD26303D1F0A64_inline (TypeConverter_2_t824A116593679BF2D74AE5D1C228556618917EB5* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef StyleColor_tFC32BA34A15742AC48D6AACF8A137A6F71F04910 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610 TypeConverter_2_Invoke_m761D3D76B34038C69263CCF93B4A47F1062D1FB4_inline (TypeConverter_2_tF654CA7C25E5FF8033A406AC119158CD784F5F9C* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef StyleCursor_tE485E9D7E54AC3A3D514CD63313D77F75BD8C610 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB TypeConverter_2_Invoke_m039630E2469B34A8F346A75092E4C8C56A7B662F_inline (TypeConverter_2_t92FDFBA20940A3EFD0B7629579F510B0393683D6* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef StyleCurvature_tF452D70186064738327498A306939590ACD3B5EB (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 TypeConverter_2_Invoke_mEC9DBF777FFF073AE83AE1066F270FEFB01AF947_inline (TypeConverter_2_t928497CB1DDBDF5783515B43158AA49EFD7E9287* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef StyleFloat_t4A100BCCDC275C2302517C5858C9BE9EC43D4841 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C TypeConverter_2_Invoke_mD82EC942C86E10589375D856FD12E21BD69A3B3F_inline (TypeConverter_2_tB037E076EA5119513D7191A840C9EC7B6633A636* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef StyleFont_t9D8A6F3E224B60FD8BA1522CE8AB0E2E8BE8B77C (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4 TypeConverter_2_Invoke_m68F3897024BAE5461C4D7A1615FB6F1EC7F0DA30_inline (TypeConverter_2_t1E887E3C6B96287B7514F8830FB4BC8DEBAF674C* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef StyleFontDefinition_t0E1130277B322724A677D489018D219F014070F4 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E TypeConverter_2_Invoke_m05ED68EFC67368382A81D4B48ECEB5BF0D8D0AFB_inline (TypeConverter_2_t4A0146DF9473AB53125952FDEDF3E70C8AE25197* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef StyleGridLine_t3C800170B0ADF8941022FF23D556927502DE894E (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D TypeConverter_2_Invoke_mC7C4E5D40F22F5956E03CEAEEC2178BC9417985C_inline (TypeConverter_2_t1BAB5ACB399E7310BA9F79696DC6E60A0048000E* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef StyleInt_tDC5B2FE9B1ABA54EEF85A7798F321F40BDC8B25D (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 TypeConverter_2_Invoke_m3834238AE01F8DE35133B8296A5A701BD94E1B5C_inline (TypeConverter_2_tC880EE55B1C8F76FB9ED54B692744B537991F562* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef StyleLength_tF02B24735FC88BE29BEB36F7A87709CA28AF72D8 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471 TypeConverter_2_Invoke_m5A31116C94A9762E74952E69BC459B8CB06EEB27_inline (TypeConverter_2_tDCA48907C75FE9C8E88A4C5D2CB9272BC391165F* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef StyleMaterialDefinition_tD636761D4A563CA86667B8A4824D599FD008B471 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF TypeConverter_2_Invoke_m6E553E3250270EB918BC8363185463FA15C37EE6_inline (TypeConverter_2_t76CF1FEA14E648E0609EC53D6E8290F576E1C93F* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef StylePropertyName_tCBE2B561C690538C8514BF56426AC486DC35B6FF (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906 TypeConverter_2_Invoke_m14DE7719F8D336D7F7744B9774EAA11E2BD5C1C5_inline (TypeConverter_2_t878C06D4DEC1EE169A9A81F32C0F9EBFAE4D101F* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef StyleRatio_t7F5BA86302D3F11C5E1A8CB91AB7BFA3B5B75906 (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 126603
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B TypeConverter_2_Invoke_mD1A02136E71D7CC4B5BA2963BC651D46D81EAF14_inline (TypeConverter_2_tCE19234528CFBF3FDB82A52B7F2A4E1BEC812078* __this, int32_t* ___0_value, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef StyleRotate_t59305F0FBB44EA70AE332ECF9279C270B3F2283B (*FunctionPointerType) (RuntimeObject*, int32_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_value, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 134536
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppFullySharedGenericAny* UnsafeUtilityInternal_As_TisIl2CppFullySharedGenericAny_TisIl2CppFullySharedGenericAny_mE1CA751887466B801BE69083C2B0EA3EDE41FF9B_fshared_inline (Il2CppFullySharedGenericAny* ___0_from, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:112>
+		Il2CppFullySharedGenericAny* L_0 = ___0_from;
+		return (Il2CppFullySharedGenericAny*)(L_0);
+	}
+}

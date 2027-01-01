@@ -1,0 +1,2682 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+
+struct List_1_t087ED6B40C2C9FB47C9A1352A0AB40C781C58C2A;
+struct UnsafeList_1_tEA8B801F1DFF58F352F4CB197DB925E494EBE549;
+struct UnsafeList_1_tA33CC879D2015BCF23CD594F19BC0C6DF159F941;
+struct UnsafeList_1_t08D716B19F565E198627E83DCD6D41B559623AD3;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+struct TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB;
+struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07;
+struct Archetype_t96EB5691CCC58A7A4E29CA4F9EA62A25E4C14582;
+struct AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C;
+struct Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA;
+struct Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235;
+struct BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D;
+struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3;
+struct ComponentDependencyManager_t88715270EBD172A299D4F6DB471143B7E0BCDB47;
+struct ComponentSystemGroup_t0D346A735463F650D032D4386FA23D62BB24D24D;
+struct ComponentTypeList_t8A43AFD2ABD042DD0F0FAA4F95F3FDA3A1D8C053;
+struct Delegate_t;
+struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
+struct DoubleRewindableAllocators_t55D9E2F881EAC207CE4541417003992B4FC64EF9;
+struct Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD;
+struct EntityComponentStore_tA85E100ECD667365B260A68DFD9DF9B7C04D037F;
+struct EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36;
+struct EntityNameStoreAccessData_t5AC842F68D9F5083E23B12C17F81F43535F2ED1F;
+struct EntityQuery_t23B7A11FAA475D860E94409BFD4CF7E4B337CF90;
+struct EntityQueryData_t20DB32E7BB3F8732C371E45E8A8CEBCE62B61C26;
+struct EntityQueryImpl_t3E7DD11B3ECD6D708BF02ACF2C07B42A913F7574;
+struct IAsyncResult_t7B9B5A0ECB35DCEC31B8A8122C37D687369253B5;
+struct IRateManager_t87095E45D9E80982DED11FFAE527E0EBC0F7E508;
+struct IgnoresAccessChecksToAttribute_tA9582AE16422577EC8688D798934131E3DBACD2B;
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C;
+struct IntPtr_t;
+struct JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD;
+struct MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553;
+struct MethodInfo_t;
+struct String_t;
+struct SystemHandle_t5A4D46B81DF95CD891D2102270B37E23AF992894;
+struct SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D;
+struct Type_t;
+struct TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C;
+struct UInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455;
+struct UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B;
+struct UInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF;
+struct UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F;
+struct UnsafeText_tFC9941604888592C1E42D256924DBEAAB2084F4A;
+struct UpdateIndex_t56DEB0F69DA53BA69507467621AA550CA2EDCAEE;
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+struct WorldUnmanagedImpl_tB98600E1E80A2ABD0C6F29D8C55829750507D830;
+struct DependencyHandle_t73038501598DF9B7E83BF8486D87B9DED6200B15;
+struct SystemWrapperDelegate_tEB4EB1B0FEB7BB368BBFEBA6A7010DF0A0DF34CD;
+struct AddDependency_00000009U24PostfixBurstDelegate_t115B28A9F7278E2D670D077242383400AE8BA7B0;
+struct GetComponentDataRawRO_00000002U24PostfixBurstDelegate_t26165014A6545DB12E31DC6BC5DF7B60C39D9391;
+struct GetComponentDataRawRW_00000001U24PostfixBurstDelegate_t00C2488723A7AD346908E6F254E4A36331D1DC43;
+struct GetDependency_00000008U24PostfixBurstDelegate_tD8D9DB13D46CCFD64BFDE9F91CA33BCBE7010DAF;
+struct UpdateDelegate_tA83224D403AD9B486E091D181B44878F17FDCF18;
+struct EntityOffsetInfo_tAA68D1FC74ADF57FB76987377354ED848C7CC9D1;
+struct TypeInfo_tD43B08A8D19156EEC98399693A96161F02139654;
+
+IL2CPP_EXTERN_C RuntimeClass* AddDependency_00000009U24BurstDirectCall_t5169FE794463F7E3909558F0C95DD6D017BE650A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AddDependency_00000009U24PostfixBurstDelegate_t115B28A9F7278E2D670D077242383400AE8BA7B0_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GetComponentDataRawRO_00000002U24BurstDirectCall_tBD5F75975136086F1EBF8BA22AD0ACC6C327DAF6_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GetComponentDataRawRO_00000002U24PostfixBurstDelegate_t26165014A6545DB12E31DC6BC5DF7B60C39D9391_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GetComponentDataRawRW_00000001U24BurstDirectCall_t7AEEB6A6B6457B5AAA2E638F8830038753581789_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GetComponentDataRawRW_00000001U24PostfixBurstDelegate_t00C2488723A7AD346908E6F254E4A36331D1DC43_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GetDependency_00000008U24BurstDirectCall_t571FAC60D06A2A47A18F81DD4A9A3C4A1457730B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GetDependency_00000008U24PostfixBurstDelegate_tD8D9DB13D46CCFD64BFDE9F91CA33BCBE7010DAF_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SystemTypeIndex_tF8FE523E862B9185701A867D7FD36966F8F03E59_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SystemWrapperDelegate_tEB4EB1B0FEB7BB368BBFEBA6A7010DF0A0DF34CD_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Type_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C const RuntimeMethod* EntitiesStaticInternalAccessBursted_AddDependencyU24BurstManaged_mE402382D7CD7F73A299F276B522E0D41B002A227_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* EntitiesStaticInternalAccessBursted_GetComponentDataRawROU24BurstManaged_mF85D5820C41875834D99CB6A83707AC8E6C387DC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* EntitiesStaticInternalAccessBursted_GetComponentDataRawRWU24BurstManaged_m3A3FBB7CA1EFC980018830773DAFB6EFCA4951D0_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* EntitiesStaticInternalAccessBursted_GetDependencyU24BurstManaged_m279E9C0877EDA0A45127BEC60DA949F132DB9E4D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeType* SystemWrapperDelegate_tEB4EB1B0FEB7BB368BBFEBA6A7010DF0A0DF34CD_0_0_0_var;
+struct Delegate_t_marshaled_com;
+struct Delegate_t_marshaled_pinvoke;
+
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct U3CModuleU3E_tB9C32A7D0D09504C30C13086946F3B3CF7A98CE4 
+{
+};
+struct U24BurstDirectCallInitializer_t8543B24BBCACB4088B8A8C91F668005DECCAD2F2  : public RuntimeObject
+{
+};
+struct Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA  : public RuntimeObject
+{
+};
+struct BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37  : public RuntimeObject
+{
+};
+struct BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D  : public RuntimeObject
+{
+	bool ____enableBurstCompilation;
+	bool ____enableBurstSafetyChecks;
+	bool ___U3CIsGlobalU3Ek__BackingField;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___U3COptionsChangedU3Ek__BackingField;
+};
+struct ComponentSystemBase_tE64F7524784FF1281BE7E48E7EEACA6BDCE15625  : public RuntimeObject
+{
+	SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___m_StatePtr;
+};
+struct EntitiesStaticInternalAccessBursted_t144C89C35F0A944248580DF54C0DA5B7AAFA9BA3  : public RuntimeObject
+{
+};
+struct MemberInfo_t  : public RuntimeObject
+{
+};
+struct String_t  : public RuntimeObject
+{
+	int32_t ____stringLength;
+	Il2CppChar ____firstChar;
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct AddDependency_00000009U24BurstDirectCall_t5169FE794463F7E3909558F0C95DD6D017BE650A  : public RuntimeObject
+{
+};
+struct GetComponentDataRawRO_00000002U24BurstDirectCall_tBD5F75975136086F1EBF8BA22AD0ACC6C327DAF6  : public RuntimeObject
+{
+};
+struct GetComponentDataRawRW_00000001U24BurstDirectCall_t7AEEB6A6B6457B5AAA2E638F8830038753581789  : public RuntimeObject
+{
+};
+struct GetDependency_00000008U24BurstDirectCall_t571FAC60D06A2A47A18F81DD4A9A3C4A1457730B  : public RuntimeObject
+{
+};
+struct NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760 
+{
+	UnsafeList_1_tEA8B801F1DFF58F352F4CB197DB925E494EBE549* ___m_ListData;
+};
+struct NativeList_1_t230F0A46DBBEA26E3A85496DC891D34B805A855E 
+{
+	UnsafeList_1_tA33CC879D2015BCF23CD594F19BC0C6DF159F941* ___m_ListData;
+};
+struct SharedStatic_1_tE80F0E046B9009F0A085D13BA582D34BFDFD4218 
+{
+	void* ____buffer;
+};
+struct SharedStatic_1_tCF8A8A84026BE9550385895025F9E39D24E39D70 
+{
+	void* ____buffer;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD 
+{
+	union
+	{
+		struct
+		{
+			uint64_t ___m_RawData;
+		};
+		uint8_t Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD__padding[8];
+	};
+};
+struct EntityArchetype_tE1D293B55B4783642BB593531A57460AB7709354 
+{
+	Archetype_t96EB5691CCC58A7A4E29CA4F9EA62A25E4C14582* ___Archetype;
+};
+struct EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91 
+{
+	EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36* ___m_EntityDataAccess;
+};
+struct EntityQuery_t23B7A11FAA475D860E94409BFD4CF7E4B337CF90 
+{
+	EntityQueryImpl_t3E7DD11B3ECD6D708BF02ACF2C07B42A913F7574* _____impl;
+	uint64_t _____seqno;
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+struct IgnoresAccessChecksToAttribute_tA9582AE16422577EC8688D798934131E3DBACD2B  : public Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA
+{
+	String_t* ____backing;
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct IntPtr_t 
+{
+	void* ___m_value;
+};
+struct JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD 
+{
+	uint64_t ___jobGroup;
+	int32_t ___version;
+};
+struct MethodBase_t  : public MemberInfo_t
+{
+};
+struct SystemBase_tF1D148F181415A7A0A38555F7FAD20D5D33C0F0D  : public ComponentSystemBase_tE64F7524784FF1281BE7E48E7EEACA6BDCE15625
+{
+};
+#pragma pack(push, tp, 1)
+struct SystemTypeIndex_tF8FE523E862B9185701A867D7FD36966F8F03E59 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					int32_t ___Value;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					int32_t ___Value_forAlignmentOnly;
+				};
+			};
+		};
+		uint8_t SystemTypeIndex_tF8FE523E862B9185701A867D7FD36966F8F03E59__padding[4];
+	};
+};
+#pragma pack(pop, tp)
+#pragma pack(push, tp, 1)
+struct TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					int32_t ___Value;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					int32_t ___Value_forAlignmentOnly;
+				};
+			};
+		};
+		uint8_t TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C__padding[4];
+	};
+};
+#pragma pack(pop, tp)
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+struct WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F 
+{
+	WorldUnmanagedImpl_tB98600E1E80A2ABD0C6F29D8C55829750507D830* ___m_Impl;
+};
+struct AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A 
+{
+	uint16_t ___Index;
+	uint16_t ___Version;
+};
+struct ChunkListChanges_tC57E06E14D1D6D3D87675D05619E0539A86564D8 
+{
+	Archetype_t96EB5691CCC58A7A4E29CA4F9EA62A25E4C14582* ___ArchetypeTrackingHead;
+};
+struct ReadOnly_tBB45227AF3F65BF05FF133F40397E4E92EC1E110 
+{
+	UnsafeText_tFC9941604888592C1E42D256924DBEAAB2084F4A* ___m_Data;
+};
+struct FunctionPointer_1_tFA7B05CB8F034C67CD0B63063DD837ACC1C06AE9 
+{
+	intptr_t ____ptr;
+};
+struct FunctionPointer_1_t8F9F55036C9757966AA570D1DB1FADC59D4C7547 
+{
+	intptr_t ____ptr;
+};
+struct FunctionPointer_1_tD1E4EE3F136E28C6EF8C7B3EC7AF03717CA80DED 
+{
+	intptr_t ____ptr;
+};
+struct FunctionPointer_1_t8C8228EB7FE5626089A8F2F554CF7E555AB723A9 
+{
+	intptr_t ____ptr;
+};
+struct FunctionPointer_1_tC578524321D558E88C6997D8AAFFBA248B8E4332 
+{
+	intptr_t ____ptr;
+};
+struct FunctionPointer_1_t55465DBF6A63775D06306079C2CEDEB09C515F5E 
+{
+	intptr_t ____ptr;
+};
+struct FunctionPointer_1_t2B99FCC2D392045530A8926754A71655757953E2 
+{
+	intptr_t ____ptr;
+};
+struct HashMapHelper_1_tE389C52480E5B59AFCC9F6F82124A71692DA30B2 
+{
+	uint8_t* ___Ptr;
+	Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___Keys;
+	int32_t* ___Next;
+	int32_t* ___Buckets;
+	int32_t ___Count;
+	int32_t ___Capacity;
+	int32_t ___Log2MinGrowth;
+	int32_t ___BucketCapacity;
+	int32_t ___AllocatedIndex;
+	int32_t ___FirstFreeIdx;
+	int32_t ___SizeOfTValue;
+	AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___Allocator;
+};
+struct UnsafeList_1_t4A6674A30538D52F9FCE877571E291859FE210DC 
+{
+	UnsafeList_1_t08D716B19F565E198627E83DCD6D41B559623AD3* ___Ptr;
+	int32_t ___m_length;
+	int32_t ___m_capacity;
+	AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___Allocator;
+	int32_t ___padding;
+};
+struct UnsafeList_1_tB903AA99CB54ECB47F6348EDBA3E959303F5E20F 
+{
+	ComponentTypeList_t8A43AFD2ABD042DD0F0FAA4F95F3FDA3A1D8C053* ___Ptr;
+	int32_t ___m_length;
+	int32_t ___m_capacity;
+	AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___Allocator;
+	int32_t ___padding;
+};
+struct UnsafeList_1_t31FE03FA1249AACFEC940C6974B33AA02B36F667 
+{
+	EntityQuery_t23B7A11FAA475D860E94409BFD4CF7E4B337CF90* ___Ptr;
+	int32_t ___m_length;
+	int32_t ___m_capacity;
+	AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___Allocator;
+	int32_t ___padding;
+};
+struct UnsafeList_1_t13D9EB98CFF683E15F27D2E74C0049583B8289A6 
+{
+	int32_t* ___Ptr;
+	int32_t ___m_length;
+	int32_t ___m_capacity;
+	AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___Allocator;
+	int32_t ___padding;
+};
+struct UnsafeList_1_t9C2DBE32B0CDACC97E1A1438578EAD2114845DDD 
+{
+	intptr_t* ___Ptr;
+	int32_t ___m_length;
+	int32_t ___m_capacity;
+	AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___Allocator;
+	int32_t ___padding;
+};
+struct UnsafeList_1_t70DF519460D07EE0FA2469DEC70FD027424C554B 
+{
+	SystemHandle_t5A4D46B81DF95CD891D2102270B37E23AF992894* ___Ptr;
+	int32_t ___m_length;
+	int32_t ___m_capacity;
+	AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___Allocator;
+	int32_t ___padding;
+};
+struct UnsafeList_1_tEA8B801F1DFF58F352F4CB197DB925E494EBE549 
+{
+	alignas(IL2CPP_SIZEOF_VOID_P) TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___Ptr;
+	int32_t ___m_length;
+	int32_t ___m_capacity;
+	AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___Allocator;
+	int32_t ___padding;
+};
+struct UnsafeList_1_t9B7188712F4BFD926D06165FAAA64A0C7839B034 
+{
+	uint32_t* ___Ptr;
+	int32_t ___m_length;
+	int32_t ___m_capacity;
+	AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___Allocator;
+	int32_t ___padding;
+};
+struct UnsafeList_1_t68AE0AB9FC3EA2D28A6A3D9F36B1D3FCBD797B32 
+{
+	UpdateIndex_t56DEB0F69DA53BA69507467621AA550CA2EDCAEE* ___Ptr;
+	int32_t ___m_length;
+	int32_t ___m_capacity;
+	AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___Allocator;
+	int32_t ___padding;
+};
+struct UnsafeList_1_tA33CC879D2015BCF23CD594F19BC0C6DF159F941 
+{
+	Il2CppFullySharedGenericStruct* ___Ptr;
+	int32_t ___m_length;
+	int32_t ___m_capacity;
+	AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___Allocator;
+	int32_t ___padding;
+};
+struct UnsafeParallelMultiHashMap_2_t7BACBEB5CC6F6349226253AF104AE75A9A066EA9 
+{
+	UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___m_Buffer;
+	AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___m_AllocatorLabel;
+};
+struct UnsafePtrList_1_t369360A44959E89DA86B2C112BBA14DE7200534E 
+{
+	Archetype_t96EB5691CCC58A7A4E29CA4F9EA62A25E4C14582** ___Ptr;
+	int32_t ___m_length;
+	int32_t ___m_capacity;
+	AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___Allocator;
+	int32_t ___padding;
+};
+struct UnsafePtrList_1_t78954B5E06FFB16426466E384AEAE162F1617DBE 
+{
+	EntityQueryData_t20DB32E7BB3F8732C371E45E8A8CEBCE62B61C26** ___Ptr;
+	int32_t ___m_length;
+	int32_t ___m_capacity;
+	AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___Allocator;
+	int32_t ___padding;
+};
+struct Delegate_t  : public RuntimeObject
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	RuntimeObject* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	bool ___method_is_virtual;
+};
+struct Delegate_t_marshaled_pinvoke
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Delegate_t_marshaled_com
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC 
+{
+	intptr_t ___handle;
+};
+struct MethodInfo_t  : public MethodBase_t
+{
+};
+struct ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD 
+{
+	intptr_t ___m_Ptr;
+};
+struct RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B 
+{
+	intptr_t ___value;
+};
+struct SystemHandle_t5A4D46B81DF95CD891D2102270B37E23AF992894 
+{
+	Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD ___m_Entity;
+	uint16_t ___m_Handle;
+	uint16_t ___m_Version;
+	uint32_t ___m_WorldSeqNo;
+};
+struct UnsafeAppendBuffer_t05EB72B1A14C5BBCA28E682C4A4EBAEDCF41FE9B 
+{
+	uint8_t* ___Ptr;
+	int32_t ___Length;
+	int32_t ___Capacity;
+	AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___Allocator;
+	int32_t ___Alignment;
+};
+struct UnsafeBitArray_t1A2196E4EE78CC0DF9289604CAD6A345BC5CBD93 
+{
+	uint64_t* ___Ptr;
+	int32_t ___Length;
+	int32_t ___Capacity;
+	AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___Allocator;
+};
+struct UntypedUnsafeParallelHashMap_t6D6F63A5AAC78CC9AF160EB891DEA302828408E2 
+{
+	UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___m_Buffer;
+	AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___m_AllocatorLabel;
+};
+struct AccessMode_t08155A76104B91A50C66C3D69AB1F04FF5D91B5D 
+{
+	int32_t ___value__;
+};
+struct UnsafeHashSet_1_tC62EC60A15013E75EFB6AC2409749C94D9485651 
+{
+	HashMapHelper_1_tE389C52480E5B59AFCC9F6F82124A71692DA30B2 ___m_Data;
+};
+struct ArchetypeListMap_t9B5C7F814630CC95D11AE3A6D713646CDE4A33AD 
+{
+	UnsafeList_1_t9B7188712F4BFD926D06165FAAA64A0C7839B034 ___hashes;
+	UnsafePtrList_1_t369360A44959E89DA86B2C112BBA14DE7200534E ___archetypes;
+	int32_t ___emptyNodes;
+	int32_t ___skipNodes;
+};
+struct BufferAllocatorHeap_t8B23AEAD3FF0104ED854068D0451346730DAC3AE 
+{
+	UnsafeList_1_t9C2DBE32B0CDACC97E1A1438578EAD2114845DDD ___Buffers;
+	UnsafeBitArray_t1A2196E4EE78CC0DF9289604CAD6A345BC5CBD93 ___FreeList;
+	AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___Handle;
+	int32_t ___BufferSizeInBytes;
+};
+struct ComponentDependencyManager_t88715270EBD172A299D4F6DB471143B7E0BCDB47 
+{
+	uint16_t* ___m_TypeArrayIndices;
+	DependencyHandle_t73038501598DF9B7E83BF8486D87B9DED6200B15* ___m_DependencyHandles;
+	uint16_t ___m_DependencyHandlesCount;
+	JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___m_ReadJobFences;
+	alignas(4) TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___EntityTypeIndex;
+	JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD ___m_ExclusiveTransactionDependency;
+	uint8_t ____IsInTransaction;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___m_Marker;
+	WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F ___m_World;
+};
+struct ComponentSystemGroup_t0D346A735463F650D032D4386FA23D62BB24D24D  : public SystemBase_tF1D148F181415A7A0A38555F7FAD20D5D33C0F0D
+{
+	bool ___m_systemSortDirty;
+	bool ___m_EnableSystemSorting;
+	bool ___U3CCreatedU3Ek__BackingField;
+	List_1_t087ED6B40C2C9FB47C9A1352A0AB40C781C58C2A* ___m_managedSystemsToUpdate;
+	List_1_t087ED6B40C2C9FB47C9A1352A0AB40C781C58C2A* ___m_managedSystemsToRemove;
+	UnsafeList_1_t68AE0AB9FC3EA2D28A6A3D9F36B1D3FCBD797B32 ___m_MasterUpdateList;
+	UnsafeList_1_t70DF519460D07EE0FA2469DEC70FD027424C554B ___m_UnmanagedSystemsToUpdate;
+	UnsafeList_1_t70DF519460D07EE0FA2469DEC70FD027424C554B ___m_UnmanagedSystemsToRemove;
+	FunctionPointer_1_tD1E4EE3F136E28C6EF8C7B3EC7AF03717CA80DED ___OnUpdateBefore;
+	FunctionPointer_1_tD1E4EE3F136E28C6EF8C7B3EC7AF03717CA80DED ___OnUpdateAfter;
+	DoubleRewindableAllocators_t55D9E2F881EAC207CE4541417003992B4FC64EF9* ___m_RateGroupAllocators;
+	uint8_t ___U3CRateGroupAllocatorsCreatedU3Ek__BackingField;
+	RuntimeObject* ___m_RateManager;
+	DoubleRewindableAllocators_t55D9E2F881EAC207CE4541417003992B4FC64EF9* ___U3CCurrentGroupAllocatorsU3Ek__BackingField;
+};
+struct ComponentType_t0CB4E9723924AAC17CE8F38A0080018ED412DBDA 
+{
+	alignas(4) TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___TypeIndex;
+	int32_t ___AccessModeType;
+};
+struct ManagedDeferredCommands_t3585F563AFB19DC3B6EB9250562B62FC78A0E9A1 
+{
+	EntityComponentStore_tA85E100ECD667365B260A68DFD9DF9B7C04D037F* ___ECS;
+	UnsafeAppendBuffer_t05EB72B1A14C5BBCA28E682C4A4EBAEDCF41FE9B ___CommandBuffer;
+};
+struct MulticastDelegate_t  : public Delegate_t
+{
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* ___delegates;
+};
+struct MulticastDelegate_t_marshaled_pinvoke : public Delegate_t_marshaled_pinvoke
+{
+	Delegate_t_marshaled_pinvoke** ___delegates;
+};
+struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
+{
+	Delegate_t_marshaled_com** ___delegates;
+};
+struct SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D 
+{
+	void* ___m_SystemPtr;
+	JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD ___m_JobHandle;
+	uint32_t ___m_Flags;
+	ComponentDependencyManager_t88715270EBD172A299D4F6DB471143B7E0BCDB47* ___m_DependencyManager;
+	EntityComponentStore_tA85E100ECD667365B260A68DFD9DF9B7C04D037F* ___m_EntityComponentStore;
+	uint32_t ___m_LastSystemVersion;
+	void* ___m_Self;
+	alignas(4) SystemTypeIndex_tF8FE523E862B9185701A867D7FD36966F8F03E59 ___m_SystemTypeIndex;
+	int32_t ___m_SystemID;
+	EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91 ___m_EntityManager;
+	UnsafeList_1_tEA8B801F1DFF58F352F4CB197DB925E494EBE549 ___m_JobDependencyForReadingSystems;
+	UnsafeList_1_tEA8B801F1DFF58F352F4CB197DB925E494EBE549 ___m_JobDependencyForWritingSystems;
+	UnsafeList_1_t31FE03FA1249AACFEC940C6974B33AA02B36F667 ___m_EntityQueries;
+	UnsafeList_1_t31FE03FA1249AACFEC940C6974B33AA02B36F667 ___m_RequiredEntityQueries;
+	WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F ___m_WorldUnmanaged;
+	SystemHandle_t5A4D46B81DF95CD891D2102270B37E23AF992894 ___m_Handle;
+	int32_t ___m_UnmanagedMetaIndex;
+	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC ___m_World;
+	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC ___m_ManagedSystem;
+	ReadOnly_tBB45227AF3F65BF05FF133F40397E4E92EC1E110 ___m_DebugName;
+};
+struct Type_t  : public MemberInfo_t
+{
+	RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ____impl;
+};
+struct AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C  : public MulticastDelegate_t
+{
+};
+struct BufferAllocator_tBE0961382918F823D26ED519F45D281AA06494D4 
+{
+	BufferAllocatorHeap_t8B23AEAD3FF0104ED854068D0451346730DAC3AE ___Allocator;
+};
+struct EntityNameStoreAccess_tF60EECC3572FC72F6BBE88730AC291BE9B45BAD6 
+{
+	UnsafeHashSet_1_tC62EC60A15013E75EFB6AC2409749C94D9485651 ___m_EntitiesWithNames;
+	EntityNameStoreAccessData_t5AC842F68D9F5083E23B12C17F81F43535F2ED1F* ___m_Data;
+};
+struct SystemWrapperDelegate_tEB4EB1B0FEB7BB368BBFEBA6A7010DF0A0DF34CD  : public MulticastDelegate_t
+{
+};
+struct AddDependency_00000009U24PostfixBurstDelegate_t115B28A9F7278E2D670D077242383400AE8BA7B0  : public MulticastDelegate_t
+{
+};
+struct GetComponentDataRawRO_00000002U24PostfixBurstDelegate_t26165014A6545DB12E31DC6BC5DF7B60C39D9391  : public MulticastDelegate_t
+{
+};
+struct GetComponentDataRawRW_00000001U24PostfixBurstDelegate_t00C2488723A7AD346908E6F254E4A36331D1DC43  : public MulticastDelegate_t
+{
+};
+struct GetDependency_00000008U24PostfixBurstDelegate_tD8D9DB13D46CCFD64BFDE9F91CA33BCBE7010DAF  : public MulticastDelegate_t
+{
+};
+struct UpdateDelegate_tA83224D403AD9B486E091D181B44878F17FDCF18  : public MulticastDelegate_t
+{
+};
+struct BlockAllocator_tE609150FFA2B257EBBBEEEFDF795FB7073A4E7AE 
+{
+	BufferAllocator_tBE0961382918F823D26ED519F45D281AA06494D4 ___m_bufferAllocator;
+	UnsafeList_1_t13D9EB98CFF683E15F27D2E74C0049583B8289A6 ___m_allocations;
+	int32_t ___m_currentBlockIndex;
+	uint8_t* ___m_nextPtr;
+};
+struct EntityComponentStore_tA85E100ECD667365B260A68DFD9DF9B7C04D037F 
+{
+	int32_t* ___m_ComponentTypeOrderVersion;
+	BlockAllocator_tE609150FFA2B257EBBBEEEFDF795FB7073A4E7AE ___m_ArchetypeChunkAllocator;
+	UnsafePtrList_1_t369360A44959E89DA86B2C112BBA14DE7200534E ___m_Archetypes;
+	ArchetypeListMap_t9B5C7F814630CC95D11AE3A6D713646CDE4A33AD ___m_TypeLookup;
+	int32_t ___m_ManagedComponentIndex;
+	int32_t ___m_ManagedComponentIndexCapacity;
+	UnsafeAppendBuffer_t05EB72B1A14C5BBCA28E682C4A4EBAEDCF41FE9B ___m_ManagedComponentFreeIndex;
+	ManagedDeferredCommands_t3585F563AFB19DC3B6EB9250562B62FC78A0E9A1 ___ManagedChangesTracker;
+	int32_t ___m_SharedComponentVersion;
+	int32_t ___m_SharedComponentGlobalVersion;
+	int32_t ___m_UnmanagedSharedComponentCount;
+	UnsafeList_1_tB903AA99CB54ECB47F6348EDBA3E959303F5E20F ___m_UnmanagedSharedComponentsByType;
+	UnsafeList_1_tEA8B801F1DFF58F352F4CB197DB925E494EBE549 ___m_UnmanagedSharedComponentTypes;
+	UnsafeList_1_t4A6674A30538D52F9FCE877571E291859FE210DC ___m_UnmanagedSharedComponentInfo;
+	UnsafeParallelMultiHashMap_2_t7BACBEB5CC6F6349226253AF104AE75A9A066EA9 ___m_HashLookup;
+	ChunkListChanges_tC57E06E14D1D6D3D87675D05619E0539A86564D8 ___m_ChunkListChangesTracker;
+	uint64_t ___m_WorldSequenceNumber;
+	uint64_t ___m_NextChunkSequenceNumber;
+	uint32_t ___m_GlobalSystemVersion;
+	int32_t ___m_IntentionallyInconsistent;
+	uint32_t ___m_ArchetypeTrackingVersion;
+	alignas(4) TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___m_LinkedGroupType;
+	alignas(4) TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___m_ChunkHeaderType;
+	alignas(4) TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___m_PrefabType;
+	alignas(4) TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___m_OmitLinkedEntityGroupFromPrefabInstanceType;
+	alignas(4) TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___m_CleanupEntityType;
+	alignas(4) TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___m_DisabledType;
+	alignas(4) TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___m_EntityType;
+	alignas(4) TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___m_SystemInstanceType;
+	ComponentType_t0CB4E9723924AAC17CE8F38A0080018ED412DBDA ___m_ChunkHeaderComponentType;
+	ComponentType_t0CB4E9723924AAC17CE8F38A0080018ED412DBDA ___m_EntityComponentType;
+	ComponentType_t0CB4E9723924AAC17CE8F38A0080018ED412DBDA ___m_SimulateComponentType;
+	TypeInfo_tD43B08A8D19156EEC98399693A96161F02139654* ___m_TypeInfos;
+	EntityOffsetInfo_tAA68D1FC74ADF57FB76987377354ED848C7CC9D1* ___m_EntityOffsetInfos;
+	int32_t ___m_DebugOnlyManagedAccess;
+	uint8_t ___memoryInitPattern;
+	uint8_t ___useMemoryInitPattern;
+	EntityNameStoreAccess_tF60EECC3572FC72F6BBE88730AC291BE9B45BAD6 ___m_NameStoreAccess;
+};
+struct EntityQueryManager_tCD6CFC49CDD19B4E639F214958CC0B81011ACD0A 
+{
+	ComponentDependencyManager_t88715270EBD172A299D4F6DB471143B7E0BCDB47* ___m_DependencyManager;
+	BlockAllocator_tE609150FFA2B257EBBBEEEFDF795FB7073A4E7AE ___m_EntityQueryDataChunkAllocator;
+	UnsafePtrList_1_t78954B5E06FFB16426466E384AEAE162F1617DBE ___m_EntityQueryDatas;
+	UntypedUnsafeParallelHashMap_t6D6F63A5AAC78CC9AF160EB891DEA302828408E2 ___m_EntityQueryDataCacheUntyped;
+	int32_t ___m_EntityQueryMasksAllocated;
+	alignas(4) TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___m_disabledTypeIndex;
+	alignas(4) TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___m_prefabTypeIndex;
+	alignas(4) TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___m_systemInstanceTypeIndex;
+	alignas(4) TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___m_chunkHeaderTypeIndex;
+};
+struct EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36 
+{
+	EntityComponentStore_tA85E100ECD667365B260A68DFD9DF9B7C04D037F ___m_EntityComponentStore;
+	EntityQueryManager_tCD6CFC49CDD19B4E639F214958CC0B81011ACD0A ___m_EntityQueryManager;
+	ComponentDependencyManager_t88715270EBD172A299D4F6DB471143B7E0BCDB47 ___m_DependencyManager;
+	UnsafeList_1_t13D9EB98CFF683E15F27D2E74C0049583B8289A6 ___m_SharedComponentReferenceIndexList;
+	EntityQuery_t23B7A11FAA475D860E94409BFD4CF7E4B337CF90 ___m_UniversalQuery;
+	EntityQuery_t23B7A11FAA475D860E94409BFD4CF7E4B337CF90 ___m_UniversalQueryWithChunks;
+	EntityQuery_t23B7A11FAA475D860E94409BFD4CF7E4B337CF90 ___m_UniversalQueryWithSystems;
+	EntityQuery_t23B7A11FAA475D860E94409BFD4CF7E4B337CF90 ___m_UniversalQueryWithChunksAndSystems;
+	EntityQuery_t23B7A11FAA475D860E94409BFD4CF7E4B337CF90 ___m_EntityGuidQuery;
+	WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F ___m_WorldUnmanaged;
+	int32_t ___m_ManagedAccessHandle;
+	EntityArchetype_tE1D293B55B4783642BB593531A57460AB7709354 ___m_EntityAndSimulateOnlyArchetype;
+	UntypedUnsafeParallelHashMap_t6D6F63A5AAC78CC9AF160EB891DEA302828408E2 ___m_AliveEntityQueries;
+};
+struct BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticFields
+{
+	bool ____IsEnabled;
+	BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D* ___Options;
+	MethodInfo_t* ___DummyMethodInfo;
+};
+struct BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D_StaticFields
+{
+	bool ____forceDisableBurstCompilation;
+	bool ___ForceBurstCompilationSynchronously;
+	bool ___IsSecondaryUnityProcess;
+};
+struct String_t_StaticFields
+{
+	String_t* ___Empty;
+};
+struct AddDependency_00000009U24BurstDirectCall_t5169FE794463F7E3909558F0C95DD6D017BE650A_StaticFields
+{
+	intptr_t ___Pointer;
+};
+struct GetComponentDataRawRO_00000002U24BurstDirectCall_tBD5F75975136086F1EBF8BA22AD0ACC6C327DAF6_StaticFields
+{
+	intptr_t ___Pointer;
+};
+struct GetComponentDataRawRW_00000001U24BurstDirectCall_t7AEEB6A6B6457B5AAA2E638F8830038753581789_StaticFields
+{
+	intptr_t ___Pointer;
+};
+struct GetDependency_00000008U24BurstDirectCall_t571FAC60D06A2A47A18F81DD4A9A3C4A1457730B_StaticFields
+{
+	intptr_t ___Pointer;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_StaticFields
+{
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_ProfileMoveSharedComponents;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_ProfileMoveManagedComponents;
+	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD ___k_ProfileMoveEntitiesFrom;
+};
+struct IntPtr_t_StaticFields
+{
+	intptr_t ___Zero;
+};
+struct WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F_StaticFields
+{
+	SharedStatic_1_tCF8A8A84026BE9550385895025F9E39D24E39D70 ___NextSequenceNumber;
+};
+struct SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D_StaticFields
+{
+	int32_t ___ms_SystemIDAllocator;
+};
+struct Type_t_StaticFields
+{
+	Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235* ___s_defaultBinder;
+	Il2CppChar ___Delimiter;
+	TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* ___EmptyTypes;
+	RuntimeObject* ___Missing;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterAttribute;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterName;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterNameIgnoreCase;
+};
+struct EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36_StaticFields
+{
+	SharedStatic_1_tE80F0E046B9009F0A085D13BA582D34BFDFD4218 ___s_ManagedPlaybackTrampoline;
+	RuntimeObject* ___s_DelegateGCPrevention;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Delegate_t* m_Items[1];
+
+	inline Delegate_t* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Delegate_t** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Delegate_t* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline Delegate_t* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Delegate_t** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Delegate_t* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FunctionPointer_1_tFA7B05CB8F034C67CD0B63063DD837ACC1C06AE9 BurstCompiler_CompileFunctionPointer_TisIl2CppSharedGenericObject_m56881AF9D74018BA2CDE51DE51F9700B6BD85134_gshared (Il2CppSharedGenericObject* ___0_delegateMethod, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppFullySharedGenericStruct* NativeList_1_GetUnsafeReadOnlyPtr_m9961635F7946B03BFD184ED3B4FF634162E7025F_fshared (NativeList_1_t230F0A46DBBEA26E3A85496DC891D34B805A855E* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NativeList_1_get_Length_m20E2665D88B2E1D3217383A72E7B446A7B3C00AB_inline (NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t FunctionPointer_1_get_Value_mCA7B606EE025B3DD396B15DCB1C19A92CCC192C1_fshared_inline (FunctionPointer_1_t8F9F55036C9757966AA570D1DB1FADC59D4C7547* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeList_1_get_Length_m0F5A31EFDB62790638F03E30A76A8C9968E2078D_fshared_inline (UnsafeList_1_tA33CC879D2015BCF23CD594F19BC0C6DF159F941* __this, const RuntimeMethod* method) ;
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* EntitiesStaticInternalAccessBursted_GetComponentDataRawRW_mB791C29142058AD4751578A7BCA1C11C69B81EEF (WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* EntitiesStaticInternalAccessBursted_GetComponentDataRawRO_mBA411733BE513E699B0859D5E2633E7E13848EDA (WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntitiesStaticInternalAccessBursted_GetDependency_m7426CC948C163CDA9B37CCE663AC5357B4BC33B9 (SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_jobHandle, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntitiesStaticInternalAccessBursted_AddDependency_m7C0B8FF6364BFA2D1202AC86C973D926656C271D (SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_handle, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void* EntitiesStaticInternalAccessBursted_GetComponentDataRawRWU24BurstManaged_m3A3FBB7CA1EFC980018830773DAFB6EFCA4951D0_inline (WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void* EntitiesStaticInternalAccessBursted_GetComponentDataRawROU24BurstManaged_mF85D5820C41875834D99CB6A83707AC8E6C387DC_inline (WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntitiesStaticInternalAccessBursted_GetDependencyU24BurstManaged_m279E9C0877EDA0A45127BEC60DA949F132DB9E4D_inline (SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_jobHandle, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntitiesStaticInternalAccessBursted_AddDependencyU24BurstManaged_mE402382D7CD7F73A299F276B522E0D41B002A227_inline (SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_handle, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* GetComponentDataRawRW_00000001U24BurstDirectCall_Invoke_m466FF693221D434FDFC64519A05087937E81E00E (WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* GetComponentDataRawRO_00000002U24BurstDirectCall_Invoke_m5D054E3AA75D4882D9988FE8BD6282DE8E1BA8EA (WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36* EntityManager_GetUncheckedEntityDataAccess_m71771D9386ECED6CFEA3A1817B3407A46FD397DC_inline (EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ComponentDependencyManager_t88715270EBD172A299D4F6DB471143B7E0BCDB47* EntityDataAccess_get_DependencyManager_m393F3E50C2B049B984CCC546CE9B188E6488E879 (EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ComponentDependencyManager_CompleteWriteDependency_mD3023B95E660E3F90F3F6AC258A1BB909DD681F1 (ComponentDependencyManager_t88715270EBD172A299D4F6DB471143B7E0BCDB47* __this, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___0_type, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ComponentDependencyManager_CompleteReadAndWriteDependency_m48DAC16D2E14225B4B5D631D214740245AC7A345 (ComponentDependencyManager_t88715270EBD172A299D4F6DB471143B7E0BCDB47* __this, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___0_type, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36* EntityManager_GetCheckedEntityDataAccess_m4E78DAE0E7E784AAFDC0156883673539F923F9CD_inline (EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD ComponentDependencyManager_GetDependency_m3A4DBE6A23FE68D529F9866BB713F2D8F99DCE38 (ComponentDependencyManager_t88715270EBD172A299D4F6DB471143B7E0BCDB47* __this, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___0_readerTypes, int32_t ___1_readerTypesCount, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_writerTypes, int32_t ___3_writerTypesCount, bool ___4_clearReadFencesAfterCombining, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57 (RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ___0_handle, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Delegate_get_Target_m6E203F111C1548193A5AB7E616BD5834CD269753_inline (Delegate_t* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MethodInfo_t* Delegate_get_Method_mB684A7525653DFE0EFC35E58449E1FC8E2A9F019 (Delegate_t* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Delegate_t* Delegate_CreateDelegate_mE2117ED279628E4E63D357AFAB3653DD909CB2D7 (Type_t* ___0_type, RuntimeObject* ___1_firstArgument, MethodInfo_t* ___2_method, const RuntimeMethod* method) ;
+inline FunctionPointer_1_tD1E4EE3F136E28C6EF8C7B3EC7AF03717CA80DED BurstCompiler_CompileFunctionPointer_TisSystemWrapperDelegate_tEB4EB1B0FEB7BB368BBFEBA6A7010DF0A0DF34CD_mCBAD009BD741B5BADA80AB0FF63250FD5771D300 (SystemWrapperDelegate_tEB4EB1B0FEB7BB368BBFEBA6A7010DF0A0DF34CD* ___0_delegateMethod, const RuntimeMethod* method)
+{
+	return ((  FunctionPointer_1_tD1E4EE3F136E28C6EF8C7B3EC7AF03717CA80DED (*) (SystemWrapperDelegate_tEB4EB1B0FEB7BB368BBFEBA6A7010DF0A0DF34CD*, const RuntimeMethod*))BurstCompiler_CompileFunctionPointer_TisIl2CppSharedGenericObject_m56881AF9D74018BA2CDE51DE51F9700B6BD85134_gshared)(___0_delegateMethod, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetDependency_00000008U24BurstDirectCall_Invoke_m862066B05BCC9897FDE44B2F52270F5119A8FCBE (SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_jobHandle, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AddDependency_00000009U24BurstDirectCall_Invoke_m02ECDD789EF46B9D7B7DBA7B63D6FF93F85F4658 (SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_handle, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91 WorldUnmanaged_get_EntityManager_m48BE89AC113705154BD660FD2F436F2744244B24 (WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* EntityManager_GetComponentDataRawRW_m3231FCBAD8B34213E988E548A7110C6952E3D8D6 (EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91* __this, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD ___0_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___1_typeIndex, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* EntityManager_GetComponentDataRawRO_m4C60108D13177A52A3570414CB4BCD0445F5989B (EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91* __this, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD ___0_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___1_typeIndex, const RuntimeMethod* method) ;
+inline TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* NativeList_1_GetUnsafeReadOnlyPtr_mD1AA3B042C3F006FA6F4FBC84301592C7128E2B9 (NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* __this, const RuntimeMethod* method)
+{
+	return ((  TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* (*) (NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760*, const RuntimeMethod*))NativeList_1_GetUnsafeReadOnlyPtr_m9961635F7946B03BFD184ED3B4FF634162E7025F_fshared)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NativeList_1_get_Length_m20E2665D88B2E1D3217383A72E7B446A7B3C00AB_inline (NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD ComponentDependencyManager_AddDependency_mE78AFA22EBA769EBB92E689EB67D5559D14BB4A4 (ComponentDependencyManager_t88715270EBD172A299D4F6DB471143B7E0BCDB47* __this, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___0_readerTypes, int32_t ___1_readerTypesCount, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_writerTypes, int32_t ___3_writerTypesCount, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD ___4_dependency, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetComponentDataRawRW_00000001U24PostfixBurstDelegate__ctor_m8D01905A41BE9F4D06496D603D33A8520A662285 (GetComponentDataRawRW_00000001U24PostfixBurstDelegate_t00C2488723A7AD346908E6F254E4A36331D1DC43* __this, RuntimeObject* ___0_p, intptr_t ___1_p, const RuntimeMethod* method) ;
+inline FunctionPointer_1_t55465DBF6A63775D06306079C2CEDEB09C515F5E BurstCompiler_CompileFunctionPointer_TisGetComponentDataRawRW_00000001U24PostfixBurstDelegate_t00C2488723A7AD346908E6F254E4A36331D1DC43_m4C01203D431F87F2D581396F516B713575A576A9 (GetComponentDataRawRW_00000001U24PostfixBurstDelegate_t00C2488723A7AD346908E6F254E4A36331D1DC43* ___0_delegateMethod, const RuntimeMethod* method)
+{
+	return ((  FunctionPointer_1_t55465DBF6A63775D06306079C2CEDEB09C515F5E (*) (GetComponentDataRawRW_00000001U24PostfixBurstDelegate_t00C2488723A7AD346908E6F254E4A36331D1DC43*, const RuntimeMethod*))BurstCompiler_CompileFunctionPointer_TisIl2CppSharedGenericObject_m56881AF9D74018BA2CDE51DE51F9700B6BD85134_gshared)(___0_delegateMethod, method);
+}
+inline intptr_t FunctionPointer_1_get_Value_m3D902028C1EED17B7E61B66273A43EB95E959424_inline (FunctionPointer_1_t55465DBF6A63775D06306079C2CEDEB09C515F5E* __this, const RuntimeMethod* method)
+{
+	return ((  intptr_t (*) (FunctionPointer_1_t55465DBF6A63775D06306079C2CEDEB09C515F5E*, const RuntimeMethod*))FunctionPointer_1_get_Value_mCA7B606EE025B3DD396B15DCB1C19A92CCC192C1_fshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetComponentDataRawRW_00000001U24BurstDirectCall_GetFunctionPointerDiscard_m638841A240F2D93F4F5939E58CFF8BC4432D6B48 (intptr_t* ___0_p, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstCompiler_get_IsEnabled_m20E5AC4B35EBCDAE530BEE44B9241FA8A10E5C44 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t GetComponentDataRawRW_00000001U24BurstDirectCall_GetFunctionPointer_m300D45EA28FFC7737C81C5FB4BE277D9A398F828 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetComponentDataRawRO_00000002U24PostfixBurstDelegate__ctor_mB664F7654F428D6217387FAFB7022820BC76B4CB (GetComponentDataRawRO_00000002U24PostfixBurstDelegate_t26165014A6545DB12E31DC6BC5DF7B60C39D9391* __this, RuntimeObject* ___0_p, intptr_t ___1_p, const RuntimeMethod* method) ;
+inline FunctionPointer_1_tC578524321D558E88C6997D8AAFFBA248B8E4332 BurstCompiler_CompileFunctionPointer_TisGetComponentDataRawRO_00000002U24PostfixBurstDelegate_t26165014A6545DB12E31DC6BC5DF7B60C39D9391_mC014BE74E9E61D7E374824663D11E6B4AA75755E (GetComponentDataRawRO_00000002U24PostfixBurstDelegate_t26165014A6545DB12E31DC6BC5DF7B60C39D9391* ___0_delegateMethod, const RuntimeMethod* method)
+{
+	return ((  FunctionPointer_1_tC578524321D558E88C6997D8AAFFBA248B8E4332 (*) (GetComponentDataRawRO_00000002U24PostfixBurstDelegate_t26165014A6545DB12E31DC6BC5DF7B60C39D9391*, const RuntimeMethod*))BurstCompiler_CompileFunctionPointer_TisIl2CppSharedGenericObject_m56881AF9D74018BA2CDE51DE51F9700B6BD85134_gshared)(___0_delegateMethod, method);
+}
+inline intptr_t FunctionPointer_1_get_Value_m09A8B02334F609E23380D5BCA8F8F370BD048980_inline (FunctionPointer_1_tC578524321D558E88C6997D8AAFFBA248B8E4332* __this, const RuntimeMethod* method)
+{
+	return ((  intptr_t (*) (FunctionPointer_1_tC578524321D558E88C6997D8AAFFBA248B8E4332*, const RuntimeMethod*))FunctionPointer_1_get_Value_mCA7B606EE025B3DD396B15DCB1C19A92CCC192C1_fshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetComponentDataRawRO_00000002U24BurstDirectCall_GetFunctionPointerDiscard_m3CDCE0E6234199E50EA19BA36CC2FFD9B5EF0311 (intptr_t* ___0_p, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t GetComponentDataRawRO_00000002U24BurstDirectCall_GetFunctionPointer_m50BC1E38523EFB9E308FED7E4B0D4500C45ED920 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetDependency_00000008U24PostfixBurstDelegate__ctor_mEDDB6FCEC4612A2E80DDD0E4D16D622501F2C49B (GetDependency_00000008U24PostfixBurstDelegate_tD8D9DB13D46CCFD64BFDE9F91CA33BCBE7010DAF* __this, RuntimeObject* ___0_p, intptr_t ___1_p, const RuntimeMethod* method) ;
+inline FunctionPointer_1_t2B99FCC2D392045530A8926754A71655757953E2 BurstCompiler_CompileFunctionPointer_TisGetDependency_00000008U24PostfixBurstDelegate_tD8D9DB13D46CCFD64BFDE9F91CA33BCBE7010DAF_mC72E7602BD2C59F576CF41B47491855B71349842 (GetDependency_00000008U24PostfixBurstDelegate_tD8D9DB13D46CCFD64BFDE9F91CA33BCBE7010DAF* ___0_delegateMethod, const RuntimeMethod* method)
+{
+	return ((  FunctionPointer_1_t2B99FCC2D392045530A8926754A71655757953E2 (*) (GetDependency_00000008U24PostfixBurstDelegate_tD8D9DB13D46CCFD64BFDE9F91CA33BCBE7010DAF*, const RuntimeMethod*))BurstCompiler_CompileFunctionPointer_TisIl2CppSharedGenericObject_m56881AF9D74018BA2CDE51DE51F9700B6BD85134_gshared)(___0_delegateMethod, method);
+}
+inline intptr_t FunctionPointer_1_get_Value_mD31E978156296FC7B29F563B5143E5E3F54FC3AF_inline (FunctionPointer_1_t2B99FCC2D392045530A8926754A71655757953E2* __this, const RuntimeMethod* method)
+{
+	return ((  intptr_t (*) (FunctionPointer_1_t2B99FCC2D392045530A8926754A71655757953E2*, const RuntimeMethod*))FunctionPointer_1_get_Value_mCA7B606EE025B3DD396B15DCB1C19A92CCC192C1_fshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetDependency_00000008U24BurstDirectCall_GetFunctionPointerDiscard_m37DD5118CCCEA96EAE7A18CABFF79D2E33517EE9 (intptr_t* ___0_p, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t GetDependency_00000008U24BurstDirectCall_GetFunctionPointer_m553D20FCFE5B31EDE7AB2FA69242B5A39B65A1D4 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AddDependency_00000009U24PostfixBurstDelegate__ctor_m0EBAA28DFCB88AEC214AB95F210214E2C9F3BE92 (AddDependency_00000009U24PostfixBurstDelegate_t115B28A9F7278E2D670D077242383400AE8BA7B0* __this, RuntimeObject* ___0_p, intptr_t ___1_p, const RuntimeMethod* method) ;
+inline FunctionPointer_1_t8C8228EB7FE5626089A8F2F554CF7E555AB723A9 BurstCompiler_CompileFunctionPointer_TisAddDependency_00000009U24PostfixBurstDelegate_t115B28A9F7278E2D670D077242383400AE8BA7B0_m805853EAD60F41D6F10A5AEBBA21F48E880E3384 (AddDependency_00000009U24PostfixBurstDelegate_t115B28A9F7278E2D670D077242383400AE8BA7B0* ___0_delegateMethod, const RuntimeMethod* method)
+{
+	return ((  FunctionPointer_1_t8C8228EB7FE5626089A8F2F554CF7E555AB723A9 (*) (AddDependency_00000009U24PostfixBurstDelegate_t115B28A9F7278E2D670D077242383400AE8BA7B0*, const RuntimeMethod*))BurstCompiler_CompileFunctionPointer_TisIl2CppSharedGenericObject_m56881AF9D74018BA2CDE51DE51F9700B6BD85134_gshared)(___0_delegateMethod, method);
+}
+inline intptr_t FunctionPointer_1_get_Value_m90E44374F6147ECB44621ED52F545C92C7623904_inline (FunctionPointer_1_t8C8228EB7FE5626089A8F2F554CF7E555AB723A9* __this, const RuntimeMethod* method)
+{
+	return ((  intptr_t (*) (FunctionPointer_1_t8C8228EB7FE5626089A8F2F554CF7E555AB723A9*, const RuntimeMethod*))FunctionPointer_1_get_Value_mCA7B606EE025B3DD396B15DCB1C19A92CCC192C1_fshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AddDependency_00000009U24BurstDirectCall_GetFunctionPointerDiscard_mF4E4E305660BFFFB5CF6AD61EADCB9CD468EF11A (intptr_t* ___0_p, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AddDependency_00000009U24BurstDirectCall_GetFunctionPointer_mC6F95211429A219ADCC675585EEF716A21A56133 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2 (Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* __this, const RuntimeMethod* method) ;
+inline int32_t UnsafeList_1_get_Length_m29648D828FDF426C8B8D0693330E4BDD54274786_inline (UnsafeList_1_tEA8B801F1DFF58F352F4CB197DB925E494EBE549* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (UnsafeList_1_tEA8B801F1DFF58F352F4CB197DB925E494EBE549*, const RuntimeMethod*))UnsafeList_1_get_Length_m0F5A31EFDB62790638F03E30A76A8C9968E2078D_fshared_inline)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t CollectionHelper_AssumePositive_mC3DD55724040281EA3B4CE5DF3256BF18D0A80F1_inline (int32_t ___0_value, const RuntimeMethod* method) ;
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+extern "C" void* DEFAULT_CALL ReversePInvokeWrapper_EntitiesStaticInternalAccessBursted_GetComponentDataRawRW_mB791C29142058AD4751578A7BCA1C11C69B81EEF(WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	void* returnValue;
+	returnValue = EntitiesStaticInternalAccessBursted_GetComponentDataRawRW_mB791C29142058AD4751578A7BCA1C11C69B81EEF(___0_world, ___1_entity, ___2_typeIndex, NULL);
+
+	return returnValue;
+}
+extern "C" void* DEFAULT_CALL ReversePInvokeWrapper_EntitiesStaticInternalAccessBursted_GetComponentDataRawRO_mBA411733BE513E699B0859D5E2633E7E13848EDA(WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	void* returnValue;
+	returnValue = EntitiesStaticInternalAccessBursted_GetComponentDataRawRO_mBA411733BE513E699B0859D5E2633E7E13848EDA(___0_world, ___1_entity, ___2_typeIndex, NULL);
+
+	return returnValue;
+}
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_EntitiesStaticInternalAccessBursted_GetDependency_m7426CC948C163CDA9B37CCE663AC5357B4BC33B9(SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_jobHandle)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	EntitiesStaticInternalAccessBursted_GetDependency_m7426CC948C163CDA9B37CCE663AC5357B4BC33B9(___0_state, ___1_types, ___2_jobHandle, NULL);
+
+}
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_EntitiesStaticInternalAccessBursted_AddDependency_m7C0B8FF6364BFA2D1202AC86C973D926656C271D(SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_handle)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	EntitiesStaticInternalAccessBursted_AddDependency_m7C0B8FF6364BFA2D1202AC86C973D926656C271D(___0_state, ___1_types, ___2_handle, NULL);
+
+}
+extern "C" void* CDECL ReversePInvokeWrapper_EntitiesStaticInternalAccessBursted_GetComponentDataRawRWU24BurstManaged_m3A3FBB7CA1EFC980018830773DAFB6EFCA4951D0(WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	void* returnValue;
+	returnValue = EntitiesStaticInternalAccessBursted_GetComponentDataRawRWU24BurstManaged_m3A3FBB7CA1EFC980018830773DAFB6EFCA4951D0_inline(___0_world, ___1_entity, ___2_typeIndex, NULL);
+
+	return returnValue;
+}
+extern "C" void* CDECL ReversePInvokeWrapper_EntitiesStaticInternalAccessBursted_GetComponentDataRawROU24BurstManaged_mF85D5820C41875834D99CB6A83707AC8E6C387DC(WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	void* returnValue;
+	returnValue = EntitiesStaticInternalAccessBursted_GetComponentDataRawROU24BurstManaged_mF85D5820C41875834D99CB6A83707AC8E6C387DC_inline(___0_world, ___1_entity, ___2_typeIndex, NULL);
+
+	return returnValue;
+}
+extern "C" void CDECL ReversePInvokeWrapper_EntitiesStaticInternalAccessBursted_GetDependencyU24BurstManaged_m279E9C0877EDA0A45127BEC60DA949F132DB9E4D(SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_jobHandle)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	EntitiesStaticInternalAccessBursted_GetDependencyU24BurstManaged_m279E9C0877EDA0A45127BEC60DA949F132DB9E4D_inline(___0_state, ___1_types, ___2_jobHandle, NULL);
+
+}
+extern "C" void CDECL ReversePInvokeWrapper_EntitiesStaticInternalAccessBursted_AddDependencyU24BurstManaged_mE402382D7CD7F73A299F276B522E0D41B002A227(SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_handle)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	EntitiesStaticInternalAccessBursted_AddDependencyU24BurstManaged_mE402382D7CD7F73A299F276B522E0D41B002A227_inline(___0_state, ___1_types, ___2_handle, NULL);
+
+}
+// Method Definition Index: 138550
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* EntitiesStaticInternalAccessBursted_GetComponentDataRawRW_mB791C29142058AD4751578A7BCA1C11C69B81EEF (WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* L_0 = ___0_world;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* L_1 = ___1_entity;
+		TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* L_2 = ___2_typeIndex;
+		void* L_3;
+		L_3 = GetComponentDataRawRW_00000001U24BurstDirectCall_Invoke_m466FF693221D434FDFC64519A05087937E81E00E(L_0, L_1, L_2, NULL);
+		return L_3;
+	}
+}
+// Method Definition Index: 138551
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* EntitiesStaticInternalAccessBursted_GetComponentDataRawRO_mBA411733BE513E699B0859D5E2633E7E13848EDA (WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* L_0 = ___0_world;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* L_1 = ___1_entity;
+		TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* L_2 = ___2_typeIndex;
+		void* L_3;
+		L_3 = GetComponentDataRawRO_00000002U24BurstDirectCall_Invoke_m5D054E3AA75D4882D9988FE8BD6282DE8E1BA8EA(L_0, L_1, L_2, NULL);
+		return L_3;
+	}
+}
+// Method Definition Index: 138552
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntitiesStaticInternalAccessBursted_CompleteDependencyBeforeROExtension_m26B993B411DA7CBD45E3C7552260BCEA0DCE8D0E (EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91 ___0_self, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___1_typeIndex, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_StaticInit);
+	CHECKED_LOCAL(EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36_StaticInit);
+	{
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:48>
+		CHECKED_LOCAL_INIT(EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_StaticInit,(EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36* L_0;
+		L_0 = EntityManager_GetUncheckedEntityDataAccess_m71771D9386ECED6CFEA3A1817B3407A46FD397DC_inline((&___0_self), NULL);
+		CHECKED_LOCAL_INIT(EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36_StaticInit,(EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		ComponentDependencyManager_t88715270EBD172A299D4F6DB471143B7E0BCDB47* L_1;
+		L_1 = EntityDataAccess_get_DependencyManager_m393F3E50C2B049B984CCC546CE9B188E6488E879((EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36*)L_0, NULL);
+		TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C L_2 = ___1_typeIndex;
+		ComponentDependencyManager_CompleteWriteDependency_mD3023B95E660E3F90F3F6AC258A1BB909DD681F1((ComponentDependencyManager_t88715270EBD172A299D4F6DB471143B7E0BCDB47*)L_1, L_2, NULL);
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:49>
+		return;
+	}
+}
+// Method Definition Index: 138553
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntitiesStaticInternalAccessBursted_CompleteDependencyBeforeRWExtension_mBA19C32F3E7169BD54A254A3F9575C9E83F2CC97 (EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91 ___0_self, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___1_typeIndex, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_StaticInit);
+	CHECKED_LOCAL(EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36_StaticInit);
+	{
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:54>
+		CHECKED_LOCAL_INIT(EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_StaticInit,(EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36* L_0;
+		L_0 = EntityManager_GetUncheckedEntityDataAccess_m71771D9386ECED6CFEA3A1817B3407A46FD397DC_inline((&___0_self), NULL);
+		CHECKED_LOCAL_INIT(EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36_StaticInit,(EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		ComponentDependencyManager_t88715270EBD172A299D4F6DB471143B7E0BCDB47* L_1;
+		L_1 = EntityDataAccess_get_DependencyManager_m393F3E50C2B049B984CCC546CE9B188E6488E879((EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36*)L_0, NULL);
+		TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C L_2 = ___1_typeIndex;
+		ComponentDependencyManager_CompleteReadAndWriteDependency_m48DAC16D2E14225B4B5D631D214740245AC7A345((ComponentDependencyManager_t88715270EBD172A299D4F6DB471143B7E0BCDB47*)L_1, L_2, NULL);
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:55>
+		return;
+	}
+}
+// Method Definition Index: 138554
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD EntitiesStaticInternalAccessBursted_GetDependencyForType_m0C95E2208393D1BB4C4EF3F94F49DF2622524674 (EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91 ___0_em, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___1_typeIndex, bool ___2_readOnly, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_StaticInit);
+	CHECKED_LOCAL(EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36_StaticInit);
+	{
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:60>
+		CHECKED_LOCAL_INIT(EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_StaticInit,(EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36* L_0;
+		L_0 = EntityManager_GetCheckedEntityDataAccess_m4E78DAE0E7E784AAFDC0156883673539F923F9CD_inline((&___0_em), NULL);
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:61>
+		CHECKED_LOCAL_INIT(EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36_StaticInit,(EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		ComponentDependencyManager_t88715270EBD172A299D4F6DB471143B7E0BCDB47* L_1;
+		L_1 = EntityDataAccess_get_DependencyManager_m393F3E50C2B049B984CCC546CE9B188E6488E879((EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36*)L_0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:62>
+		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C*,intptr_t,false,false>((&___1_typeIndex),NULL));
+		bool L_3 = ___2_readOnly;
+		uintptr_t L_4 = (il2cpp_codegen_conv<uintptr_t,TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C*,intptr_t,false,false>((&___1_typeIndex),NULL));
+		bool L_5 = ___2_readOnly;
+		JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD L_6;
+		L_6 = ComponentDependencyManager_GetDependency_m3A4DBE6A23FE68D529F9866BB713F2D8F99DCE38((ComponentDependencyManager_t88715270EBD172A299D4F6DB471143B7E0BCDB47*)L_1, (TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C*)L_2, ((!(((uint32_t)L_3) <= ((uint32_t)0)))? 1 : 0), (TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C*)L_4, ((((int32_t)L_5) == ((int32_t)0))? 1 : 0), (bool)0, NULL);
+		return L_6;
+	}
+}
+// Method Definition Index: 138555
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntitiesStaticInternalAccessBursted_SetOnUpdateBefore_m27858A68B786F56CFEC3F1C4E2864DD130C4DD0B (ComponentSystemGroup_t0D346A735463F650D032D4386FA23D62BB24D24D* ___0_parentGroup, UpdateDelegate_tA83224D403AD9B486E091D181B44878F17FDCF18** ___1_updateDelegate, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SystemWrapperDelegate_tEB4EB1B0FEB7BB368BBFEBA6A7010DF0A0DF34CD_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Type_t_StaticInit);
+	CHECKED_LOCAL(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit);
+	FunctionPointer_1_tD1E4EE3F136E28C6EF8C7B3EC7AF03717CA80DED V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:73>
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:74>
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:75>
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:76>
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:77>
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (SystemWrapperDelegate_tEB4EB1B0FEB7BB368BBFEBA6A7010DF0A0DF34CD_0_0_0_var) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_1;
+		L_1 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_0, NULL);
+		UpdateDelegate_tA83224D403AD9B486E091D181B44878F17FDCF18** L_2 = ___1_updateDelegate;
+		UpdateDelegate_tA83224D403AD9B486E091D181B44878F17FDCF18* L_3 = *(L_2);
+		NullCheck((Delegate_t*)L_3);
+		RuntimeObject* L_4;
+		L_4 = Delegate_get_Target_m6E203F111C1548193A5AB7E616BD5834CD269753_inline((Delegate_t*)L_3, NULL);
+		UpdateDelegate_tA83224D403AD9B486E091D181B44878F17FDCF18** L_5 = ___1_updateDelegate;
+		UpdateDelegate_tA83224D403AD9B486E091D181B44878F17FDCF18* L_6 = *(L_5);
+		NullCheck((Delegate_t*)L_6);
+		MethodInfo_t* L_7;
+		L_7 = Delegate_get_Method_mB684A7525653DFE0EFC35E58449E1FC8E2A9F019((Delegate_t*)L_6, NULL);
+		Delegate_t* L_8;
+		L_8 = Delegate_CreateDelegate_mE2117ED279628E4E63D357AFAB3653DD909CB2D7(L_1, L_4, L_7, NULL);
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:79>
+		CHECKED_LOCAL_INIT(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit,(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		FunctionPointer_1_tD1E4EE3F136E28C6EF8C7B3EC7AF03717CA80DED L_9;
+		L_9 = BurstCompiler_CompileFunctionPointer_TisSystemWrapperDelegate_tEB4EB1B0FEB7BB368BBFEBA6A7010DF0A0DF34CD_mCBAD009BD741B5BADA80AB0FF63250FD5771D300(((SystemWrapperDelegate_tEB4EB1B0FEB7BB368BBFEBA6A7010DF0A0DF34CD*)CastclassSealed((RuntimeObject*)L_8, SystemWrapperDelegate_tEB4EB1B0FEB7BB368BBFEBA6A7010DF0A0DF34CD_il2cpp_TypeInfo_var)), NULL);
+		V_0 = L_9;
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:80>
+		ComponentSystemGroup_t0D346A735463F650D032D4386FA23D62BB24D24D* L_10 = ___0_parentGroup;
+		FunctionPointer_1_tD1E4EE3F136E28C6EF8C7B3EC7AF03717CA80DED L_11 = V_0;
+		NullCheck(L_10);
+		L_10->___OnUpdateBefore = L_11;
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:81>
+		return;
+	}
+}
+// Method Definition Index: 138556
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntitiesStaticInternalAccessBursted_SetOnUpdateAfter_m62093AED9B988387C7056D67B24D0E9986697321 (ComponentSystemGroup_t0D346A735463F650D032D4386FA23D62BB24D24D* ___0_parentGroup, UpdateDelegate_tA83224D403AD9B486E091D181B44878F17FDCF18** ___1_updateDelegate, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SystemWrapperDelegate_tEB4EB1B0FEB7BB368BBFEBA6A7010DF0A0DF34CD_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Type_t_StaticInit);
+	CHECKED_LOCAL(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit);
+	FunctionPointer_1_tD1E4EE3F136E28C6EF8C7B3EC7AF03717CA80DED V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:88>
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:89>
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:90>
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:91>
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:92>
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (SystemWrapperDelegate_tEB4EB1B0FEB7BB368BBFEBA6A7010DF0A0DF34CD_0_0_0_var) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_1;
+		L_1 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_0, NULL);
+		UpdateDelegate_tA83224D403AD9B486E091D181B44878F17FDCF18** L_2 = ___1_updateDelegate;
+		UpdateDelegate_tA83224D403AD9B486E091D181B44878F17FDCF18* L_3 = *(L_2);
+		NullCheck((Delegate_t*)L_3);
+		RuntimeObject* L_4;
+		L_4 = Delegate_get_Target_m6E203F111C1548193A5AB7E616BD5834CD269753_inline((Delegate_t*)L_3, NULL);
+		UpdateDelegate_tA83224D403AD9B486E091D181B44878F17FDCF18** L_5 = ___1_updateDelegate;
+		UpdateDelegate_tA83224D403AD9B486E091D181B44878F17FDCF18* L_6 = *(L_5);
+		NullCheck((Delegate_t*)L_6);
+		MethodInfo_t* L_7;
+		L_7 = Delegate_get_Method_mB684A7525653DFE0EFC35E58449E1FC8E2A9F019((Delegate_t*)L_6, NULL);
+		Delegate_t* L_8;
+		L_8 = Delegate_CreateDelegate_mE2117ED279628E4E63D357AFAB3653DD909CB2D7(L_1, L_4, L_7, NULL);
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:94>
+		CHECKED_LOCAL_INIT(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit,(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		FunctionPointer_1_tD1E4EE3F136E28C6EF8C7B3EC7AF03717CA80DED L_9;
+		L_9 = BurstCompiler_CompileFunctionPointer_TisSystemWrapperDelegate_tEB4EB1B0FEB7BB368BBFEBA6A7010DF0A0DF34CD_mCBAD009BD741B5BADA80AB0FF63250FD5771D300(((SystemWrapperDelegate_tEB4EB1B0FEB7BB368BBFEBA6A7010DF0A0DF34CD*)CastclassSealed((RuntimeObject*)L_8, SystemWrapperDelegate_tEB4EB1B0FEB7BB368BBFEBA6A7010DF0A0DF34CD_il2cpp_TypeInfo_var)), NULL);
+		V_0 = L_9;
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:95>
+		ComponentSystemGroup_t0D346A735463F650D032D4386FA23D62BB24D24D* L_10 = ___0_parentGroup;
+		FunctionPointer_1_tD1E4EE3F136E28C6EF8C7B3EC7AF03717CA80DED L_11 = V_0;
+		NullCheck(L_10);
+		L_10->___OnUpdateAfter = L_11;
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:96>
+		return;
+	}
+}
+// Method Definition Index: 138557
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntitiesStaticInternalAccessBursted_GetDependency_m7426CC948C163CDA9B37CCE663AC5357B4BC33B9 (SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_jobHandle, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* L_0 = ___0_state;
+		NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* L_1 = ___1_types;
+		JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* L_2 = ___2_jobHandle;
+		GetDependency_00000008U24BurstDirectCall_Invoke_m862066B05BCC9897FDE44B2F52270F5119A8FCBE(L_0, L_1, L_2, NULL);
+		return;
+	}
+}
+// Method Definition Index: 138558
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntitiesStaticInternalAccessBursted_AddDependency_m7C0B8FF6364BFA2D1202AC86C973D926656C271D (SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_handle, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* L_0 = ___0_state;
+		NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* L_1 = ___1_types;
+		JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* L_2 = ___2_handle;
+		AddDependency_00000009U24BurstDirectCall_Invoke_m02ECDD789EF46B9D7B7DBA7B63D6FF93F85F4658(L_0, L_1, L_2, NULL);
+		return;
+	}
+}
+// Method Definition Index: 138559
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntitiesStaticInternalAccessBursted_SetHideInHierarchy_m39EB43C55F0BF7E3B03F09685F31B7585F5FBACD (EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91 ___0_em, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD ___1_ent, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:124>
+		return;
+	}
+}
+// Method Definition Index: 138560
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* EntitiesStaticInternalAccessBursted_GetComponentDataRawRWU24BurstManaged_m3A3FBB7CA1EFC980018830773DAFB6EFCA4951D0 (WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F_StaticInit);
+	CHECKED_LOCAL(EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_StaticInit);
+	EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:29>
+		WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* L_0 = ___0_world;
+		CHECKED_LOCAL_INIT(WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F_StaticInit,(WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91 L_1;
+		L_1 = WorldUnmanaged_get_EntityManager_m48BE89AC113705154BD660FD2F436F2744244B24(L_0, NULL);
+		V_0 = L_1;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* L_2 = ___1_entity;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD L_3 = (*(Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD*)L_2);
+		TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* L_4 = ___2_typeIndex;
+		TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C L_5 = (*(TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C*)L_4);
+		CHECKED_LOCAL_INIT(EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_StaticInit,(EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		void* L_6;
+		L_6 = EntityManager_GetComponentDataRawRW_m3231FCBAD8B34213E988E548A7110C6952E3D8D6((&V_0), L_3, L_5, NULL);
+		return L_6;
+	}
+}
+// Method Definition Index: 138561
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* EntitiesStaticInternalAccessBursted_GetComponentDataRawROU24BurstManaged_mF85D5820C41875834D99CB6A83707AC8E6C387DC (WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F_StaticInit);
+	CHECKED_LOCAL(EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_StaticInit);
+	EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:41>
+		WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* L_0 = ___0_world;
+		CHECKED_LOCAL_INIT(WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F_StaticInit,(WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91 L_1;
+		L_1 = WorldUnmanaged_get_EntityManager_m48BE89AC113705154BD660FD2F436F2744244B24(L_0, NULL);
+		V_0 = L_1;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* L_2 = ___1_entity;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD L_3 = (*(Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD*)L_2);
+		TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* L_4 = ___2_typeIndex;
+		TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C L_5 = (*(TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C*)L_4);
+		CHECKED_LOCAL_INIT(EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_StaticInit,(EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		void* L_6;
+		L_6 = EntityManager_GetComponentDataRawRO_m4C60108D13177A52A3570414CB4BCD0445F5989B((&V_0), L_3, L_5, NULL);
+		return L_6;
+	}
+}
+// Method Definition Index: 138562
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntitiesStaticInternalAccessBursted_GetDependencyU24BurstManaged_m279E9C0877EDA0A45127BEC60DA949F132DB9E4D (SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_jobHandle, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:102>
+		JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* L_0 = ___2_jobHandle;
+		SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* L_1 = ___0_state;
+		ComponentDependencyManager_t88715270EBD172A299D4F6DB471143B7E0BCDB47* L_2 = L_1->___m_DependencyManager;
+		NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* L_3 = ___1_types;
+		TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* L_4;
+		L_4 = NativeList_1_GetUnsafeReadOnlyPtr_mD1AA3B042C3F006FA6F4FBC84301592C7128E2B9(L_3, NULL);
+		NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* L_5 = ___1_types;
+		int32_t L_6;
+		L_6 = NativeList_1_get_Length_m20E2665D88B2E1D3217383A72E7B446A7B3C00AB_inline(L_5, NULL);
+		uintptr_t L_7 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
+		JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD L_8;
+		L_8 = ComponentDependencyManager_GetDependency_m3A4DBE6A23FE68D529F9866BB713F2D8F99DCE38((ComponentDependencyManager_t88715270EBD172A299D4F6DB471143B7E0BCDB47*)L_2, L_4, L_6, (TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C*)L_7, 0, (bool)0, NULL);
+		*(JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD*)L_0 = L_8;
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:103>
+		return;
+	}
+}
+// Method Definition Index: 138563
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntitiesStaticInternalAccessBursted_AddDependencyU24BurstManaged_mE402382D7CD7F73A299F276B522E0D41B002A227 (SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_handle, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:109>
+		SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* L_0 = ___0_state;
+		ComponentDependencyManager_t88715270EBD172A299D4F6DB471143B7E0BCDB47* L_1 = L_0->___m_DependencyManager;
+		NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* L_2 = ___1_types;
+		TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* L_3;
+		L_3 = NativeList_1_GetUnsafeReadOnlyPtr_mD1AA3B042C3F006FA6F4FBC84301592C7128E2B9(L_2, NULL);
+		NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* L_4 = ___1_types;
+		int32_t L_5;
+		L_5 = NativeList_1_get_Length_m20E2665D88B2E1D3217383A72E7B446A7B3C00AB_inline(L_4, NULL);
+		uintptr_t L_6 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
+		JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* L_7 = ___2_handle;
+		JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD L_8 = (*(JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD*)L_7);
+		JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD L_9;
+		L_9 = ComponentDependencyManager_AddDependency_mE78AFA22EBA769EBB92E689EB67D5559D14BB4A4((ComponentDependencyManager_t88715270EBD172A299D4F6DB471143B7E0BCDB47*)L_1, L_3, L_5, (TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C*)L_6, 0, L_8, NULL);
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:110>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void UpdateDelegate_Invoke_m4405664977135D975D99DE2ACC266CE7D9624368_Multicast(UpdateDelegate_tA83224D403AD9B486E091D181B44878F17FDCF18* __this, SystemTypeIndex_tF8FE523E862B9185701A867D7FD36966F8F03E59 ___0_targetSystem, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___1_state, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		UpdateDelegate_tA83224D403AD9B486E091D181B44878F17FDCF18* currentDelegate = reinterpret_cast<UpdateDelegate_tA83224D403AD9B486E091D181B44878F17FDCF18*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, SystemTypeIndex_tF8FE523E862B9185701A867D7FD36966F8F03E59, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D*, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_targetSystem, ___1_state, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void UpdateDelegate_Invoke_m4405664977135D975D99DE2ACC266CE7D9624368_OpenStatic(UpdateDelegate_tA83224D403AD9B486E091D181B44878F17FDCF18* __this, SystemTypeIndex_tF8FE523E862B9185701A867D7FD36966F8F03E59 ___0_targetSystem, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___1_state, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (SystemTypeIndex_tF8FE523E862B9185701A867D7FD36966F8F03E59, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_targetSystem, ___1_state, method);
+}
+IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_UpdateDelegate_tA83224D403AD9B486E091D181B44878F17FDCF18 (UpdateDelegate_tA83224D403AD9B486E091D181B44878F17FDCF18* __this, SystemTypeIndex_tF8FE523E862B9185701A867D7FD36966F8F03E59 ___0_targetSystem, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___1_state, const RuntimeMethod* method)
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc)(SystemTypeIndex_tF8FE523E862B9185701A867D7FD36966F8F03E59, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D*);
+	PInvokeFunc il2cppPInvokeFunc = reinterpret_cast<PInvokeFunc>(il2cpp_codegen_get_reverse_pinvoke_function_ptr(__this));
+	il2cppPInvokeFunc(___0_targetSystem, ___1_state);
+
+}
+// Method Definition Index: 138564
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UpdateDelegate__ctor_mC2DEF533ECC615DC20482D4AF898FCFDD8F67419 (UpdateDelegate_tA83224D403AD9B486E091D181B44878F17FDCF18* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_direct_method_pointer((RuntimeMethod*)___1_method);
+	__this->___method = ___1_method;
+	__this->___m_target = ___0_object;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_object);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_method);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_method))
+	{
+		bool isOpen = parameterCount == 2;
+		if (isOpen)
+		{
+			__this->___invoke_impl = (intptr_t)UpdateDelegate_Invoke_m4405664977135D975D99DE2ACC266CE7D9624368_OpenStatic;
+		}
+		else
+		{
+			__this->___method_code = (intptr_t)__this->___m_target;
+			__this->___invoke_impl = (intptr_t)__this->___method_ptr;
+		}
+	}
+	else
+	{
+		if (___0_object == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		if (il2cpp_codegen_class_is_value_type(il2cpp_codegen_object_get_class(__this->___m_target)))
+			__this->___method_code = (intptr_t)il2cpp_codegen_get_raw_data<void*>(__this->___m_target);
+		else
+			__this->___method_code = (intptr_t)__this->___m_target;
+		__this->___invoke_impl = (intptr_t)__this->___method_ptr;
+	}
+	__this->___extra_arg = (intptr_t)UpdateDelegate_Invoke_m4405664977135D975D99DE2ACC266CE7D9624368_Multicast;
+}
+// Method Definition Index: 138565
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UpdateDelegate_Invoke_m4405664977135D975D99DE2ACC266CE7D9624368 (UpdateDelegate_tA83224D403AD9B486E091D181B44878F17FDCF18* __this, SystemTypeIndex_tF8FE523E862B9185701A867D7FD36966F8F03E59 ___0_targetSystem, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___1_state, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef void (*FunctionPointerType) (RuntimeObject*, SystemTypeIndex_tF8FE523E862B9185701A867D7FD36966F8F03E59, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_targetSystem, ___1_state, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 138566
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UpdateDelegate_BeginInvoke_m0CB5D8C56D24D31B2596CEAC759E2795F18BA48B (UpdateDelegate_tA83224D403AD9B486E091D181B44878F17FDCF18* __this, SystemTypeIndex_tF8FE523E862B9185701A867D7FD36966F8F03E59 ___0_targetSystem, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___1_state, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SystemTypeIndex_tF8FE523E862B9185701A867D7FD36966F8F03E59_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	void *__d_args[3] = {0};
+	__d_args[0] = Box(SystemTypeIndex_tF8FE523E862B9185701A867D7FD36966F8F03E59_il2cpp_TypeInfo_var, &___0_targetSystem);
+	__d_args[1] = Box(SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D_il2cpp_TypeInfo_var, &*___1_state);
+	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
+}
+// Method Definition Index: 138567
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UpdateDelegate_EndInvoke_m5EA6D1EB87FCA7FF7AE7439ECC6B8D5A5EE2EA59 (UpdateDelegate_tA83224D403AD9B486E091D181B44878F17FDCF18* __this, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, RuntimeObject* ___1_result, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	void* ___out_args[] = {
+	___0_state,
+	};
+	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___1_result, ___out_args);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void* GetComponentDataRawRW_00000001U24PostfixBurstDelegate_Invoke_m422C0109114437E30D3CA4447BD4B2364AE97A0F_Multicast(GetComponentDataRawRW_00000001U24PostfixBurstDelegate_t00C2488723A7AD346908E6F254E4A36331D1DC43* __this, WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	void* retVal = NULL;
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		GetComponentDataRawRW_00000001U24PostfixBurstDelegate_t00C2488723A7AD346908E6F254E4A36331D1DC43* currentDelegate = reinterpret_cast<GetComponentDataRawRW_00000001U24PostfixBurstDelegate_t00C2488723A7AD346908E6F254E4A36331D1DC43*>(delegatesToInvoke[i]);
+		typedef void* (*FunctionPointerType) (RuntimeObject*, WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F*, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD*, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C*, const RuntimeMethod*);
+		retVal = ((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_world, ___1_entity, ___2_typeIndex, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+	return retVal;
+}
+void* GetComponentDataRawRW_00000001U24PostfixBurstDelegate_Invoke_m422C0109114437E30D3CA4447BD4B2364AE97A0F_OpenInstance(GetComponentDataRawRW_00000001U24PostfixBurstDelegate_t00C2488723A7AD346908E6F254E4A36331D1DC43* __this, WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, const RuntimeMethod* method)
+{
+	typedef void* (*FunctionPointerType) (WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F*, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD*, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___method_ptr)(___0_world, ___1_entity, ___2_typeIndex, method);
+}
+void* GetComponentDataRawRW_00000001U24PostfixBurstDelegate_Invoke_m422C0109114437E30D3CA4447BD4B2364AE97A0F_OpenStatic(GetComponentDataRawRW_00000001U24PostfixBurstDelegate_t00C2488723A7AD346908E6F254E4A36331D1DC43* __this, WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, const RuntimeMethod* method)
+{
+	typedef void* (*FunctionPointerType) (WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F*, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD*, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___method_ptr)(___0_world, ___1_entity, ___2_typeIndex, method);
+}
+IL2CPP_EXTERN_C  void* DelegatePInvokeWrapper_GetComponentDataRawRW_00000001U24PostfixBurstDelegate_t00C2488723A7AD346908E6F254E4A36331D1DC43 (GetComponentDataRawRW_00000001U24PostfixBurstDelegate_t00C2488723A7AD346908E6F254E4A36331D1DC43* __this, WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, const RuntimeMethod* method)
+{
+	typedef void* (CDECL *PInvokeFunc)(WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F*, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD*, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C*);
+	PInvokeFunc il2cppPInvokeFunc = reinterpret_cast<PInvokeFunc>(il2cpp_codegen_get_reverse_pinvoke_function_ptr(__this));
+	void* returnValue = il2cppPInvokeFunc(___0_world, ___1_entity, ___2_typeIndex);
+
+	return returnValue;
+}
+// Method Definition Index: 138568
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetComponentDataRawRW_00000001U24PostfixBurstDelegate__ctor_m8D01905A41BE9F4D06496D603D33A8520A662285 (GetComponentDataRawRW_00000001U24PostfixBurstDelegate_t00C2488723A7AD346908E6F254E4A36331D1DC43* __this, RuntimeObject* ___0_p, intptr_t ___1_p, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_direct_method_pointer((RuntimeMethod*)___1_p);
+	__this->___method = ___1_p;
+	__this->___m_target = ___0_p;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_p);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_p);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_p))
+	{
+		bool isOpen = parameterCount == 3;
+		if (isOpen)
+		{
+			__this->___invoke_impl = (intptr_t)GetComponentDataRawRW_00000001U24PostfixBurstDelegate_Invoke_m422C0109114437E30D3CA4447BD4B2364AE97A0F_OpenStatic;
+		}
+		else
+		{
+			__this->___method_code = (intptr_t)__this->___m_target;
+			__this->___invoke_impl = (intptr_t)__this->___method_ptr;
+		}
+	}
+	else
+	{
+		bool isOpen = parameterCount == 2;
+		if (isOpen)
+		{
+			__this->___invoke_impl = (intptr_t)GetComponentDataRawRW_00000001U24PostfixBurstDelegate_Invoke_m422C0109114437E30D3CA4447BD4B2364AE97A0F_OpenInstance;
+		}
+		else
+		{
+			if (___0_p == NULL)
+				il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+			if (il2cpp_codegen_class_is_value_type(il2cpp_codegen_object_get_class(__this->___m_target)))
+				__this->___method_code = (intptr_t)il2cpp_codegen_get_raw_data<void*>(__this->___m_target);
+			else
+				__this->___method_code = (intptr_t)__this->___m_target;
+			__this->___invoke_impl = (intptr_t)__this->___method_ptr;
+		}
+	}
+	__this->___extra_arg = (intptr_t)GetComponentDataRawRW_00000001U24PostfixBurstDelegate_Invoke_m422C0109114437E30D3CA4447BD4B2364AE97A0F_Multicast;
+}
+// Method Definition Index: 138569
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* GetComponentDataRawRW_00000001U24PostfixBurstDelegate_Invoke_m422C0109114437E30D3CA4447BD4B2364AE97A0F (GetComponentDataRawRW_00000001U24PostfixBurstDelegate_t00C2488723A7AD346908E6F254E4A36331D1DC43* __this, WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef void* (*FunctionPointerType) (RuntimeObject*, WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F*, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD*, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_world, ___1_entity, ___2_typeIndex, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 138570
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GetComponentDataRawRW_00000001U24PostfixBurstDelegate_BeginInvoke_mE6C5497A78E0425D9666C25BF545BC0964E220AD (GetComponentDataRawRW_00000001U24PostfixBurstDelegate_t00C2488723A7AD346908E6F254E4A36331D1DC43* __this, WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___3_p, RuntimeObject* ___4_p, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	void *__d_args[4] = {0};
+	__d_args[0] = Box(WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F_il2cpp_TypeInfo_var, &*___0_world);
+	__d_args[1] = Box(Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_il2cpp_TypeInfo_var, &*___1_entity);
+	__d_args[2] = Box(TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C_il2cpp_TypeInfo_var, &*___2_typeIndex);
+	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___3_p, (RuntimeObject*)___4_p);
+}
+// Method Definition Index: 138571
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* GetComponentDataRawRW_00000001U24PostfixBurstDelegate_EndInvoke_m3DC76486FE9F0A1E54C44C7B92B949537B865BF2 (GetComponentDataRawRW_00000001U24PostfixBurstDelegate_t00C2488723A7AD346908E6F254E4A36331D1DC43* __this, RuntimeObject* ___0_p, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	RuntimeObject *__result = il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_p, 0);
+	return (void*)__result;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 138572
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetComponentDataRawRW_00000001U24BurstDirectCall_ClearFunctionPointer_m5EDB24226587804F654F9A5F6400C68505176588 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GetComponentDataRawRW_00000001U24BurstDirectCall_t7AEEB6A6B6457B5AAA2E638F8830038753581789_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	{
+		((GetComponentDataRawRW_00000001U24BurstDirectCall_t7AEEB6A6B6457B5AAA2E638F8830038753581789_StaticFields*)il2cpp_codegen_static_fields_for(GetComponentDataRawRW_00000001U24BurstDirectCall_t7AEEB6A6B6457B5AAA2E638F8830038753581789_il2cpp_TypeInfo_var))->___Pointer = 0;
+		return;
+	}
+}
+// Method Definition Index: 138573
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetComponentDataRawRW_00000001U24BurstDirectCall_GetFunctionPointerDiscard_m638841A240F2D93F4F5939E58CFF8BC4432D6B48 (intptr_t* ___0_p, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EntitiesStaticInternalAccessBursted_GetComponentDataRawRWU24BurstManaged_m3A3FBB7CA1EFC980018830773DAFB6EFCA4951D0_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GetComponentDataRawRW_00000001U24BurstDirectCall_t7AEEB6A6B6457B5AAA2E638F8830038753581789_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GetComponentDataRawRW_00000001U24PostfixBurstDelegate_t00C2488723A7AD346908E6F254E4A36331D1DC43_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit);
+	//<source_info:<no-source>:1>
+	FunctionPointer_1_t55465DBF6A63775D06306079C2CEDEB09C515F5E V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		intptr_t L_0 = ((GetComponentDataRawRW_00000001U24BurstDirectCall_t7AEEB6A6B6457B5AAA2E638F8830038753581789_StaticFields*)il2cpp_codegen_static_fields_for(GetComponentDataRawRW_00000001U24BurstDirectCall_t7AEEB6A6B6457B5AAA2E638F8830038753581789_il2cpp_TypeInfo_var))->___Pointer;
+		if (L_0)
+		{
+			goto IL_002a;
+		}
+	}
+	{
+		GetComponentDataRawRW_00000001U24PostfixBurstDelegate_t00C2488723A7AD346908E6F254E4A36331D1DC43* L_1 = (GetComponentDataRawRW_00000001U24PostfixBurstDelegate_t00C2488723A7AD346908E6F254E4A36331D1DC43*)il2cpp_codegen_object_new(GetComponentDataRawRW_00000001U24PostfixBurstDelegate_t00C2488723A7AD346908E6F254E4A36331D1DC43_il2cpp_TypeInfo_var);
+		GetComponentDataRawRW_00000001U24PostfixBurstDelegate__ctor_m8D01905A41BE9F4D06496D603D33A8520A662285(L_1, NULL, (intptr_t)((void*)EntitiesStaticInternalAccessBursted_GetComponentDataRawRWU24BurstManaged_m3A3FBB7CA1EFC980018830773DAFB6EFCA4951D0_RuntimeMethod_var), NULL);
+		CHECKED_LOCAL_INIT(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit,(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		FunctionPointer_1_t55465DBF6A63775D06306079C2CEDEB09C515F5E L_2;
+		L_2 = BurstCompiler_CompileFunctionPointer_TisGetComponentDataRawRW_00000001U24PostfixBurstDelegate_t00C2488723A7AD346908E6F254E4A36331D1DC43_m4C01203D431F87F2D581396F516B713575A576A9(L_1, NULL);
+		V_0 = L_2;
+		intptr_t L_3;
+		L_3 = FunctionPointer_1_get_Value_m3D902028C1EED17B7E61B66273A43EB95E959424_inline((&V_0), NULL);
+		((GetComponentDataRawRW_00000001U24BurstDirectCall_t7AEEB6A6B6457B5AAA2E638F8830038753581789_StaticFields*)il2cpp_codegen_static_fields_for(GetComponentDataRawRW_00000001U24BurstDirectCall_t7AEEB6A6B6457B5AAA2E638F8830038753581789_il2cpp_TypeInfo_var))->___Pointer = L_3;
+	}
+
+IL_002a:
+	{
+		intptr_t* L_4 = ___0_p;
+		intptr_t L_5 = ((GetComponentDataRawRW_00000001U24BurstDirectCall_t7AEEB6A6B6457B5AAA2E638F8830038753581789_StaticFields*)il2cpp_codegen_static_fields_for(GetComponentDataRawRW_00000001U24BurstDirectCall_t7AEEB6A6B6457B5AAA2E638F8830038753581789_il2cpp_TypeInfo_var))->___Pointer;
+		*(L_4) = L_5;
+		return;
+	}
+}
+// Method Definition Index: 138574
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t GetComponentDataRawRW_00000001U24BurstDirectCall_GetFunctionPointer_m300D45EA28FFC7737C81C5FB4BE277D9A398F828 (const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	intptr_t V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		intptr_t L_0 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(0,NULL));
+		V_0 = L_0;
+		GetComponentDataRawRW_00000001U24BurstDirectCall_GetFunctionPointerDiscard_m638841A240F2D93F4F5939E58CFF8BC4432D6B48((&V_0), NULL);
+		intptr_t L_1 = V_0;
+		return L_1;
+	}
+}
+// Method Definition Index: 138575
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* GetComponentDataRawRW_00000001U24BurstDirectCall_Invoke_m466FF693221D434FDFC64519A05087937E81E00E (WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit);
+	//<source_info:<no-source>:1>
+	intptr_t V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		CHECKED_LOCAL_INIT(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit,(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_0;
+		L_0 = BurstCompiler_get_IsEnabled_m20E5AC4B35EBCDAE530BEE44B9241FA8A10E5C44(NULL);
+		if (!L_0)
+		{
+			goto IL_0020;
+		}
+	}
+	{
+		intptr_t L_1;
+		L_1 = GetComponentDataRawRW_00000001U24BurstDirectCall_GetFunctionPointer_m300D45EA28FFC7737C81C5FB4BE277D9A398F828(NULL);
+		V_0 = L_1;
+		intptr_t L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_0020;
+		}
+	}
+	{
+		WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* L_3 = ___0_world;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* L_4 = ___1_entity;
+		TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* L_5 = ___2_typeIndex;
+		intptr_t L_6 = V_0;
+		typedef void* (CDECL *func_L_7)(WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F*,Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD*,TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C*);
+		void* L_8 = ((func_L_7)L_6)(L_3, L_4, L_5);
+		return L_8;
+	}
+
+IL_0020:
+	{
+		WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* L_9 = ___0_world;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* L_10 = ___1_entity;
+		TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* L_11 = ___2_typeIndex;
+		void* L_12;
+		L_12 = EntitiesStaticInternalAccessBursted_GetComponentDataRawRWU24BurstManaged_m3A3FBB7CA1EFC980018830773DAFB6EFCA4951D0_inline(L_9, L_10, L_11, NULL);
+		return L_12;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void* GetComponentDataRawRO_00000002U24PostfixBurstDelegate_Invoke_m0893A3998EAD93FE3EE414165CDBC28B6C8ACC44_Multicast(GetComponentDataRawRO_00000002U24PostfixBurstDelegate_t26165014A6545DB12E31DC6BC5DF7B60C39D9391* __this, WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	void* retVal = NULL;
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		GetComponentDataRawRO_00000002U24PostfixBurstDelegate_t26165014A6545DB12E31DC6BC5DF7B60C39D9391* currentDelegate = reinterpret_cast<GetComponentDataRawRO_00000002U24PostfixBurstDelegate_t26165014A6545DB12E31DC6BC5DF7B60C39D9391*>(delegatesToInvoke[i]);
+		typedef void* (*FunctionPointerType) (RuntimeObject*, WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F*, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD*, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C*, const RuntimeMethod*);
+		retVal = ((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_world, ___1_entity, ___2_typeIndex, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+	return retVal;
+}
+void* GetComponentDataRawRO_00000002U24PostfixBurstDelegate_Invoke_m0893A3998EAD93FE3EE414165CDBC28B6C8ACC44_OpenInstance(GetComponentDataRawRO_00000002U24PostfixBurstDelegate_t26165014A6545DB12E31DC6BC5DF7B60C39D9391* __this, WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, const RuntimeMethod* method)
+{
+	typedef void* (*FunctionPointerType) (WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F*, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD*, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___method_ptr)(___0_world, ___1_entity, ___2_typeIndex, method);
+}
+void* GetComponentDataRawRO_00000002U24PostfixBurstDelegate_Invoke_m0893A3998EAD93FE3EE414165CDBC28B6C8ACC44_OpenStatic(GetComponentDataRawRO_00000002U24PostfixBurstDelegate_t26165014A6545DB12E31DC6BC5DF7B60C39D9391* __this, WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, const RuntimeMethod* method)
+{
+	typedef void* (*FunctionPointerType) (WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F*, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD*, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___method_ptr)(___0_world, ___1_entity, ___2_typeIndex, method);
+}
+IL2CPP_EXTERN_C  void* DelegatePInvokeWrapper_GetComponentDataRawRO_00000002U24PostfixBurstDelegate_t26165014A6545DB12E31DC6BC5DF7B60C39D9391 (GetComponentDataRawRO_00000002U24PostfixBurstDelegate_t26165014A6545DB12E31DC6BC5DF7B60C39D9391* __this, WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, const RuntimeMethod* method)
+{
+	typedef void* (CDECL *PInvokeFunc)(WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F*, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD*, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C*);
+	PInvokeFunc il2cppPInvokeFunc = reinterpret_cast<PInvokeFunc>(il2cpp_codegen_get_reverse_pinvoke_function_ptr(__this));
+	void* returnValue = il2cppPInvokeFunc(___0_world, ___1_entity, ___2_typeIndex);
+
+	return returnValue;
+}
+// Method Definition Index: 138576
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetComponentDataRawRO_00000002U24PostfixBurstDelegate__ctor_mB664F7654F428D6217387FAFB7022820BC76B4CB (GetComponentDataRawRO_00000002U24PostfixBurstDelegate_t26165014A6545DB12E31DC6BC5DF7B60C39D9391* __this, RuntimeObject* ___0_p, intptr_t ___1_p, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_direct_method_pointer((RuntimeMethod*)___1_p);
+	__this->___method = ___1_p;
+	__this->___m_target = ___0_p;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_p);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_p);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_p))
+	{
+		bool isOpen = parameterCount == 3;
+		if (isOpen)
+		{
+			__this->___invoke_impl = (intptr_t)GetComponentDataRawRO_00000002U24PostfixBurstDelegate_Invoke_m0893A3998EAD93FE3EE414165CDBC28B6C8ACC44_OpenStatic;
+		}
+		else
+		{
+			__this->___method_code = (intptr_t)__this->___m_target;
+			__this->___invoke_impl = (intptr_t)__this->___method_ptr;
+		}
+	}
+	else
+	{
+		bool isOpen = parameterCount == 2;
+		if (isOpen)
+		{
+			__this->___invoke_impl = (intptr_t)GetComponentDataRawRO_00000002U24PostfixBurstDelegate_Invoke_m0893A3998EAD93FE3EE414165CDBC28B6C8ACC44_OpenInstance;
+		}
+		else
+		{
+			if (___0_p == NULL)
+				il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+			if (il2cpp_codegen_class_is_value_type(il2cpp_codegen_object_get_class(__this->___m_target)))
+				__this->___method_code = (intptr_t)il2cpp_codegen_get_raw_data<void*>(__this->___m_target);
+			else
+				__this->___method_code = (intptr_t)__this->___m_target;
+			__this->___invoke_impl = (intptr_t)__this->___method_ptr;
+		}
+	}
+	__this->___extra_arg = (intptr_t)GetComponentDataRawRO_00000002U24PostfixBurstDelegate_Invoke_m0893A3998EAD93FE3EE414165CDBC28B6C8ACC44_Multicast;
+}
+// Method Definition Index: 138577
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* GetComponentDataRawRO_00000002U24PostfixBurstDelegate_Invoke_m0893A3998EAD93FE3EE414165CDBC28B6C8ACC44 (GetComponentDataRawRO_00000002U24PostfixBurstDelegate_t26165014A6545DB12E31DC6BC5DF7B60C39D9391* __this, WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef void* (*FunctionPointerType) (RuntimeObject*, WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F*, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD*, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_world, ___1_entity, ___2_typeIndex, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 138578
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GetComponentDataRawRO_00000002U24PostfixBurstDelegate_BeginInvoke_mECA08AA37E58A131EBB53E6BD033D63AE7471EE1 (GetComponentDataRawRO_00000002U24PostfixBurstDelegate_t26165014A6545DB12E31DC6BC5DF7B60C39D9391* __this, WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___3_p, RuntimeObject* ___4_p, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	void *__d_args[4] = {0};
+	__d_args[0] = Box(WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F_il2cpp_TypeInfo_var, &*___0_world);
+	__d_args[1] = Box(Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_il2cpp_TypeInfo_var, &*___1_entity);
+	__d_args[2] = Box(TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C_il2cpp_TypeInfo_var, &*___2_typeIndex);
+	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___3_p, (RuntimeObject*)___4_p);
+}
+// Method Definition Index: 138579
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* GetComponentDataRawRO_00000002U24PostfixBurstDelegate_EndInvoke_m20EF6DD9770CC30DCCFFB59151FC91FB34CA5E8B (GetComponentDataRawRO_00000002U24PostfixBurstDelegate_t26165014A6545DB12E31DC6BC5DF7B60C39D9391* __this, RuntimeObject* ___0_p, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	RuntimeObject *__result = il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_p, 0);
+	return (void*)__result;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 138580
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetComponentDataRawRO_00000002U24BurstDirectCall_ClearFunctionPointer_m7C63FF3C08641C5C02E3A2F2ADF9BAF7743BD463 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GetComponentDataRawRO_00000002U24BurstDirectCall_tBD5F75975136086F1EBF8BA22AD0ACC6C327DAF6_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	{
+		((GetComponentDataRawRO_00000002U24BurstDirectCall_tBD5F75975136086F1EBF8BA22AD0ACC6C327DAF6_StaticFields*)il2cpp_codegen_static_fields_for(GetComponentDataRawRO_00000002U24BurstDirectCall_tBD5F75975136086F1EBF8BA22AD0ACC6C327DAF6_il2cpp_TypeInfo_var))->___Pointer = 0;
+		return;
+	}
+}
+// Method Definition Index: 138581
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetComponentDataRawRO_00000002U24BurstDirectCall_GetFunctionPointerDiscard_m3CDCE0E6234199E50EA19BA36CC2FFD9B5EF0311 (intptr_t* ___0_p, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EntitiesStaticInternalAccessBursted_GetComponentDataRawROU24BurstManaged_mF85D5820C41875834D99CB6A83707AC8E6C387DC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GetComponentDataRawRO_00000002U24BurstDirectCall_tBD5F75975136086F1EBF8BA22AD0ACC6C327DAF6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GetComponentDataRawRO_00000002U24PostfixBurstDelegate_t26165014A6545DB12E31DC6BC5DF7B60C39D9391_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit);
+	//<source_info:<no-source>:1>
+	FunctionPointer_1_tC578524321D558E88C6997D8AAFFBA248B8E4332 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		intptr_t L_0 = ((GetComponentDataRawRO_00000002U24BurstDirectCall_tBD5F75975136086F1EBF8BA22AD0ACC6C327DAF6_StaticFields*)il2cpp_codegen_static_fields_for(GetComponentDataRawRO_00000002U24BurstDirectCall_tBD5F75975136086F1EBF8BA22AD0ACC6C327DAF6_il2cpp_TypeInfo_var))->___Pointer;
+		if (L_0)
+		{
+			goto IL_002a;
+		}
+	}
+	{
+		GetComponentDataRawRO_00000002U24PostfixBurstDelegate_t26165014A6545DB12E31DC6BC5DF7B60C39D9391* L_1 = (GetComponentDataRawRO_00000002U24PostfixBurstDelegate_t26165014A6545DB12E31DC6BC5DF7B60C39D9391*)il2cpp_codegen_object_new(GetComponentDataRawRO_00000002U24PostfixBurstDelegate_t26165014A6545DB12E31DC6BC5DF7B60C39D9391_il2cpp_TypeInfo_var);
+		GetComponentDataRawRO_00000002U24PostfixBurstDelegate__ctor_mB664F7654F428D6217387FAFB7022820BC76B4CB(L_1, NULL, (intptr_t)((void*)EntitiesStaticInternalAccessBursted_GetComponentDataRawROU24BurstManaged_mF85D5820C41875834D99CB6A83707AC8E6C387DC_RuntimeMethod_var), NULL);
+		CHECKED_LOCAL_INIT(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit,(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		FunctionPointer_1_tC578524321D558E88C6997D8AAFFBA248B8E4332 L_2;
+		L_2 = BurstCompiler_CompileFunctionPointer_TisGetComponentDataRawRO_00000002U24PostfixBurstDelegate_t26165014A6545DB12E31DC6BC5DF7B60C39D9391_mC014BE74E9E61D7E374824663D11E6B4AA75755E(L_1, NULL);
+		V_0 = L_2;
+		intptr_t L_3;
+		L_3 = FunctionPointer_1_get_Value_m09A8B02334F609E23380D5BCA8F8F370BD048980_inline((&V_0), NULL);
+		((GetComponentDataRawRO_00000002U24BurstDirectCall_tBD5F75975136086F1EBF8BA22AD0ACC6C327DAF6_StaticFields*)il2cpp_codegen_static_fields_for(GetComponentDataRawRO_00000002U24BurstDirectCall_tBD5F75975136086F1EBF8BA22AD0ACC6C327DAF6_il2cpp_TypeInfo_var))->___Pointer = L_3;
+	}
+
+IL_002a:
+	{
+		intptr_t* L_4 = ___0_p;
+		intptr_t L_5 = ((GetComponentDataRawRO_00000002U24BurstDirectCall_tBD5F75975136086F1EBF8BA22AD0ACC6C327DAF6_StaticFields*)il2cpp_codegen_static_fields_for(GetComponentDataRawRO_00000002U24BurstDirectCall_tBD5F75975136086F1EBF8BA22AD0ACC6C327DAF6_il2cpp_TypeInfo_var))->___Pointer;
+		*(L_4) = L_5;
+		return;
+	}
+}
+// Method Definition Index: 138582
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t GetComponentDataRawRO_00000002U24BurstDirectCall_GetFunctionPointer_m50BC1E38523EFB9E308FED7E4B0D4500C45ED920 (const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	intptr_t V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		intptr_t L_0 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(0,NULL));
+		V_0 = L_0;
+		GetComponentDataRawRO_00000002U24BurstDirectCall_GetFunctionPointerDiscard_m3CDCE0E6234199E50EA19BA36CC2FFD9B5EF0311((&V_0), NULL);
+		intptr_t L_1 = V_0;
+		return L_1;
+	}
+}
+// Method Definition Index: 138583
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* GetComponentDataRawRO_00000002U24BurstDirectCall_Invoke_m5D054E3AA75D4882D9988FE8BD6282DE8E1BA8EA (WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit);
+	//<source_info:<no-source>:1>
+	intptr_t V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		CHECKED_LOCAL_INIT(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit,(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_0;
+		L_0 = BurstCompiler_get_IsEnabled_m20E5AC4B35EBCDAE530BEE44B9241FA8A10E5C44(NULL);
+		if (!L_0)
+		{
+			goto IL_0020;
+		}
+	}
+	{
+		intptr_t L_1;
+		L_1 = GetComponentDataRawRO_00000002U24BurstDirectCall_GetFunctionPointer_m50BC1E38523EFB9E308FED7E4B0D4500C45ED920(NULL);
+		V_0 = L_1;
+		intptr_t L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_0020;
+		}
+	}
+	{
+		WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* L_3 = ___0_world;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* L_4 = ___1_entity;
+		TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* L_5 = ___2_typeIndex;
+		intptr_t L_6 = V_0;
+		typedef void* (CDECL *func_L_7)(WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F*,Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD*,TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C*);
+		void* L_8 = ((func_L_7)L_6)(L_3, L_4, L_5);
+		return L_8;
+	}
+
+IL_0020:
+	{
+		WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* L_9 = ___0_world;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* L_10 = ___1_entity;
+		TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* L_11 = ___2_typeIndex;
+		void* L_12;
+		L_12 = EntitiesStaticInternalAccessBursted_GetComponentDataRawROU24BurstManaged_mF85D5820C41875834D99CB6A83707AC8E6C387DC_inline(L_9, L_10, L_11, NULL);
+		return L_12;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void GetDependency_00000008U24PostfixBurstDelegate_Invoke_m80336C1EAEE334131EC6C6030B416E4FAE350392_Multicast(GetDependency_00000008U24PostfixBurstDelegate_tD8D9DB13D46CCFD64BFDE9F91CA33BCBE7010DAF* __this, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_jobHandle, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		GetDependency_00000008U24PostfixBurstDelegate_tD8D9DB13D46CCFD64BFDE9F91CA33BCBE7010DAF* currentDelegate = reinterpret_cast<GetDependency_00000008U24PostfixBurstDelegate_tD8D9DB13D46CCFD64BFDE9F91CA33BCBE7010DAF*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D*, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760*, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD*, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_state, ___1_types, ___2_jobHandle, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void GetDependency_00000008U24PostfixBurstDelegate_Invoke_m80336C1EAEE334131EC6C6030B416E4FAE350392_OpenInstance(GetDependency_00000008U24PostfixBurstDelegate_tD8D9DB13D46CCFD64BFDE9F91CA33BCBE7010DAF* __this, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_jobHandle, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D*, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760*, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_state, ___1_types, ___2_jobHandle, method);
+}
+void GetDependency_00000008U24PostfixBurstDelegate_Invoke_m80336C1EAEE334131EC6C6030B416E4FAE350392_OpenStatic(GetDependency_00000008U24PostfixBurstDelegate_tD8D9DB13D46CCFD64BFDE9F91CA33BCBE7010DAF* __this, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_jobHandle, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D*, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760*, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_state, ___1_types, ___2_jobHandle, method);
+}
+IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_GetDependency_00000008U24PostfixBurstDelegate_tD8D9DB13D46CCFD64BFDE9F91CA33BCBE7010DAF (GetDependency_00000008U24PostfixBurstDelegate_tD8D9DB13D46CCFD64BFDE9F91CA33BCBE7010DAF* __this, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_jobHandle, const RuntimeMethod* method)
+{
+	typedef void (CDECL *PInvokeFunc)(SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D*, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760*, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD*);
+	PInvokeFunc il2cppPInvokeFunc = reinterpret_cast<PInvokeFunc>(il2cpp_codegen_get_reverse_pinvoke_function_ptr(__this));
+	il2cppPInvokeFunc(___0_state, ___1_types, ___2_jobHandle);
+
+}
+// Method Definition Index: 138584
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetDependency_00000008U24PostfixBurstDelegate__ctor_mEDDB6FCEC4612A2E80DDD0E4D16D622501F2C49B (GetDependency_00000008U24PostfixBurstDelegate_tD8D9DB13D46CCFD64BFDE9F91CA33BCBE7010DAF* __this, RuntimeObject* ___0_p, intptr_t ___1_p, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_direct_method_pointer((RuntimeMethod*)___1_p);
+	__this->___method = ___1_p;
+	__this->___m_target = ___0_p;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_p);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_p);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_p))
+	{
+		bool isOpen = parameterCount == 3;
+		if (isOpen)
+		{
+			__this->___invoke_impl = (intptr_t)GetDependency_00000008U24PostfixBurstDelegate_Invoke_m80336C1EAEE334131EC6C6030B416E4FAE350392_OpenStatic;
+		}
+		else
+		{
+			__this->___method_code = (intptr_t)__this->___m_target;
+			__this->___invoke_impl = (intptr_t)__this->___method_ptr;
+		}
+	}
+	else
+	{
+		bool isOpen = parameterCount == 2;
+		if (isOpen)
+		{
+			__this->___invoke_impl = (intptr_t)GetDependency_00000008U24PostfixBurstDelegate_Invoke_m80336C1EAEE334131EC6C6030B416E4FAE350392_OpenInstance;
+		}
+		else
+		{
+			if (___0_p == NULL)
+				il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+			if (il2cpp_codegen_class_is_value_type(il2cpp_codegen_object_get_class(__this->___m_target)))
+				__this->___method_code = (intptr_t)il2cpp_codegen_get_raw_data<void*>(__this->___m_target);
+			else
+				__this->___method_code = (intptr_t)__this->___m_target;
+			__this->___invoke_impl = (intptr_t)__this->___method_ptr;
+		}
+	}
+	__this->___extra_arg = (intptr_t)GetDependency_00000008U24PostfixBurstDelegate_Invoke_m80336C1EAEE334131EC6C6030B416E4FAE350392_Multicast;
+}
+// Method Definition Index: 138585
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetDependency_00000008U24PostfixBurstDelegate_Invoke_m80336C1EAEE334131EC6C6030B416E4FAE350392 (GetDependency_00000008U24PostfixBurstDelegate_tD8D9DB13D46CCFD64BFDE9F91CA33BCBE7010DAF* __this, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_jobHandle, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef void (*FunctionPointerType) (RuntimeObject*, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D*, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760*, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_state, ___1_types, ___2_jobHandle, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 138586
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GetDependency_00000008U24PostfixBurstDelegate_BeginInvoke_mC9C2FA0A3D9717C260BB332324AD75E5F39EF5F0 (GetDependency_00000008U24PostfixBurstDelegate_tD8D9DB13D46CCFD64BFDE9F91CA33BCBE7010DAF* __this, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_jobHandle, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___3_p, RuntimeObject* ___4_p, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	void *__d_args[4] = {0};
+	__d_args[0] = Box(SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D_il2cpp_TypeInfo_var, &*___0_state);
+	__d_args[1] = Box(NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760_il2cpp_TypeInfo_var, &*___1_types);
+	__d_args[2] = Box(JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD_il2cpp_TypeInfo_var, &*___2_jobHandle);
+	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___3_p, (RuntimeObject*)___4_p);
+}
+// Method Definition Index: 138587
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetDependency_00000008U24PostfixBurstDelegate_EndInvoke_m63F06E9996EE80B88085BE842661476DF909EFD0 (GetDependency_00000008U24PostfixBurstDelegate_tD8D9DB13D46CCFD64BFDE9F91CA33BCBE7010DAF* __this, RuntimeObject* ___0_p, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_p, 0);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 138588
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetDependency_00000008U24BurstDirectCall_ClearFunctionPointer_mCE2D20B235941BE40A574DB6F3CB07EB988C7A7A (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GetDependency_00000008U24BurstDirectCall_t571FAC60D06A2A47A18F81DD4A9A3C4A1457730B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	{
+		((GetDependency_00000008U24BurstDirectCall_t571FAC60D06A2A47A18F81DD4A9A3C4A1457730B_StaticFields*)il2cpp_codegen_static_fields_for(GetDependency_00000008U24BurstDirectCall_t571FAC60D06A2A47A18F81DD4A9A3C4A1457730B_il2cpp_TypeInfo_var))->___Pointer = 0;
+		return;
+	}
+}
+// Method Definition Index: 138589
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetDependency_00000008U24BurstDirectCall_GetFunctionPointerDiscard_m37DD5118CCCEA96EAE7A18CABFF79D2E33517EE9 (intptr_t* ___0_p, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EntitiesStaticInternalAccessBursted_GetDependencyU24BurstManaged_m279E9C0877EDA0A45127BEC60DA949F132DB9E4D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GetDependency_00000008U24BurstDirectCall_t571FAC60D06A2A47A18F81DD4A9A3C4A1457730B_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GetDependency_00000008U24PostfixBurstDelegate_tD8D9DB13D46CCFD64BFDE9F91CA33BCBE7010DAF_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit);
+	//<source_info:<no-source>:1>
+	FunctionPointer_1_t2B99FCC2D392045530A8926754A71655757953E2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		intptr_t L_0 = ((GetDependency_00000008U24BurstDirectCall_t571FAC60D06A2A47A18F81DD4A9A3C4A1457730B_StaticFields*)il2cpp_codegen_static_fields_for(GetDependency_00000008U24BurstDirectCall_t571FAC60D06A2A47A18F81DD4A9A3C4A1457730B_il2cpp_TypeInfo_var))->___Pointer;
+		if (L_0)
+		{
+			goto IL_002a;
+		}
+	}
+	{
+		GetDependency_00000008U24PostfixBurstDelegate_tD8D9DB13D46CCFD64BFDE9F91CA33BCBE7010DAF* L_1 = (GetDependency_00000008U24PostfixBurstDelegate_tD8D9DB13D46CCFD64BFDE9F91CA33BCBE7010DAF*)il2cpp_codegen_object_new(GetDependency_00000008U24PostfixBurstDelegate_tD8D9DB13D46CCFD64BFDE9F91CA33BCBE7010DAF_il2cpp_TypeInfo_var);
+		GetDependency_00000008U24PostfixBurstDelegate__ctor_mEDDB6FCEC4612A2E80DDD0E4D16D622501F2C49B(L_1, NULL, (intptr_t)((void*)EntitiesStaticInternalAccessBursted_GetDependencyU24BurstManaged_m279E9C0877EDA0A45127BEC60DA949F132DB9E4D_RuntimeMethod_var), NULL);
+		CHECKED_LOCAL_INIT(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit,(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		FunctionPointer_1_t2B99FCC2D392045530A8926754A71655757953E2 L_2;
+		L_2 = BurstCompiler_CompileFunctionPointer_TisGetDependency_00000008U24PostfixBurstDelegate_tD8D9DB13D46CCFD64BFDE9F91CA33BCBE7010DAF_mC72E7602BD2C59F576CF41B47491855B71349842(L_1, NULL);
+		V_0 = L_2;
+		intptr_t L_3;
+		L_3 = FunctionPointer_1_get_Value_mD31E978156296FC7B29F563B5143E5E3F54FC3AF_inline((&V_0), NULL);
+		((GetDependency_00000008U24BurstDirectCall_t571FAC60D06A2A47A18F81DD4A9A3C4A1457730B_StaticFields*)il2cpp_codegen_static_fields_for(GetDependency_00000008U24BurstDirectCall_t571FAC60D06A2A47A18F81DD4A9A3C4A1457730B_il2cpp_TypeInfo_var))->___Pointer = L_3;
+	}
+
+IL_002a:
+	{
+		intptr_t* L_4 = ___0_p;
+		intptr_t L_5 = ((GetDependency_00000008U24BurstDirectCall_t571FAC60D06A2A47A18F81DD4A9A3C4A1457730B_StaticFields*)il2cpp_codegen_static_fields_for(GetDependency_00000008U24BurstDirectCall_t571FAC60D06A2A47A18F81DD4A9A3C4A1457730B_il2cpp_TypeInfo_var))->___Pointer;
+		*(L_4) = L_5;
+		return;
+	}
+}
+// Method Definition Index: 138590
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t GetDependency_00000008U24BurstDirectCall_GetFunctionPointer_m553D20FCFE5B31EDE7AB2FA69242B5A39B65A1D4 (const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	intptr_t V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		intptr_t L_0 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(0,NULL));
+		V_0 = L_0;
+		GetDependency_00000008U24BurstDirectCall_GetFunctionPointerDiscard_m37DD5118CCCEA96EAE7A18CABFF79D2E33517EE9((&V_0), NULL);
+		intptr_t L_1 = V_0;
+		return L_1;
+	}
+}
+// Method Definition Index: 138591
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GetDependency_00000008U24BurstDirectCall_Invoke_m862066B05BCC9897FDE44B2F52270F5119A8FCBE (SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_jobHandle, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit);
+	//<source_info:<no-source>:1>
+	intptr_t V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		CHECKED_LOCAL_INIT(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit,(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_0;
+		L_0 = BurstCompiler_get_IsEnabled_m20E5AC4B35EBCDAE530BEE44B9241FA8A10E5C44(NULL);
+		if (!L_0)
+		{
+			goto IL_0020;
+		}
+	}
+	{
+		intptr_t L_1;
+		L_1 = GetDependency_00000008U24BurstDirectCall_GetFunctionPointer_m553D20FCFE5B31EDE7AB2FA69242B5A39B65A1D4(NULL);
+		V_0 = L_1;
+		intptr_t L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_0020;
+		}
+	}
+	{
+		SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* L_3 = ___0_state;
+		NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* L_4 = ___1_types;
+		JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* L_5 = ___2_jobHandle;
+		intptr_t L_6 = V_0;
+		typedef void (CDECL *func_L_7)(SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D*,NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760*,JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD*);
+		((func_L_7)L_6)(L_3, L_4, L_5);
+		return;
+	}
+
+IL_0020:
+	{
+		SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* L_8 = ___0_state;
+		NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* L_9 = ___1_types;
+		JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* L_10 = ___2_jobHandle;
+		EntitiesStaticInternalAccessBursted_GetDependencyU24BurstManaged_m279E9C0877EDA0A45127BEC60DA949F132DB9E4D_inline(L_8, L_9, L_10, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void AddDependency_00000009U24PostfixBurstDelegate_Invoke_mD8C18A6413C84DF473564463A8CAAE20DEB01DEE_Multicast(AddDependency_00000009U24PostfixBurstDelegate_t115B28A9F7278E2D670D077242383400AE8BA7B0* __this, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_handle, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		AddDependency_00000009U24PostfixBurstDelegate_t115B28A9F7278E2D670D077242383400AE8BA7B0* currentDelegate = reinterpret_cast<AddDependency_00000009U24PostfixBurstDelegate_t115B28A9F7278E2D670D077242383400AE8BA7B0*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D*, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760*, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD*, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl)((Il2CppObject*)currentDelegate->___method_code, ___0_state, ___1_types, ___2_handle, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method));
+	}
+}
+void AddDependency_00000009U24PostfixBurstDelegate_Invoke_mD8C18A6413C84DF473564463A8CAAE20DEB01DEE_OpenInstance(AddDependency_00000009U24PostfixBurstDelegate_t115B28A9F7278E2D670D077242383400AE8BA7B0* __this, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_handle, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D*, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760*, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_state, ___1_types, ___2_handle, method);
+}
+void AddDependency_00000009U24PostfixBurstDelegate_Invoke_mD8C18A6413C84DF473564463A8CAAE20DEB01DEE_OpenStatic(AddDependency_00000009U24PostfixBurstDelegate_t115B28A9F7278E2D670D077242383400AE8BA7B0* __this, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_handle, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D*, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760*, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr)(___0_state, ___1_types, ___2_handle, method);
+}
+IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_AddDependency_00000009U24PostfixBurstDelegate_t115B28A9F7278E2D670D077242383400AE8BA7B0 (AddDependency_00000009U24PostfixBurstDelegate_t115B28A9F7278E2D670D077242383400AE8BA7B0* __this, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_handle, const RuntimeMethod* method)
+{
+	typedef void (CDECL *PInvokeFunc)(SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D*, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760*, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD*);
+	PInvokeFunc il2cppPInvokeFunc = reinterpret_cast<PInvokeFunc>(il2cpp_codegen_get_reverse_pinvoke_function_ptr(__this));
+	il2cppPInvokeFunc(___0_state, ___1_types, ___2_handle);
+
+}
+// Method Definition Index: 138592
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AddDependency_00000009U24PostfixBurstDelegate__ctor_m0EBAA28DFCB88AEC214AB95F210214E2C9F3BE92 (AddDependency_00000009U24PostfixBurstDelegate_t115B28A9F7278E2D670D077242383400AE8BA7B0* __this, RuntimeObject* ___0_p, intptr_t ___1_p, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	__this->___method_ptr = (intptr_t)il2cpp_codegen_get_direct_method_pointer((RuntimeMethod*)___1_p);
+	__this->___method = ___1_p;
+	__this->___m_target = ___0_p;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target), (void*)___0_p);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___1_p);
+	__this->___method_code = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___1_p))
+	{
+		bool isOpen = parameterCount == 3;
+		if (isOpen)
+		{
+			__this->___invoke_impl = (intptr_t)AddDependency_00000009U24PostfixBurstDelegate_Invoke_mD8C18A6413C84DF473564463A8CAAE20DEB01DEE_OpenStatic;
+		}
+		else
+		{
+			__this->___method_code = (intptr_t)__this->___m_target;
+			__this->___invoke_impl = (intptr_t)__this->___method_ptr;
+		}
+	}
+	else
+	{
+		bool isOpen = parameterCount == 2;
+		if (isOpen)
+		{
+			__this->___invoke_impl = (intptr_t)AddDependency_00000009U24PostfixBurstDelegate_Invoke_mD8C18A6413C84DF473564463A8CAAE20DEB01DEE_OpenInstance;
+		}
+		else
+		{
+			if (___0_p == NULL)
+				il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+			if (il2cpp_codegen_class_is_value_type(il2cpp_codegen_object_get_class(__this->___m_target)))
+				__this->___method_code = (intptr_t)il2cpp_codegen_get_raw_data<void*>(__this->___m_target);
+			else
+				__this->___method_code = (intptr_t)__this->___m_target;
+			__this->___invoke_impl = (intptr_t)__this->___method_ptr;
+		}
+	}
+	__this->___extra_arg = (intptr_t)AddDependency_00000009U24PostfixBurstDelegate_Invoke_mD8C18A6413C84DF473564463A8CAAE20DEB01DEE_Multicast;
+}
+// Method Definition Index: 138593
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AddDependency_00000009U24PostfixBurstDelegate_Invoke_mD8C18A6413C84DF473564463A8CAAE20DEB01DEE (AddDependency_00000009U24PostfixBurstDelegate_t115B28A9F7278E2D670D077242383400AE8BA7B0* __this, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_handle, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef void (*FunctionPointerType) (RuntimeObject*, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D*, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760*, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_state, ___1_types, ___2_handle, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 138594
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* AddDependency_00000009U24PostfixBurstDelegate_BeginInvoke_m2D4C2EAEB75F1C3B1E0742BD5FDBB83596A04C65 (AddDependency_00000009U24PostfixBurstDelegate_t115B28A9F7278E2D670D077242383400AE8BA7B0* __this, SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_handle, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___3_p, RuntimeObject* ___4_p, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	void *__d_args[4] = {0};
+	__d_args[0] = Box(SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D_il2cpp_TypeInfo_var, &*___0_state);
+	__d_args[1] = Box(NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760_il2cpp_TypeInfo_var, &*___1_types);
+	__d_args[2] = Box(JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD_il2cpp_TypeInfo_var, &*___2_handle);
+	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___3_p, (RuntimeObject*)___4_p);
+}
+// Method Definition Index: 138595
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AddDependency_00000009U24PostfixBurstDelegate_EndInvoke_m970C91B6DB2B8D9051486699391AB15E855B1374 (AddDependency_00000009U24PostfixBurstDelegate_t115B28A9F7278E2D670D077242383400AE8BA7B0* __this, RuntimeObject* ___0_p, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	il2cpp_codegen_delegate_end_invoke((Il2CppAsyncResult*) ___0_p, 0);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 138596
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AddDependency_00000009U24BurstDirectCall_ClearFunctionPointer_mBA93A015884900AE9E13142BFAF81DD5F242E5D2 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AddDependency_00000009U24BurstDirectCall_t5169FE794463F7E3909558F0C95DD6D017BE650A_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	{
+		((AddDependency_00000009U24BurstDirectCall_t5169FE794463F7E3909558F0C95DD6D017BE650A_StaticFields*)il2cpp_codegen_static_fields_for(AddDependency_00000009U24BurstDirectCall_t5169FE794463F7E3909558F0C95DD6D017BE650A_il2cpp_TypeInfo_var))->___Pointer = 0;
+		return;
+	}
+}
+// Method Definition Index: 138597
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AddDependency_00000009U24BurstDirectCall_GetFunctionPointerDiscard_mF4E4E305660BFFFB5CF6AD61EADCB9CD468EF11A (intptr_t* ___0_p, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AddDependency_00000009U24BurstDirectCall_t5169FE794463F7E3909558F0C95DD6D017BE650A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AddDependency_00000009U24PostfixBurstDelegate_t115B28A9F7278E2D670D077242383400AE8BA7B0_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EntitiesStaticInternalAccessBursted_AddDependencyU24BurstManaged_mE402382D7CD7F73A299F276B522E0D41B002A227_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit);
+	//<source_info:<no-source>:1>
+	FunctionPointer_1_t8C8228EB7FE5626089A8F2F554CF7E555AB723A9 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		intptr_t L_0 = ((AddDependency_00000009U24BurstDirectCall_t5169FE794463F7E3909558F0C95DD6D017BE650A_StaticFields*)il2cpp_codegen_static_fields_for(AddDependency_00000009U24BurstDirectCall_t5169FE794463F7E3909558F0C95DD6D017BE650A_il2cpp_TypeInfo_var))->___Pointer;
+		if (L_0)
+		{
+			goto IL_002a;
+		}
+	}
+	{
+		AddDependency_00000009U24PostfixBurstDelegate_t115B28A9F7278E2D670D077242383400AE8BA7B0* L_1 = (AddDependency_00000009U24PostfixBurstDelegate_t115B28A9F7278E2D670D077242383400AE8BA7B0*)il2cpp_codegen_object_new(AddDependency_00000009U24PostfixBurstDelegate_t115B28A9F7278E2D670D077242383400AE8BA7B0_il2cpp_TypeInfo_var);
+		AddDependency_00000009U24PostfixBurstDelegate__ctor_m0EBAA28DFCB88AEC214AB95F210214E2C9F3BE92(L_1, NULL, (intptr_t)((void*)EntitiesStaticInternalAccessBursted_AddDependencyU24BurstManaged_mE402382D7CD7F73A299F276B522E0D41B002A227_RuntimeMethod_var), NULL);
+		CHECKED_LOCAL_INIT(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit,(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		FunctionPointer_1_t8C8228EB7FE5626089A8F2F554CF7E555AB723A9 L_2;
+		L_2 = BurstCompiler_CompileFunctionPointer_TisAddDependency_00000009U24PostfixBurstDelegate_t115B28A9F7278E2D670D077242383400AE8BA7B0_m805853EAD60F41D6F10A5AEBBA21F48E880E3384(L_1, NULL);
+		V_0 = L_2;
+		intptr_t L_3;
+		L_3 = FunctionPointer_1_get_Value_m90E44374F6147ECB44621ED52F545C92C7623904_inline((&V_0), NULL);
+		((AddDependency_00000009U24BurstDirectCall_t5169FE794463F7E3909558F0C95DD6D017BE650A_StaticFields*)il2cpp_codegen_static_fields_for(AddDependency_00000009U24BurstDirectCall_t5169FE794463F7E3909558F0C95DD6D017BE650A_il2cpp_TypeInfo_var))->___Pointer = L_3;
+	}
+
+IL_002a:
+	{
+		intptr_t* L_4 = ___0_p;
+		intptr_t L_5 = ((AddDependency_00000009U24BurstDirectCall_t5169FE794463F7E3909558F0C95DD6D017BE650A_StaticFields*)il2cpp_codegen_static_fields_for(AddDependency_00000009U24BurstDirectCall_t5169FE794463F7E3909558F0C95DD6D017BE650A_il2cpp_TypeInfo_var))->___Pointer;
+		*(L_4) = L_5;
+		return;
+	}
+}
+// Method Definition Index: 138598
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AddDependency_00000009U24BurstDirectCall_GetFunctionPointer_mC6F95211429A219ADCC675585EEF716A21A56133 (const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	intptr_t V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		intptr_t L_0 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(0,NULL));
+		V_0 = L_0;
+		AddDependency_00000009U24BurstDirectCall_GetFunctionPointerDiscard_mF4E4E305660BFFFB5CF6AD61EADCB9CD468EF11A((&V_0), NULL);
+		intptr_t L_1 = V_0;
+		return L_1;
+	}
+}
+// Method Definition Index: 138599
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AddDependency_00000009U24BurstDirectCall_Invoke_m02ECDD789EF46B9D7B7DBA7B63D6FF93F85F4658 (SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_handle, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit);
+	//<source_info:<no-source>:1>
+	intptr_t V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		CHECKED_LOCAL_INIT(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit,(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_0;
+		L_0 = BurstCompiler_get_IsEnabled_m20E5AC4B35EBCDAE530BEE44B9241FA8A10E5C44(NULL);
+		if (!L_0)
+		{
+			goto IL_0020;
+		}
+	}
+	{
+		intptr_t L_1;
+		L_1 = AddDependency_00000009U24BurstDirectCall_GetFunctionPointer_mC6F95211429A219ADCC675585EEF716A21A56133(NULL);
+		V_0 = L_1;
+		intptr_t L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_0020;
+		}
+	}
+	{
+		SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* L_3 = ___0_state;
+		NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* L_4 = ___1_types;
+		JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* L_5 = ___2_handle;
+		intptr_t L_6 = V_0;
+		typedef void (CDECL *func_L_7)(SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D*,NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760*,JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD*);
+		((func_L_7)L_6)(L_3, L_4, L_5);
+		return;
+	}
+
+IL_0020:
+	{
+		SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* L_8 = ___0_state;
+		NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* L_9 = ___1_types;
+		JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* L_10 = ___2_handle;
+		EntitiesStaticInternalAccessBursted_AddDependencyU24BurstManaged_mE402382D7CD7F73A299F276B522E0D41B002A227_inline(L_8, L_9, L_10, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 138600
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IgnoresAccessChecksToAttribute__ctor_m22E49C7109B1275BAE192AED0E46B2E786883DB5 (IgnoresAccessChecksToAttribute_tA9582AE16422577EC8688D798934131E3DBACD2B* __this, String_t* ___0_p, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2((Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA*)__this, NULL);
+		String_t* L_0 = ___0_p;
+		__this->____backing = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____backing), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 138601
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* IgnoresAccessChecksToAttribute_get_AssemblyName_mD38DBA23D9F1ED7F12D21F3BDAEB4F6EE19DCFBA (IgnoresAccessChecksToAttribute_tA9582AE16422577EC8688D798934131E3DBACD2B* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		String_t* L_0 = __this->____backing;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 138602
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U24BurstDirectCallInitializer_Initialize_m4643814E92931F3AA8006848AC8C09A1108D5B12 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit);
+	//<source_info:<no-source>:1>
+	BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D* V_0 = NULL;
+	{
+		CHECKED_LOCAL_INIT(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticInit,(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		BurstCompilerOptions_t1AFF6FD4375BCFD72E3B1C4ABF5AA4888C3DF05D* L_0 = ((BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_StaticFields*)il2cpp_codegen_static_fields_for(BurstCompiler_t6972AFDB97C8649095A1B7EE54AAADB676BE2C37_il2cpp_TypeInfo_var))->___Options;
+		V_0 = L_0;
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Method Definition Index: 138560
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void* EntitiesStaticInternalAccessBursted_GetComponentDataRawRWU24BurstManaged_m3A3FBB7CA1EFC980018830773DAFB6EFCA4951D0_inline (WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F_StaticInit);
+	CHECKED_LOCAL(EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_StaticInit);
+	EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:29>
+		WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* L_0 = ___0_world;
+		CHECKED_LOCAL_INIT(WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F_StaticInit,(WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91 L_1;
+		L_1 = WorldUnmanaged_get_EntityManager_m48BE89AC113705154BD660FD2F436F2744244B24(L_0, NULL);
+		V_0 = L_1;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* L_2 = ___1_entity;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD L_3 = (*(Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD*)L_2);
+		TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* L_4 = ___2_typeIndex;
+		TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C L_5 = (*(TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C*)L_4);
+		CHECKED_LOCAL_INIT(EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_StaticInit,(EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		void* L_6;
+		L_6 = EntityManager_GetComponentDataRawRW_m3231FCBAD8B34213E988E548A7110C6952E3D8D6((&V_0), L_3, L_5, NULL);
+		return L_6;
+	}
+}
+// Method Definition Index: 138561
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void* EntitiesStaticInternalAccessBursted_GetComponentDataRawROU24BurstManaged_mF85D5820C41875834D99CB6A83707AC8E6C387DC_inline (WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* ___0_world, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_entity, TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* ___2_typeIndex, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F_StaticInit);
+	CHECKED_LOCAL(EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_StaticInit);
+	EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:41>
+		WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F* L_0 = ___0_world;
+		CHECKED_LOCAL_INIT(WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F_StaticInit,(WorldUnmanaged_t7B736084B2D4749A9CE36AD9A7F9D930DAA9F88F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91 L_1;
+		L_1 = WorldUnmanaged_get_EntityManager_m48BE89AC113705154BD660FD2F436F2744244B24(L_0, NULL);
+		V_0 = L_1;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* L_2 = ___1_entity;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD L_3 = (*(Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD*)L_2);
+		TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* L_4 = ___2_typeIndex;
+		TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C L_5 = (*(TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C*)L_4);
+		CHECKED_LOCAL_INIT(EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_StaticInit,(EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		void* L_6;
+		L_6 = EntityManager_GetComponentDataRawRO_m4C60108D13177A52A3570414CB4BCD0445F5989B((&V_0), L_3, L_5, NULL);
+		return L_6;
+	}
+}
+// Method Definition Index: 138562
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntitiesStaticInternalAccessBursted_GetDependencyU24BurstManaged_m279E9C0877EDA0A45127BEC60DA949F132DB9E4D_inline (SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_jobHandle, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:102>
+		JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* L_0 = ___2_jobHandle;
+		SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* L_1 = ___0_state;
+		ComponentDependencyManager_t88715270EBD172A299D4F6DB471143B7E0BCDB47* L_2 = L_1->___m_DependencyManager;
+		NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* L_3 = ___1_types;
+		TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* L_4;
+		L_4 = NativeList_1_GetUnsafeReadOnlyPtr_mD1AA3B042C3F006FA6F4FBC84301592C7128E2B9(L_3, NULL);
+		NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* L_5 = ___1_types;
+		int32_t L_6;
+		L_6 = NativeList_1_get_Length_m20E2665D88B2E1D3217383A72E7B446A7B3C00AB_inline(L_5, NULL);
+		uintptr_t L_7 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
+		JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD L_8;
+		L_8 = ComponentDependencyManager_GetDependency_m3A4DBE6A23FE68D529F9866BB713F2D8F99DCE38((ComponentDependencyManager_t88715270EBD172A299D4F6DB471143B7E0BCDB47*)L_2, L_4, L_6, (TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C*)L_7, 0, (bool)0, NULL);
+		*(JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD*)L_0 = L_8;
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:103>
+		return;
+	}
+}
+// Method Definition Index: 138563
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EntitiesStaticInternalAccessBursted_AddDependencyU24BurstManaged_mE402382D7CD7F73A299F276B522E0D41B002A227_inline (SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* ___0_state, NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* ___1_types, JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* ___2_handle, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:109>
+		SystemState_t1AAA7F65EAD5CC5666D3F0360B309F9DF032E47D* L_0 = ___0_state;
+		ComponentDependencyManager_t88715270EBD172A299D4F6DB471143B7E0BCDB47* L_1 = L_0->___m_DependencyManager;
+		NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* L_2 = ___1_types;
+		TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C* L_3;
+		L_3 = NativeList_1_GetUnsafeReadOnlyPtr_mD1AA3B042C3F006FA6F4FBC84301592C7128E2B9(L_2, NULL);
+		NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* L_4 = ___1_types;
+		int32_t L_5;
+		L_5 = NativeList_1_get_Length_m20E2665D88B2E1D3217383A72E7B446A7B3C00AB_inline(L_4, NULL);
+		uintptr_t L_6 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
+		JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD* L_7 = ___2_handle;
+		JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD L_8 = (*(JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD*)L_7);
+		JobHandle_t374D46A031662691EFC9054233E82AB29B0C13DD L_9;
+		L_9 = ComponentDependencyManager_AddDependency_mE78AFA22EBA769EBB92E689EB67D5559D14BB4A4((ComponentDependencyManager_t88715270EBD172A299D4F6DB471143B7E0BCDB47*)L_1, L_3, L_5, (TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C*)L_6, 0, L_8, NULL);
+		//<source_info:./Library/PackageCache/com.unity.netcode@7dc6df4b4f24/Runtime/EntitiesInternalAccess/EntitiesStaticInternalAccessBursted.cs:110>
+		return;
+	}
+}
+// Method Definition Index: 34736
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36* EntityManager_GetUncheckedEntityDataAccess_m71771D9386ECED6CFEA3A1817B3407A46FD397DC_inline (EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.entities@ff72370dd80e/Unity.Entities/EntityManager.cs:135>
+		EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36* L_0 = __this->___m_EntityDataAccess;
+		return L_0;
+	}
+}
+// Method Definition Index: 34732
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36* EntityManager_GetCheckedEntityDataAccess_m4E78DAE0E7E784AAFDC0156883673539F923F9CD_inline (EntityManager_t245CC8C15DD62AF5BA0B385CF94EA7CD0B3F4C91* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.entities@ff72370dd80e/Unity.Entities/EntityManager.cs:91>
+		EntityDataAccess_t98E1CF6F73892A92AA3FF870A4BD941364E9CD36* L_0 = __this->___m_EntityDataAccess;
+		return L_0;
+	}
+}
+// Method Definition Index: 4014
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Delegate_get_Target_m6E203F111C1548193A5AB7E616BD5834CD269753_inline (Delegate_t* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		RuntimeObject* L_0 = __this->___m_target;
+		return L_0;
+	}
+}
+// Method Definition Index: 113401
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NativeList_1_get_Length_m20E2665D88B2E1D3217383A72E7B446A7B3C00AB_inline (NativeList_1_t23DD09516D93F21D18390B0F60EB011AA4744760* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/NativeList.cs:265>
+		UnsafeList_1_tEA8B801F1DFF58F352F4CB197DB925E494EBE549* L_0 = __this->___m_ListData;
+		int32_t L_1;
+		L_1 = UnsafeList_1_get_Length_m29648D828FDF426C8B8D0693330E4BDD54274786_inline((UnsafeList_1_tEA8B801F1DFF58F352F4CB197DB925E494EBE549*)L_0, NULL);
+		int32_t L_2;
+		L_2 = CollectionHelper_AssumePositive_mC3DD55724040281EA3B4CE5DF3256BF18D0A80F1_inline(L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 131117
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t FunctionPointer_1_get_Value_mCA7B606EE025B3DD396B15DCB1C19A92CCC192C1_fshared_inline (FunctionPointer_1_t8F9F55036C9757966AA570D1DB1FADC59D4C7547* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Burst/Managed/FunctionPointer.cs:45>
+		intptr_t L_0 = __this->____ptr;
+		return L_0;
+	}
+}
+// Method Definition Index: 112777
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t CollectionHelper_AssumePositive_mC3DD55724040281EA3B4CE5DF3256BF18D0A80F1_inline (int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/CollectionHelper.cs:252>
+		int32_t L_0 = ___0_value;
+		return L_0;
+	}
+}
+// Method Definition Index: 114050
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeList_1_get_Length_m0F5A31EFDB62790638F03E30A76A8C9968E2078D_fshared_inline (UnsafeList_1_tA33CC879D2015BCF23CD594F19BC0C6DF159F941* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeList.cs:92>
+		int32_t L_0 = __this->___m_length;
+		int32_t L_1;
+		L_1 = CollectionHelper_AssumePositive_mC3DD55724040281EA3B4CE5DF3256BF18D0A80F1_inline(L_0, NULL);
+		return L_1;
+	}
+}

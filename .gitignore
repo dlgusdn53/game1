@@ -1,0 +1,7 @@
+xcode/build/
+xcode/Pods/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+# 디버그 기호 (빌드에 필요 없고 커요)
+*.dSYM/

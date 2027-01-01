@@ -1,0 +1,57 @@
+﻿#include "pch-c.h"
+
+
+#include "codegen/il2cpp-codegen-metadata.h"
+
+
+
+
+
+extern void EmbeddedAttribute__ctor_mDE4506476FEA7F1FB5D1D59EF6CC3082C2DD2344 (void);
+extern void NullableAttribute__ctor_m14831736E55CB0A9E689D3D79FF104008A66D8B3 (void);
+extern void NullableContextAttribute__ctor_mCD684606E2C697D9139F3B0E5EBEB06729F4D1C0 (void);
+extern void NullablePublicOnlyAttribute__ctor_mA31E34FF5F7A4EED3C052F7B81960E3D110BA06C (void);
+extern void RefSafetyRulesAttribute__ctor_m0ADDD673E3EDB4F05900C71D76C06FA22D5416AD (void);
+extern void SR_GetUsingResourceKeysSwitchValue_mF617142C9847F3A00F6EF27B67C5E4D374868AE3 (void);
+extern void SR_UsingResourceKeys_mB7D0ADFAA6A7B6C848EB81367A9263569856ECC6 (void);
+extern void SR_GetResourceString_m9190D86BEDE6849F9710E7FD3A16FC81D9A5D6E1 (void);
+extern void SR_get_ResourceManager_m623C95771AC4937F036FFD79CBF44A8C23EC6554 (void);
+extern void SR_get_UnflushedBytesNotSupported_m972C9F125C095F556098C2334C4655E3CF79286B (void);
+extern void SR__cctor_m69081FAD86BABFE66FD249305C0973E42C460AD4 (void);
+extern void PipeWriter_get_UnflushedBytes_m840E35C71552E223526B5B518F7DCEC2011AA5E2 (void);
+extern void PipeWriter__ctor_m1714F183C14A6E33FD4F53327B640BFE5C0C3C50 (void);
+extern void ThrowHelper_CreateNotSupportedException_UnflushedBytes_m87B368636BCC845B76E3903C9533587F820D6D25 (void);
+static Il2CppMethodPointer s_methodPointers[16] = 
+{
+	EmbeddedAttribute__ctor_mDE4506476FEA7F1FB5D1D59EF6CC3082C2DD2344,
+	NullableAttribute__ctor_m14831736E55CB0A9E689D3D79FF104008A66D8B3,
+	NullableContextAttribute__ctor_mCD684606E2C697D9139F3B0E5EBEB06729F4D1C0,
+	NullablePublicOnlyAttribute__ctor_mA31E34FF5F7A4EED3C052F7B81960E3D110BA06C,
+	RefSafetyRulesAttribute__ctor_m0ADDD673E3EDB4F05900C71D76C06FA22D5416AD,
+	SR_GetUsingResourceKeysSwitchValue_mF617142C9847F3A00F6EF27B67C5E4D374868AE3,
+	SR_UsingResourceKeys_mB7D0ADFAA6A7B6C848EB81367A9263569856ECC6,
+	SR_GetResourceString_m9190D86BEDE6849F9710E7FD3A16FC81D9A5D6E1,
+	SR_get_ResourceManager_m623C95771AC4937F036FFD79CBF44A8C23EC6554,
+	SR_get_UnflushedBytesNotSupported_m972C9F125C095F556098C2334C4655E3CF79286B,
+	SR__cctor_m69081FAD86BABFE66FD249305C0973E42C460AD4,
+	NULL,
+	NULL,
+	PipeWriter_get_UnflushedBytes_m840E35C71552E223526B5B518F7DCEC2011AA5E2,
+	PipeWriter__ctor_m1714F183C14A6E33FD4F53327B640BFE5C0C3C50,
+	ThrowHelper_CreateNotSupportedException_UnflushedBytes_m87B368636BCC845B76E3903C9533587F820D6D25,
+};
+IL2CPP_EXTERN_C const Il2CppCodeGenModule g_System_IO_Pipelines_CodeGenModule;
+const Il2CppCodeGenModule g_System_IO_Pipelines_CodeGenModule = 
+{
+	"System.IO.Pipelines.dll",
+	16,
+	s_methodPointers,
+	0,
+	NULL,
+	0,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+};

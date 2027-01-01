@@ -1,0 +1,17100 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913;
+struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3;
+struct GPUDrivenSubMesh_t2D3B77E083A07816281294E54907E064B2A2A22B;
+struct String_t;
+
+IL2CPP_EXTERN_C RuntimeClass* JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var;
+
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct UnsafeParallelHashMapBase_2_tBE874B4CF4E4EEF1BFCB894588C1531ECD29FC66 
+{
+};
+struct UnsafeParallelHashMapBase_2_t4BEB56A68A93431DE271544A86CF0D7AB646BE8D 
+{
+};
+struct UnsafeParallelHashMapBase_2_t7DDB3275641E3B8541CA66BE96D7FFBAD965A4BD 
+{
+};
+struct UnsafeParallelHashMapBase_2_t5B7BCD8A24F1CF636E3A4D29F3AB80DAFB6E16AC 
+{
+};
+struct UnsafeParallelHashMapBase_2_tE526970FF845DDD9B50E4A931B4A2677883C3093 
+{
+};
+struct UnsafeParallelHashMapBase_2_t1B7C1A948760736C530ED20F8E5FCC4F739BCEB2 
+{
+};
+struct UnsafeParallelHashMapBase_2_t94A452589C87229E1EB416C5C7C0F00C77F803D9 
+{
+};
+struct UnsafeParallelHashMapBase_2_t82CCC89076EAC8DF2EDD8D00DA5992E586EB1A55 
+{
+};
+struct UnsafeParallelHashMapBase_2_t21C21DB9131B026ABF70E7CA0326F33EC0366695 
+{
+};
+struct UnsafeParallelHashMapBase_2_tEFA0BB8072857E5EDB93BD6E421500BCB645CD5A 
+{
+};
+struct UnsafeParallelHashMapBase_2_t65805F49FE28C25F5C1FA5BC630C5821BEFEBE82 
+{
+};
+struct UnsafeParallelHashMapBase_2_t8195A0F8716D28D7C5B5C579701342E605262106 
+{
+};
+struct UnsafeParallelHashMapBase_2_t6EF274B9063900CD7AE509092675AD3C3C5AA785 
+{
+};
+struct UnsafeParallelHashMapBase_2_t83611D04834288F83FBC23380B6051F6E3C7BC04 
+{
+};
+struct BatchMeshID_t34167B7C1D0503C43A01A7BD213DFC367525D2A0 
+{
+	uint32_t ___value;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3 
+{
+	uint8_t ___m_value;
+};
+struct Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD 
+{
+	union
+	{
+		struct
+		{
+			uint64_t ___m_RawData;
+		};
+		uint8_t Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD__padding[8];
+	};
+};
+struct EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 
+{
+	union
+	{
+		struct
+		{
+			uint64_t ___m_rawData;
+		};
+		uint8_t EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8__padding[8];
+	};
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+#pragma pack(push, tp, 1)
+struct FixedBytes16Align8_t0182043025068D1CE4CD30E5C35F2D507E55327B 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					uint64_t ___byte0000;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					uint64_t ___byte0000_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___byte0008_OffsetPadding[8];
+					uint64_t ___byte0008;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___byte0008_OffsetPadding_forAlignmentOnly[8];
+					uint64_t ___byte0008_forAlignmentOnly;
+				};
+			};
+		};
+		uint8_t FixedBytes16Align8_t0182043025068D1CE4CD30E5C35F2D507E55327B__padding[16];
+	};
+};
+#pragma pack(pop, tp)
+struct InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B 
+{
+	int32_t ___U3CindexU3Ek__BackingField;
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3 
+{
+	int64_t ___m_value;
+};
+#pragma pack(push, tp, 1)
+struct TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					int32_t ___Value;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					int32_t ___Value_forAlignmentOnly;
+				};
+			};
+		};
+		uint8_t TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C__padding[4];
+	};
+};
+#pragma pack(pop, tp)
+struct UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F 
+{
+	union
+	{
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			uint8_t* ___values;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			uint8_t* ___values_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___keys_OffsetPadding[8];
+			uint8_t* ___keys;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___keys_OffsetPadding_forAlignmentOnly[8];
+			uint8_t* ___keys_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___next_OffsetPadding[16];
+			uint8_t* ___next;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___next_OffsetPadding_forAlignmentOnly[16];
+			uint8_t* ___next_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___buckets_OffsetPadding[24];
+			uint8_t* ___buckets;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___buckets_OffsetPadding_forAlignmentOnly[24];
+			uint8_t* ___buckets_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___keyCapacity_OffsetPadding[32];
+			int32_t ___keyCapacity;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___keyCapacity_OffsetPadding_forAlignmentOnly[32];
+			int32_t ___keyCapacity_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___bucketCapacityMask_OffsetPadding[36];
+			int32_t ___bucketCapacityMask;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___bucketCapacityMask_OffsetPadding_forAlignmentOnly[36];
+			int32_t ___bucketCapacityMask_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			char ___allocatedIndexLength_OffsetPadding[40];
+			int32_t ___allocatedIndexLength;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			char ___allocatedIndexLength_OffsetPadding_forAlignmentOnly[40];
+			int32_t ___allocatedIndexLength_forAlignmentOnly;
+		};
+	};
+};
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+struct uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E 
+{
+	uint32_t ___x;
+	uint32_t ___y;
+	uint32_t ___z;
+	uint32_t ___w;
+};
+struct AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A 
+{
+	uint16_t ___Index;
+	uint16_t ___Version;
+};
+struct LodSelectionCurve_t5E3F99BC782C22E828074538B8B43051FF859713 
+{
+	float ___m_LodSlope;
+	float ___m_LodBias;
+};
+struct NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A 
+{
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___key;
+	int32_t ___NextEntryIndex;
+	int32_t ___EntryIndex;
+};
+struct UnsafeList_1_tD2F1F6C7A1BE8BDEB6ED8834EEBF9E9E1AA59635 
+{
+	uint8_t* ___Ptr;
+	int32_t ___m_length;
+	int32_t ___m_capacity;
+	AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___Allocator;
+	int32_t ___padding;
+};
+struct UnsafeList_1_tD1011A1AF0559A567018BEF6C322DD113C7C3585 
+{
+	GPUDrivenSubMesh_t2D3B77E083A07816281294E54907E064B2A2A22B* ___Ptr;
+	int32_t ___m_length;
+	int32_t ___m_capacity;
+	AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___Allocator;
+	int32_t ___padding;
+};
+#pragma pack(push, tp, 1)
+struct FixedBytes64Align8_tEBCEF9BC755935C9D635BF3723BB878B83E6FFE7 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					FixedBytes16Align8_t0182043025068D1CE4CD30E5C35F2D507E55327B ___offset0000;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					FixedBytes16Align8_t0182043025068D1CE4CD30E5C35F2D507E55327B ___offset0000_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0016_OffsetPadding[16];
+					FixedBytes16Align8_t0182043025068D1CE4CD30E5C35F2D507E55327B ___offset0016;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0016_OffsetPadding_forAlignmentOnly[16];
+					FixedBytes16Align8_t0182043025068D1CE4CD30E5C35F2D507E55327B ___offset0016_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0032_OffsetPadding[32];
+					FixedBytes16Align8_t0182043025068D1CE4CD30E5C35F2D507E55327B ___offset0032;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0032_OffsetPadding_forAlignmentOnly[32];
+					FixedBytes16Align8_t0182043025068D1CE4CD30E5C35F2D507E55327B ___offset0032_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0048_OffsetPadding[48];
+					FixedBytes16Align8_t0182043025068D1CE4CD30E5C35F2D507E55327B ___offset0048;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0048_OffsetPadding_forAlignmentOnly[48];
+					FixedBytes16Align8_t0182043025068D1CE4CD30E5C35F2D507E55327B ___offset0048_forAlignmentOnly;
+				};
+			};
+		};
+		uint8_t FixedBytes64Align8_tEBCEF9BC755935C9D635BF3723BB878B83E6FFE7__padding[64];
+	};
+};
+#pragma pack(pop, tp)
+struct Hash128_t2EA8F45F10BC2DF40B0CE9AE04F222072EB1345B 
+{
+	uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___Value;
+};
+struct WeakReferenceGenerationType_t8BFE0640E45A3A0A8219F431CAE59E10BD6273AD 
+{
+	int16_t ___value__;
+};
+struct ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA 
+{
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___GameObjectId;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___Dependent;
+	bool ___IsActive;
+};
+struct ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA_marshaled_pinvoke
+{
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___GameObjectId;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___Dependent;
+	int32_t ___IsActive;
+};
+struct ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA_marshaled_com
+{
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___GameObjectId;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___Dependent;
+	int32_t ___IsActive;
+};
+struct GameObjectPropertyType_tDBF161282A88A1494259FE0903DB65237D3AE16F 
+{
+	int32_t ___value__;
+};
+struct GetComponentDependencyType_t1000D0A361161E38EEB75B12F8DAC9AAA32706D8 
+{
+	int32_t ___value__;
+};
+struct GetHierarchyDependencyType_tAA3BBD9CFC825D456573BA94032F0A1945E76670 
+{
+	int32_t ___value__;
+};
+struct GetHierarchySingleDependencyType_t36D29B9E26AAF766FE0C19703CF77172B9A2FDD4 
+{
+	int32_t ___value__;
+};
+struct ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 
+{
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___EntityId;
+	alignas(4) TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___Type;
+	bool ___exists;
+};
+struct ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34_marshaled_pinvoke
+{
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___EntityId;
+	TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___Type;
+	int32_t ___exists;
+};
+struct ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34_marshaled_com
+{
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___EntityId;
+	TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___Type;
+	int32_t ___exists;
+};
+struct ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA 
+{
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___EntityId;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___AuthoringID;
+	bool ___Value;
+};
+struct ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA_marshaled_pinvoke
+{
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___EntityId;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___AuthoringID;
+	int32_t ___Value;
+};
+struct ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA_marshaled_com
+{
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___EntityId;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___AuthoringID;
+	int32_t ___Value;
+};
+struct FixedList64Bytes_1_t90539FD774D797E64521F0EF142DDE4895D7E48B 
+{
+	alignas(8) FixedBytes64Align8_tEBCEF9BC755935C9D635BF3723BB878B83E6FFE7 ___data;
+};
+struct PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 
+{
+	Hash128_t2EA8F45F10BC2DF40B0CE9AE04F222072EB1345B ___GUID;
+	Hash128_t2EA8F45F10BC2DF40B0CE9AE04F222072EB1345B ___Hash;
+	int32_t ___RefCount;
+};
+struct RuntimeGlobalObjectId_tC6329FB06BA5199F5848D9355CF10D6D7CACEA00 
+{
+	int64_t ___SceneObjectIdentifier0;
+	int64_t ___SceneObjectIdentifier1;
+	Hash128_t2EA8F45F10BC2DF40B0CE9AE04F222072EB1345B ___AssetGUID;
+	int32_t ___IdentifierType;
+};
+struct GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE 
+{
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___GameObject;
+	alignas(4) TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___Type;
+	int32_t ___DependencyType;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___ResultComponent;
+};
+struct GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E 
+{
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___GameObject;
+	alignas(4) TypeIndex_t18365699387F045FB6E4ED39554CD5BE82A04F7C ___Type;
+	int32_t ___DependencyType;
+	Hash128_t2EA8F45F10BC2DF40B0CE9AE04F222072EB1345B ___ComponentHash;
+};
+struct GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B 
+{
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___GameObject;
+	int32_t ___DependencyType;
+	Hash128_t2EA8F45F10BC2DF40B0CE9AE04F222072EB1345B ___Hash;
+};
+struct GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 
+{
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___GameObject;
+	int32_t ___QueryIndex;
+	int32_t ___DependencyType;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___Result;
+	int32_t ___ChildCountResult;
+};
+struct ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C 
+{
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___EntityId;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___AuthoringID;
+	int32_t ___PropertyType;
+	int32_t ___Value;
+};
+struct UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 
+{
+	UnsafeList_1_tD2F1F6C7A1BE8BDEB6ED8834EEBF9E9E1AA59635 ___meshLods;
+	UnsafeList_1_tD2F1F6C7A1BE8BDEB6ED8834EEBF9E9E1AA59635 ___crossFades;
+};
+struct EmbeddedArray64_1_t40B70A170260009F23E16506CE418B52748B8EE0 
+{
+	FixedList64Bytes_1_t90539FD774D797E64521F0EF142DDE4895D7E48B ___m_FixedArray;
+	UnsafeList_1_tD1011A1AF0559A567018BEF6C322DD113C7C3585 ___m_List;
+	int32_t ___m_Length;
+	bool ___m_Created;
+	bool ___m_IsEmbedded;
+};
+struct UntypedWeakReferenceId_tE6BA94FD975EA12B639C0A568532BD1AB874492A 
+{
+	RuntimeGlobalObjectId_tC6329FB06BA5199F5848D9355CF10D6D7CACEA00 ___GlobalId;
+	int16_t ___GenerationType;
+};
+struct EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 
+{
+	UntypedWeakReferenceId_tE6BA94FD975EA12B639C0A568532BD1AB874492A ___Id;
+};
+struct MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 
+{
+	BatchMeshID_t34167B7C1D0503C43A01A7BD213DFC367525D2A0 ___meshID;
+	int32_t ___meshLodCount;
+	LodSelectionCurve_t5E3F99BC782C22E828074538B8B43051FF859713 ___meshLodSelectionCurve;
+	EmbeddedArray64_1_t40B70A170260009F23E16506CE418B52748B8EE0 ___subMeshes;
+};
+struct MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254_marshaled_pinvoke
+{
+	BatchMeshID_t34167B7C1D0503C43A01A7BD213DFC367525D2A0 ___meshID;
+	int32_t ___meshLodCount;
+	LodSelectionCurve_t5E3F99BC782C22E828074538B8B43051FF859713 ___meshLodSelectionCurve;
+	EmbeddedArray64_1_t40B70A170260009F23E16506CE418B52748B8EE0 ___subMeshes;
+};
+struct MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254_marshaled_com
+{
+	BatchMeshID_t34167B7C1D0503C43A01A7BD213DFC367525D2A0 ___meshID;
+	int32_t ___meshLodCount;
+	LodSelectionCurve_t5E3F99BC782C22E828074538B8B43051FF859713 ___meshLodSelectionCurve;
+	EmbeddedArray64_1_t40B70A170260009F23E16506CE418B52748B8EE0 ___subMeshes;
+};
+struct NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682 
+{
+	EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 ___key;
+	int32_t ___NextEntryIndex;
+	int32_t ___EntryIndex;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B_StaticFields
+{
+	InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B ___Invalid;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mF02F7DB242187EC5471CFC75CCD349B062FC1E5C (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UnsafeParallelHashMapBase_2_AllocEntry_mE6A832FB240355572F7158C6A0412619266DB820_fshared (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_threadIndex, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline (void* ___0_destination, int32_t ___1_index, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisInstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B_m0424420FEBF3D36186DDF3DBAC96A0E9C9A47479_inline (void* ___0_destination, int32_t ___1_index, InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B ___2_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_FreeEntry_m55D409F66AA611A5B2B0FA7100480445823BE506_fshared (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_idx, int32_t ___2_threadIndex, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisInstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B_mD11CEA33F53AE633D88B77C54AE93772DFD5BDA8 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_mA8424BCBA1D4AF1C528145AFDF6D7E0D6BDF4FB9 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B UnsafeUtility_ReadArrayElement_TisInstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B_m736A750F62D9A13A3FFF65BC1596C698C032BA62_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m303CB653CFA0193872E6401C3AB477422600A05E (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, int32_t* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m5835CBF6969B1FAF4DBB11DB39F73EFD9A9E7F76_inline (void* ___0_destination, int32_t ___1_index, int32_t ___2_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m1674FCBB4E801C3661CAF093B9A67372E941D6CA (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_mA06ED1EE42B9D717F157327DA313CD566044415B (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_ReadArrayElement_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m1F4F087E5CA558F8696DD081979FB6367B1F6BED_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m076BC1A2C43C90C3B6339E113229C2F57B68F9FA (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisMeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254_m3EF22E77FD89D3F173F2765EB48D7B5444253A4A_inline (void* ___0_destination, int32_t ___1_index, MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 ___2_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisMeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254_mD6C363BA4ACB7A36E053FC0053548C1A416301BA (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m5EC589AD1D85865C771A8CDAEC5B5E74F6F84503 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 UnsafeUtility_ReadArrayElement_TisMeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254_mD47E81510996E6745448C158008FE1D951F7CEF7_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m5A4447155D72855D54866EDCEA5383864A7B9836 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisPrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751_m92D593ED6C307F992AB2FED4973AEB35789845FD_inline (void* ___0_destination, int32_t ___1_index, PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 ___2_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisPrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751_m8EA7FCDE33D9E8E127A5B398ACAFE1747D024ED9 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m182D4059751080F3E7846376AFCDED7C0C0ACE55 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 UnsafeUtility_ReadArrayElement_TisPrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751_m51ED51F90EF4FB8D5BE3E6F2B6D4478CCE1D36D1_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m30B15144CE91C2D3CBDDD44E332AE8613E98EF45 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA_m67E7903A5470129D12EDDBFC1C6CC725D0FAEE88_inline (void* ___0_destination, int32_t ___1_index, ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA ___2_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA_m1D92C776AA2DB855C480C05E0ECBFFE2AFD5755C (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m7B702125EC90A638077EFFA52D05D4A9AAD8FC69 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA UnsafeUtility_ReadArrayElement_TisActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA_m1F39CE5B7AB9CE0D0250E062468D7316660223D9_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mEA2AF71C579D65CCC8497070E003D7B374D63627 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisGetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE_mDB78804EA3D927D67A30E26C69B1C76E457B3543_inline (void* ___0_destination, int32_t ___1_index, GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE ___2_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisGetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE_mC0E82A0B1A1EC050352545F5EC93D6BC31F4462C (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m4737F881339B10AF38F1EE1208BA4972AECFD506 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE UnsafeUtility_ReadArrayElement_TisGetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE_mEEA15398541E5337C75C6BABB0D8F991BFE564C6_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m54C3DB4A64298D00AAE072BEAE9A83BA2899A4EE (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisGetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E_mF26DCA4D767F8B496D025E1FF0F9ECC15EE1C608_inline (void* ___0_destination, int32_t ___1_index, GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E ___2_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisGetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E_m29A4EABD9D2411C23FD101765FD33848AD5D2B5D (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_mE6E60524BADA4DE3495450F0CBD3F4B1CACD3781 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E UnsafeUtility_ReadArrayElement_TisGetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E_m60B247B6E09D2E8045923AB015E1194CFF00A143_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mD9ADB8F6321B254A317807F290D52D6B2B9CEF3F (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisGetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B_m41F2EC05E767EF76E815A7258401D937CD9C9DC4_inline (void* ___0_destination, int32_t ___1_index, GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B ___2_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisGetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B_m49FA5B870B408E83ABBCACF05031D99A5A84CA45 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m01821AAB900B87288C96452D3234AF78DBE068D7 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B UnsafeUtility_ReadArrayElement_TisGetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B_m15EED61EF7AE04EA598AB026689568BE7A711392_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mB43B52DAC780DDCE90439678EA5D4CD3637437FB (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisGetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452_m1BEE1938CDD4B12927F0D656DF2F3180EB95B000_inline (void* ___0_destination, int32_t ___1_index, GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 ___2_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisGetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452_m70CFD2C58A897128C76F7FF756AC88BFF32856DD (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m89A4BFD17DD23DC80E4B1E3A2914D7358CD7F8EC (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 UnsafeUtility_ReadArrayElement_TisGetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452_m1D900B7163D63C0F5682057D9C549DF15AE23A4E_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mAD54FD58F95BDF41E5901E0F4C7700CBE3E9C580 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34_m8D438B85B0802D13AAEA2AB811178EF1DFC77F13_inline (void* ___0_destination, int32_t ___1_index, ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 ___2_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34_m19C99C14DD2A6402503909E0C06B5BCC6F2383D2 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m0532C5529B43AAC04B048F3AB6C2E6B8310B398C (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 UnsafeUtility_ReadArrayElement_TisObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34_mE58B4F1760FFD6336280C8CE25D4F53232E04A94_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m35E6D9995FA63BAB61FD5BD880805B1028D50FEE (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C_m0B6FE71EB48D1069FC7ACCBEA9E882B89DECC965_inline (void* ___0_destination, int32_t ___1_index, ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C ___2_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C_m13845822ED0BC66C8AE8A03C4A956FC84341AA3C (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m77C6445B2F701D79702F307E951F38089B3F0C48 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C UnsafeUtility_ReadArrayElement_TisObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C_m499111B078F92E75BC325FD846CD695ABCBFF9C4_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mC7386BB8ED6B643A9A17E4C725F1B287D184213F (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA_m71E93A15A8E5C3B5019AF3CBD807936928ED5F51_inline (void* ___0_destination, int32_t ___1_index, ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA ___2_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA_mCCCB3CF7CE336FC8C2FCFB9ED092619E5242951E (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m9087945F7BD2304EF9003895B1E301C77E70F8CF (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA UnsafeUtility_ReadArrayElement_TisObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA_mB2D793E7A4693215F989F93D5DD9E4077E2406AF_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mFAE22C69C62A7145552D86382D86AC1A167E60A8 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisUnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750_mD368F0121242E308CA4DE066DC4A24031D96D837_inline (void* ___0_destination, int32_t ___1_index, UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 ___2_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisUnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750_m659DF1CD13BEE9A46D82371510EA72BE20239E86 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m0A9A7FB0BF628352DE65EFBCAD7D808B33A39C2F (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 UnsafeUtility_ReadArrayElement_TisUnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750_m78D393244AE9DB6087289F62A03CC8D511DD59AD_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mE4028D32CD5F80E8F9AF07295F4BEA868934C9BE (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 ___1_key, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___2_item, NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682* ___3_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisEntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4_m6EFD5738776BF31FA393C0F9B7DB8CE207F57846_inline (void* ___0_destination, int32_t ___1_index, EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m0532D363E8E84635AAB2C9BC9F8EA85C5300A9A8_inline (void* ___0_destination, int32_t ___1_index, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD ___2_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_mFAE14DBE9C8260C43FFD9190B8C8A19E022CDDF3 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 UnsafeUtility_ReadArrayElement_TisEntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4_mCBCD3CEC5D4F510013E4BAE84DBD9BB217147262_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_mE4E34688100C37BACC901252548663E843A984AE (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_item, NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD UnsafeUtility_ReadArrayElement_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m7B07E04AB0E256CD22CC1380134DC4E3903713C4_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m9C0FADCA718C9341E229CEE17C8FE4855AC72880_inline (void* ___0_destination, int32_t ___1_index, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisInstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B_m39E616761CBEF0A17EEAB0E1991D403D973B807F_inline (void* ___0_destination, int32_t ___1_index, InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 UnsafeUtilityInternal_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_mDC8A7125EE74C940B9F940440D412BA4B3A42575_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B UnsafeUtilityInternal_ReadArrayElement_TisInstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B_m6FD81C4AA7D25C02FAA41E4FDDA346959381646F_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m6CE8AF6F42FA98657985C680DB85747DAC856E2F_inline (void* ___0_destination, int32_t ___1_index, int32_t ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtilityInternal_ReadArrayElement_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m0B7B877C8F00DCC1C95D7124B3B0D83C6D492345_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisMeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254_m6CD1CF498DA3ED862B05EC97BA62DCA6066D8FB4_inline (void* ___0_destination, int32_t ___1_index, MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 UnsafeUtilityInternal_ReadArrayElement_TisMeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254_m11FC059EDD11872BC9AA0E4A69DE23575103FCB9_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisPrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751_mFC711A83685FDB75D9C59F33D580E9F5F39DFF59_inline (void* ___0_destination, int32_t ___1_index, PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 UnsafeUtilityInternal_ReadArrayElement_TisPrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751_mEE2B4EACD7B538B6836957EB8FB29AA8205E04B8_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA_mD1DFB1F7481E005E9363863E9C25A2F2EB84D013_inline (void* ___0_destination, int32_t ___1_index, ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA UnsafeUtilityInternal_ReadArrayElement_TisActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA_mD6791F6F0596B4C7CBA1446852760624BCF770ED_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisGetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE_m4D87F599032A99D776E64572FA8BE88ACBA8B3EA_inline (void* ___0_destination, int32_t ___1_index, GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE UnsafeUtilityInternal_ReadArrayElement_TisGetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE_m27D4164F56F112C99A59A9E6678DF3C6634656D0_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisGetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E_m5207D9208548D129B6A7EF170062C06D893A6213_inline (void* ___0_destination, int32_t ___1_index, GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E UnsafeUtilityInternal_ReadArrayElement_TisGetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E_mE2496FF893D43778F1DD1F489DAC3DD15197CEE3_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisGetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B_mA4BAB8EEBCC46B84C6BD4898CE4D354EAEA11734_inline (void* ___0_destination, int32_t ___1_index, GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B UnsafeUtilityInternal_ReadArrayElement_TisGetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B_mC61CB7B16CDB61E73EFAA4A1680C7198419F716B_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisGetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452_mBCD378AAC66CEF94C092DE6335261D6D52924859_inline (void* ___0_destination, int32_t ___1_index, GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 UnsafeUtilityInternal_ReadArrayElement_TisGetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452_m5515AE230D6F725D7D5FDF08466CBBB5BE6E197C_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34_m39E7988CDA12B5B5269DAFE282F24E40FC129F6A_inline (void* ___0_destination, int32_t ___1_index, ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 UnsafeUtilityInternal_ReadArrayElement_TisObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34_m8DAF819F2145E1E76D864582010086D81EEC98CF_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C_m67C6EA2C3F548CA1C21D5F70F1F50489CE50ADAB_inline (void* ___0_destination, int32_t ___1_index, ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C UnsafeUtilityInternal_ReadArrayElement_TisObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C_m4E02D419415CE98DFDC4A720C870AEAFDDD83BCE_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA_m429E6DF2D53B1EB0C0D57DDB70117885E3E8046A_inline (void* ___0_destination, int32_t ___1_index, ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA UnsafeUtilityInternal_ReadArrayElement_TisObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA_m416DCD104B9B32951A673AAA3FF8B82CA63C3470_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisUnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750_m65C4B6E992246FAE83AA242138AF39C72B71BF01_inline (void* ___0_destination, int32_t ___1_index, UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 UnsafeUtilityInternal_ReadArrayElement_TisUnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750_m25474EB27C8162D7A4BDF444168565682AC81612_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisEntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4_m792D2784DC891A282722E3405ED387EEA8B227D5_inline (void* ___0_destination, int32_t ___1_index, EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m2D545E1155304165CCC73D90146F2E70D2F89D03_inline (void* ___0_destination, int32_t ___1_index, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 UnsafeUtilityInternal_ReadArrayElement_TisEntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4_m122C7301F755CB4AE01264E2A3532B97D2AF917A_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD UnsafeUtilityInternal_ReadArrayElement_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_mE46994FF55B447A52047A4449E2B91E0FCE22D36_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mF02F7DB242187EC5471CFC75CCD349B062FC1E5C (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+inline int32_t UnsafeParallelHashMapBase_2_AllocEntry_m95AEEDDEE4F8EF7799E576C4200DE9AB4A8E8617 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_threadIndex, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_AllocEntry_mE6A832FB240355572F7158C6A0412619266DB820_fshared)(___0_data, ___1_threadIndex, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline (void* ___0_destination, int32_t ___1_index, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisInstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B_m0424420FEBF3D36186DDF3DBAC96A0E9C9A47479_inline (void* ___0_destination, int32_t ___1_index, InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B ___2_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410 (EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* __this, const RuntimeMethod* method) ;
+inline void UnsafeParallelHashMapBase_2_FreeEntry_mD734AC19637510F762B3A5FB670165738FD054F6 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_idx, int32_t ___2_threadIndex, const RuntimeMethod* method)
+{
+	((  void (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_FreeEntry_m55D409F66AA611A5B2B0FA7100480445823BE506_fshared)(___0_data, ___1_idx, ___2_threadIndex, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t* UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t JobsUtility_get_ThreadIndexCount_mACE01CF323EEA395955468DBF3138A5447879526 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UnsafeParallelHashMapData_GrowCapacity_m6E0EA2E9EE0A62622C294168DE5E971FDAB37FC6 (int32_t ___0_capacity, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t UnsafeParallelHashMapData_GetBucketSize_m0BDD781341A8273DAE2364FC171828DFD42F7FEE (int32_t ___0_capacity, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisInstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B_mD11CEA33F53AE633D88B77C54AE93772DFD5BDA8 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8 (EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* __this, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___0_other, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_mA8424BCBA1D4AF1C528145AFDF6D7E0D6BDF4FB9 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B UnsafeUtility_ReadArrayElement_TisInstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B_m736A750F62D9A13A3FFF65BC1596C698C032BA62_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m303CB653CFA0193872E6401C3AB477422600A05E (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, int32_t* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+inline int32_t UnsafeParallelHashMapBase_2_AllocEntry_m39FE894BA94CE599A88754EA557C94F44D2D1737 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_threadIndex, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_AllocEntry_mE6A832FB240355572F7158C6A0412619266DB820_fshared)(___0_data, ___1_threadIndex, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m5835CBF6969B1FAF4DBB11DB39F73EFD9A9E7F76_inline (void* ___0_destination, int32_t ___1_index, int32_t ___2_value, const RuntimeMethod* method) ;
+inline void UnsafeParallelHashMapBase_2_FreeEntry_mED21702B3AE4B541003D6FE8B4EA7317604872AE (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_idx, int32_t ___2_threadIndex, const RuntimeMethod* method)
+{
+	((  void (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_FreeEntry_m55D409F66AA611A5B2B0FA7100480445823BE506_fshared)(___0_data, ___1_idx, ___2_threadIndex, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m1674FCBB4E801C3661CAF093B9A67372E941D6CA (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_mA06ED1EE42B9D717F157327DA313CD566044415B (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_ReadArrayElement_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m1F4F087E5CA558F8696DD081979FB6367B1F6BED_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m076BC1A2C43C90C3B6339E113229C2F57B68F9FA (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+inline int32_t UnsafeParallelHashMapBase_2_AllocEntry_m6CF6F9E1D5CA27DBCA20CD120609F242999F4FE2 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_threadIndex, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_AllocEntry_mE6A832FB240355572F7158C6A0412619266DB820_fshared)(___0_data, ___1_threadIndex, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisMeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254_m3EF22E77FD89D3F173F2765EB48D7B5444253A4A_inline (void* ___0_destination, int32_t ___1_index, MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 ___2_value, const RuntimeMethod* method) ;
+inline void UnsafeParallelHashMapBase_2_FreeEntry_mE150F8914132C089DC8391927B15A1A81A5A9013 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_idx, int32_t ___2_threadIndex, const RuntimeMethod* method)
+{
+	((  void (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_FreeEntry_m55D409F66AA611A5B2B0FA7100480445823BE506_fshared)(___0_data, ___1_idx, ___2_threadIndex, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisMeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254_mD6C363BA4ACB7A36E053FC0053548C1A416301BA (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m5EC589AD1D85865C771A8CDAEC5B5E74F6F84503 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 UnsafeUtility_ReadArrayElement_TisMeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254_mD47E81510996E6745448C158008FE1D951F7CEF7_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m5A4447155D72855D54866EDCEA5383864A7B9836 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+inline int32_t UnsafeParallelHashMapBase_2_AllocEntry_mC5B30DB879B816451B16B356C4793012E2EF301F (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_threadIndex, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_AllocEntry_mE6A832FB240355572F7158C6A0412619266DB820_fshared)(___0_data, ___1_threadIndex, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisPrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751_m92D593ED6C307F992AB2FED4973AEB35789845FD_inline (void* ___0_destination, int32_t ___1_index, PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 ___2_value, const RuntimeMethod* method) ;
+inline void UnsafeParallelHashMapBase_2_FreeEntry_mA8F1BD4E35E37D7D985AA87A513BB2AC4422734A (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_idx, int32_t ___2_threadIndex, const RuntimeMethod* method)
+{
+	((  void (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_FreeEntry_m55D409F66AA611A5B2B0FA7100480445823BE506_fshared)(___0_data, ___1_idx, ___2_threadIndex, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisPrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751_m8EA7FCDE33D9E8E127A5B398ACAFE1747D024ED9 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m182D4059751080F3E7846376AFCDED7C0C0ACE55 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 UnsafeUtility_ReadArrayElement_TisPrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751_m51ED51F90EF4FB8D5BE3E6F2B6D4478CCE1D36D1_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m30B15144CE91C2D3CBDDD44E332AE8613E98EF45 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+inline int32_t UnsafeParallelHashMapBase_2_AllocEntry_mD6A8B55CF55CA11FE793E65421192F3209E8A834 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_threadIndex, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_AllocEntry_mE6A832FB240355572F7158C6A0412619266DB820_fshared)(___0_data, ___1_threadIndex, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA_m67E7903A5470129D12EDDBFC1C6CC725D0FAEE88_inline (void* ___0_destination, int32_t ___1_index, ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA ___2_value, const RuntimeMethod* method) ;
+inline void UnsafeParallelHashMapBase_2_FreeEntry_m11F6DF025DD9028BC9DDFA8F5BB48D5606CEE0E8 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_idx, int32_t ___2_threadIndex, const RuntimeMethod* method)
+{
+	((  void (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_FreeEntry_m55D409F66AA611A5B2B0FA7100480445823BE506_fshared)(___0_data, ___1_idx, ___2_threadIndex, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA_m1D92C776AA2DB855C480C05E0ECBFFE2AFD5755C (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m7B702125EC90A638077EFFA52D05D4A9AAD8FC69 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA UnsafeUtility_ReadArrayElement_TisActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA_m1F39CE5B7AB9CE0D0250E062468D7316660223D9_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mEA2AF71C579D65CCC8497070E003D7B374D63627 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+inline int32_t UnsafeParallelHashMapBase_2_AllocEntry_mB617305E341A33576A93E106C14AA2ABF2E8553F (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_threadIndex, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_AllocEntry_mE6A832FB240355572F7158C6A0412619266DB820_fshared)(___0_data, ___1_threadIndex, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisGetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE_mDB78804EA3D927D67A30E26C69B1C76E457B3543_inline (void* ___0_destination, int32_t ___1_index, GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE ___2_value, const RuntimeMethod* method) ;
+inline void UnsafeParallelHashMapBase_2_FreeEntry_m78E4A29626EE3FD3EA3EB193B6FC5D4E35237768 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_idx, int32_t ___2_threadIndex, const RuntimeMethod* method)
+{
+	((  void (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_FreeEntry_m55D409F66AA611A5B2B0FA7100480445823BE506_fshared)(___0_data, ___1_idx, ___2_threadIndex, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisGetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE_mC0E82A0B1A1EC050352545F5EC93D6BC31F4462C (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m4737F881339B10AF38F1EE1208BA4972AECFD506 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE UnsafeUtility_ReadArrayElement_TisGetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE_mEEA15398541E5337C75C6BABB0D8F991BFE564C6_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m54C3DB4A64298D00AAE072BEAE9A83BA2899A4EE (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+inline int32_t UnsafeParallelHashMapBase_2_AllocEntry_m42C5A8997605DB1A06EAFD059615FB4566E24CAF (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_threadIndex, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_AllocEntry_mE6A832FB240355572F7158C6A0412619266DB820_fshared)(___0_data, ___1_threadIndex, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisGetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E_mF26DCA4D767F8B496D025E1FF0F9ECC15EE1C608_inline (void* ___0_destination, int32_t ___1_index, GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E ___2_value, const RuntimeMethod* method) ;
+inline void UnsafeParallelHashMapBase_2_FreeEntry_mFD9621CF474F5EAD494A772F87915CF92E9A1A08 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_idx, int32_t ___2_threadIndex, const RuntimeMethod* method)
+{
+	((  void (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_FreeEntry_m55D409F66AA611A5B2B0FA7100480445823BE506_fshared)(___0_data, ___1_idx, ___2_threadIndex, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisGetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E_m29A4EABD9D2411C23FD101765FD33848AD5D2B5D (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_mE6E60524BADA4DE3495450F0CBD3F4B1CACD3781 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E UnsafeUtility_ReadArrayElement_TisGetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E_m60B247B6E09D2E8045923AB015E1194CFF00A143_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mD9ADB8F6321B254A317807F290D52D6B2B9CEF3F (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+inline int32_t UnsafeParallelHashMapBase_2_AllocEntry_mE14028CC4A50ABDD722C00B8903E3D161B568AF8 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_threadIndex, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_AllocEntry_mE6A832FB240355572F7158C6A0412619266DB820_fshared)(___0_data, ___1_threadIndex, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisGetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B_m41F2EC05E767EF76E815A7258401D937CD9C9DC4_inline (void* ___0_destination, int32_t ___1_index, GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B ___2_value, const RuntimeMethod* method) ;
+inline void UnsafeParallelHashMapBase_2_FreeEntry_m0D8C4C17FC24D819FD5F6B7E8F87074D4D81B5AB (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_idx, int32_t ___2_threadIndex, const RuntimeMethod* method)
+{
+	((  void (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_FreeEntry_m55D409F66AA611A5B2B0FA7100480445823BE506_fshared)(___0_data, ___1_idx, ___2_threadIndex, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisGetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B_m49FA5B870B408E83ABBCACF05031D99A5A84CA45 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m01821AAB900B87288C96452D3234AF78DBE068D7 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B UnsafeUtility_ReadArrayElement_TisGetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B_m15EED61EF7AE04EA598AB026689568BE7A711392_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mB43B52DAC780DDCE90439678EA5D4CD3637437FB (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+inline int32_t UnsafeParallelHashMapBase_2_AllocEntry_m5DD30BA318CDCB8E6D17786CC18308C635AA2CCB (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_threadIndex, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_AllocEntry_mE6A832FB240355572F7158C6A0412619266DB820_fshared)(___0_data, ___1_threadIndex, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisGetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452_m1BEE1938CDD4B12927F0D656DF2F3180EB95B000_inline (void* ___0_destination, int32_t ___1_index, GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 ___2_value, const RuntimeMethod* method) ;
+inline void UnsafeParallelHashMapBase_2_FreeEntry_mF97CB2687F7F599699D1A0C5174F1CB977300DEF (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_idx, int32_t ___2_threadIndex, const RuntimeMethod* method)
+{
+	((  void (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_FreeEntry_m55D409F66AA611A5B2B0FA7100480445823BE506_fshared)(___0_data, ___1_idx, ___2_threadIndex, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisGetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452_m70CFD2C58A897128C76F7FF756AC88BFF32856DD (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m89A4BFD17DD23DC80E4B1E3A2914D7358CD7F8EC (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 UnsafeUtility_ReadArrayElement_TisGetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452_m1D900B7163D63C0F5682057D9C549DF15AE23A4E_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mAD54FD58F95BDF41E5901E0F4C7700CBE3E9C580 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+inline int32_t UnsafeParallelHashMapBase_2_AllocEntry_m19F10F0880E52D1DBD674BBC1BA7D6903B491C75 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_threadIndex, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_AllocEntry_mE6A832FB240355572F7158C6A0412619266DB820_fshared)(___0_data, ___1_threadIndex, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34_m8D438B85B0802D13AAEA2AB811178EF1DFC77F13_inline (void* ___0_destination, int32_t ___1_index, ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 ___2_value, const RuntimeMethod* method) ;
+inline void UnsafeParallelHashMapBase_2_FreeEntry_m6589C132838C27BDC43163D217BC3EAB466E5BAD (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_idx, int32_t ___2_threadIndex, const RuntimeMethod* method)
+{
+	((  void (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_FreeEntry_m55D409F66AA611A5B2B0FA7100480445823BE506_fshared)(___0_data, ___1_idx, ___2_threadIndex, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34_m19C99C14DD2A6402503909E0C06B5BCC6F2383D2 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m0532C5529B43AAC04B048F3AB6C2E6B8310B398C (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 UnsafeUtility_ReadArrayElement_TisObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34_mE58B4F1760FFD6336280C8CE25D4F53232E04A94_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m35E6D9995FA63BAB61FD5BD880805B1028D50FEE (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+inline int32_t UnsafeParallelHashMapBase_2_AllocEntry_mEEDE2314B9BFB1B6EAD80880F5C6FC42EB3C9E29 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_threadIndex, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_AllocEntry_mE6A832FB240355572F7158C6A0412619266DB820_fshared)(___0_data, ___1_threadIndex, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C_m0B6FE71EB48D1069FC7ACCBEA9E882B89DECC965_inline (void* ___0_destination, int32_t ___1_index, ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C ___2_value, const RuntimeMethod* method) ;
+inline void UnsafeParallelHashMapBase_2_FreeEntry_m30A78F9DDA9CAD90BA51178FDA74CF50BEE90724 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_idx, int32_t ___2_threadIndex, const RuntimeMethod* method)
+{
+	((  void (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_FreeEntry_m55D409F66AA611A5B2B0FA7100480445823BE506_fshared)(___0_data, ___1_idx, ___2_threadIndex, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C_m13845822ED0BC66C8AE8A03C4A956FC84341AA3C (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m77C6445B2F701D79702F307E951F38089B3F0C48 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C UnsafeUtility_ReadArrayElement_TisObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C_m499111B078F92E75BC325FD846CD695ABCBFF9C4_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mC7386BB8ED6B643A9A17E4C725F1B287D184213F (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+inline int32_t UnsafeParallelHashMapBase_2_AllocEntry_m485E375CD6D33382C83CB4E80AA0E29F6F7FAC61 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_threadIndex, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_AllocEntry_mE6A832FB240355572F7158C6A0412619266DB820_fshared)(___0_data, ___1_threadIndex, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA_m71E93A15A8E5C3B5019AF3CBD807936928ED5F51_inline (void* ___0_destination, int32_t ___1_index, ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA ___2_value, const RuntimeMethod* method) ;
+inline void UnsafeParallelHashMapBase_2_FreeEntry_m19012FFD6C226F15314081FE8F19F0A4ABF78FB6 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_idx, int32_t ___2_threadIndex, const RuntimeMethod* method)
+{
+	((  void (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_FreeEntry_m55D409F66AA611A5B2B0FA7100480445823BE506_fshared)(___0_data, ___1_idx, ___2_threadIndex, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA_mCCCB3CF7CE336FC8C2FCFB9ED092619E5242951E (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m9087945F7BD2304EF9003895B1E301C77E70F8CF (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA UnsafeUtility_ReadArrayElement_TisObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA_mB2D793E7A4693215F989F93D5DD9E4077E2406AF_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mFAE22C69C62A7145552D86382D86AC1A167E60A8 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) ;
+inline int32_t UnsafeParallelHashMapBase_2_AllocEntry_m26202E68D39C048DC9689A6C9CBA75AD7581D68E (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_threadIndex, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_AllocEntry_mE6A832FB240355572F7158C6A0412619266DB820_fshared)(___0_data, ___1_threadIndex, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisUnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750_mD368F0121242E308CA4DE066DC4A24031D96D837_inline (void* ___0_destination, int32_t ___1_index, UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 ___2_value, const RuntimeMethod* method) ;
+inline void UnsafeParallelHashMapBase_2_FreeEntry_m8D35E2317D768B38C977041A308A96FC0F2323BC (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_idx, int32_t ___2_threadIndex, const RuntimeMethod* method)
+{
+	((  void (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_FreeEntry_m55D409F66AA611A5B2B0FA7100480445823BE506_fshared)(___0_data, ___1_idx, ___2_threadIndex, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisUnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750_m659DF1CD13BEE9A46D82371510EA72BE20239E86 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m0A9A7FB0BF628352DE65EFBCAD7D808B33A39C2F (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 UnsafeUtility_ReadArrayElement_TisUnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750_m78D393244AE9DB6087289F62A03CC8D511DD59AD_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mE4028D32CD5F80E8F9AF07295F4BEA868934C9BE (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 ___1_key, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___2_item, NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682* ___3_it, const RuntimeMethod* method) ;
+inline int32_t UnsafeParallelHashMapBase_2_AllocEntry_m12A916081789604196D206374CDD6E075DF8EFE3 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_threadIndex, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_AllocEntry_mE6A832FB240355572F7158C6A0412619266DB820_fshared)(___0_data, ___1_threadIndex, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisEntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4_m6EFD5738776BF31FA393C0F9B7DB8CE207F57846_inline (void* ___0_destination, int32_t ___1_index, EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m0532D363E8E84635AAB2C9BC9F8EA85C5300A9A8_inline (void* ___0_destination, int32_t ___1_index, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD ___2_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t EntityPrefabReference_GetHashCode_mD196C830580BB8D49D656347EC9DED820440C56A (EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4* __this, const RuntimeMethod* method) ;
+inline void UnsafeParallelHashMapBase_2_FreeEntry_m27F8C3BE18C19F14360FDF5FB9DC35D8468586BB (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_idx, int32_t ___2_threadIndex, const RuntimeMethod* method)
+{
+	((  void (*) (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*, int32_t, int32_t, const RuntimeMethod*))UnsafeParallelHashMapBase_2_FreeEntry_m55D409F66AA611A5B2B0FA7100480445823BE506_fshared)(___0_data, ___1_idx, ___2_threadIndex, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapData_ReallocateHashMap_TisEntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_mFAE14DBE9C8260C43FFD9190B8C8A19E022CDDF3 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t ___1_newCapacity, int64_t ___2_newBucketCapacity, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___3_label, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 UnsafeUtility_ReadArrayElement_TisEntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4_mCBCD3CEC5D4F510013E4BAE84DBD9BB217147262_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EntityPrefabReference_Equals_m913D162FDE3E538E55A862CB1871A916EC8F4171 (EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4* __this, EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 ___0_other, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_mE4E34688100C37BACC901252548663E843A984AE (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_item, NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682* ___2_it, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD UnsafeUtility_ReadArrayElement_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m7B07E04AB0E256CD22CC1380134DC4E3903713C4_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m9C0FADCA718C9341E229CEE17C8FE4855AC72880_inline (void* ___0_destination, int32_t ___1_index, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisInstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B_m39E616761CBEF0A17EEAB0E1991D403D973B807F_inline (void* ___0_destination, int32_t ___1_index, InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 UnsafeUtilityInternal_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_mDC8A7125EE74C940B9F940440D412BA4B3A42575_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B UnsafeUtilityInternal_ReadArrayElement_TisInstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B_m6FD81C4AA7D25C02FAA41E4FDDA346959381646F_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m6CE8AF6F42FA98657985C680DB85747DAC856E2F_inline (void* ___0_destination, int32_t ___1_index, int32_t ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtilityInternal_ReadArrayElement_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m0B7B877C8F00DCC1C95D7124B3B0D83C6D492345_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisMeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254_m6CD1CF498DA3ED862B05EC97BA62DCA6066D8FB4_inline (void* ___0_destination, int32_t ___1_index, MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 UnsafeUtilityInternal_ReadArrayElement_TisMeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254_m11FC059EDD11872BC9AA0E4A69DE23575103FCB9_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisPrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751_mFC711A83685FDB75D9C59F33D580E9F5F39DFF59_inline (void* ___0_destination, int32_t ___1_index, PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 UnsafeUtilityInternal_ReadArrayElement_TisPrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751_mEE2B4EACD7B538B6836957EB8FB29AA8205E04B8_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA_mD1DFB1F7481E005E9363863E9C25A2F2EB84D013_inline (void* ___0_destination, int32_t ___1_index, ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA UnsafeUtilityInternal_ReadArrayElement_TisActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA_mD6791F6F0596B4C7CBA1446852760624BCF770ED_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisGetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE_m4D87F599032A99D776E64572FA8BE88ACBA8B3EA_inline (void* ___0_destination, int32_t ___1_index, GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE UnsafeUtilityInternal_ReadArrayElement_TisGetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE_m27D4164F56F112C99A59A9E6678DF3C6634656D0_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisGetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E_m5207D9208548D129B6A7EF170062C06D893A6213_inline (void* ___0_destination, int32_t ___1_index, GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E UnsafeUtilityInternal_ReadArrayElement_TisGetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E_mE2496FF893D43778F1DD1F489DAC3DD15197CEE3_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisGetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B_mA4BAB8EEBCC46B84C6BD4898CE4D354EAEA11734_inline (void* ___0_destination, int32_t ___1_index, GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B UnsafeUtilityInternal_ReadArrayElement_TisGetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B_mC61CB7B16CDB61E73EFAA4A1680C7198419F716B_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisGetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452_mBCD378AAC66CEF94C092DE6335261D6D52924859_inline (void* ___0_destination, int32_t ___1_index, GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 UnsafeUtilityInternal_ReadArrayElement_TisGetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452_m5515AE230D6F725D7D5FDF08466CBBB5BE6E197C_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34_m39E7988CDA12B5B5269DAFE282F24E40FC129F6A_inline (void* ___0_destination, int32_t ___1_index, ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 UnsafeUtilityInternal_ReadArrayElement_TisObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34_m8DAF819F2145E1E76D864582010086D81EEC98CF_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C_m67C6EA2C3F548CA1C21D5F70F1F50489CE50ADAB_inline (void* ___0_destination, int32_t ___1_index, ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C UnsafeUtilityInternal_ReadArrayElement_TisObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C_m4E02D419415CE98DFDC4A720C870AEAFDDD83BCE_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA_m429E6DF2D53B1EB0C0D57DDB70117885E3E8046A_inline (void* ___0_destination, int32_t ___1_index, ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA UnsafeUtilityInternal_ReadArrayElement_TisObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA_m416DCD104B9B32951A673AAA3FF8B82CA63C3470_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisUnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750_m65C4B6E992246FAE83AA242138AF39C72B71BF01_inline (void* ___0_destination, int32_t ___1_index, UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 UnsafeUtilityInternal_ReadArrayElement_TisUnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750_m25474EB27C8162D7A4BDF444168565682AC81612_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisEntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4_m792D2784DC891A282722E3405ED387EEA8B227D5_inline (void* ___0_destination, int32_t ___1_index, EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m2D545E1155304165CCC73D90146F2E70D2F89D03_inline (void* ___0_destination, int32_t ___1_index, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 UnsafeUtilityInternal_ReadArrayElement_TisEntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4_m122C7301F755CB4AE01264E2A3532B97D2AF917A_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD UnsafeUtilityInternal_ReadArrayElement_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_mE46994FF55B447A52047A4449E2B91E0FCE22D36_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 114135
+// Method Definition Index: 114136
+// Method Definition Index: 114137
+// Method Definition Index: 114138
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAddAtomic_m431CC8102F87DB8470DEA24A41BD89F222049B18 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:621>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		bool L_2;
+		L_2 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mF02F7DB242187EC5471CFC75CCD349B062FC1E5C(L_0, L_1, (&V_0), (&V_1), NULL);
+		if (!L_2)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:623>
+		return (bool)0;
+	}
+
+IL_000f:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:627>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		int32_t L_4 = ___3_threadIndex;
+		int32_t L_5;
+		L_5 = UnsafeParallelHashMapBase_2_AllocEntry_m95AEEDDEE4F8EF7799E576C4200DE9AB4A8E8617(L_3, L_4, NULL);
+		V_2 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:630>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___keys;
+		int32_t L_8 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_9 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_7, L_8, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:631>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_10 = ___0_data;
+		NullCheck(L_10);
+		uint8_t* L_11 = L_10->___values;
+		int32_t L_12 = V_2;
+		InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B L_13 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisInstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B_m0424420FEBF3D36186DDF3DBAC96A0E9C9A47479_inline((void*)L_11, L_12, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:633>
+		int32_t L_14;
+		L_14 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_15 = ___0_data;
+		NullCheck(L_15);
+		int32_t L_16 = L_15->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_14&L_16));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:635>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		uint8_t* L_18 = L_17->___buckets;
+		V_4 = (int32_t*)L_18;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:639>
+		int32_t* L_19 = V_4;
+		int32_t L_20 = V_3;
+		intptr_t L_21 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_20,NULL));
+		int32_t L_22 = V_2;
+		int32_t L_23;
+		L_23 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_19, ((intptr_t)il2cpp_codegen_multiply(L_21, 4)))), L_22, (-1));
+		if ((((int32_t)L_23) == ((int32_t)(-1))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:641>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		NullCheck(L_24);
+		uint8_t* L_25 = L_24->___next;
+		V_5 = (int32_t*)L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:642>
+		V_6 = (-1);
+	}
+
+IL_006a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:649>
+		int32_t* L_26 = V_4;
+		int32_t L_27 = V_3;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))));
+		V_6 = L_29;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:650>
+		int32_t* L_30 = V_5;
+		int32_t L_31 = V_2;
+		intptr_t L_32 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_31,NULL));
+		int32_t L_33 = V_6;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_30, ((intptr_t)il2cpp_codegen_multiply(L_32, 4))))) = L_33;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:653>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_35 = ___1_key;
+		bool L_36;
+		L_36 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mF02F7DB242187EC5471CFC75CCD349B062FC1E5C(L_34, L_35, (&V_0), (&V_1), NULL);
+		if (!L_36)
+		{
+			goto IL_0095;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:656>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_37 = ___0_data;
+		int32_t L_38 = V_2;
+		int32_t L_39 = ___3_threadIndex;
+		UnsafeParallelHashMapBase_2_FreeEntry_mD734AC19637510F762B3A5FB670165738FD054F6(L_37, L_38, L_39, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:658>
+		return (bool)0;
+	}
+
+IL_0095:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:661>
+		int32_t* L_40 = V_4;
+		int32_t L_41 = V_3;
+		intptr_t L_42 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_41,NULL));
+		int32_t L_43 = V_2;
+		int32_t L_44 = V_6;
+		int32_t L_45;
+		L_45 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_40, ((intptr_t)il2cpp_codegen_multiply(L_42, 4)))), L_43, L_44);
+		int32_t L_46 = V_6;
+		if ((!(((uint32_t)L_45) == ((uint32_t)L_46))))
+		{
+			goto IL_006a;
+		}
+	}
+
+IL_00a8:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:664>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114139
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_AddAtomicMulti_m70C238673F8872A940EE5BBC657D9211FC734930 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:670>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		int32_t L_1 = ___3_threadIndex;
+		int32_t L_2;
+		L_2 = UnsafeParallelHashMapBase_2_AllocEntry_m95AEEDDEE4F8EF7799E576C4200DE9AB4A8E8617(L_0, L_1, NULL);
+		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:673>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		NullCheck(L_3);
+		uint8_t* L_4 = L_3->___keys;
+		int32_t L_5 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_6 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_4, L_5, L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:674>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		uint8_t* L_8 = L_7->___values;
+		int32_t L_9 = V_0;
+		InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B L_10 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisInstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B_m0424420FEBF3D36186DDF3DBAC96A0E9C9A47479_inline((void*)L_8, L_9, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:676>
+		int32_t L_11;
+		L_11 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		NullCheck(L_12);
+		int32_t L_13 = L_12->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_11&L_13));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:678>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_14 = ___0_data;
+		NullCheck(L_14);
+		uint8_t* L_15 = L_14->___buckets;
+		V_2 = (int32_t*)L_15;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:681>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_16 = ___0_data;
+		NullCheck(L_16);
+		uint8_t* L_17 = L_16->___next;
+		V_4 = (int32_t*)L_17;
+	}
+
+IL_0046:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:684>
+		int32_t* L_18 = V_2;
+		int32_t L_19 = V_1;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_3 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:685>
+		int32_t* L_22 = V_4;
+		int32_t L_23 = V_0;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = V_3;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4))))) = L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:687>
+		int32_t* L_26 = V_2;
+		int32_t L_27 = V_1;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = V_0;
+		int32_t L_30 = V_3;
+		int32_t L_31;
+		L_31 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))), L_29, L_30);
+		int32_t L_32 = V_3;
+		if ((!(((uint32_t)L_31) == ((uint32_t)L_32))))
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:688>
+		return;
+	}
+}
+// Method Definition Index: 114140
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAdd_m2D4A588D64FF07AD70E865B3FA810D5C6B5A8705 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B ___2_item, bool ___3_isMultiHashMap, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___4_allocation, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit);
+	InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t* V_3 = NULL;
+	int32_t V_4 = 0;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	int32_t V_7 = 0;
+	int32_t V_8 = 0;
+	int32_t V_9 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:695>
+		bool L_0 = ___3_isMultiHashMap;
+		if (L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_1 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_2 = ___1_key;
+		bool L_3;
+		L_3 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mF02F7DB242187EC5471CFC75CCD349B062FC1E5C(L_1, L_2, (&V_0), (&V_1), NULL);
+		if (L_3)
+		{
+			goto IL_0162;
+		}
+	}
+
+IL_0013:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:701>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___allocatedIndexLength;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___keyCapacity;
+		if ((((int32_t)L_5) < ((int32_t)L_7)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		int32_t* L_9;
+		L_9 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_8, NULL);
+		int32_t L_10 = *(L_9);
+		if ((((int32_t)L_10) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:703>
+		CHECKED_LOCAL_INIT(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit,(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_11;
+		L_11 = JobsUtility_get_ThreadIndexCount_mACE01CF323EEA395955468DBF3138A5447879526(NULL);
+		V_6 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		V_7 = 1;
+		goto IL_0097;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:706>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		int32_t* L_13;
+		L_13 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_12, NULL);
+		int32_t L_14 = V_7;
+		intptr_t L_15 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_14, ((int32_t)16))),NULL));
+		int32_t L_16 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_13, ((intptr_t)il2cpp_codegen_multiply(L_15, 4)))));
+		if ((((int32_t)L_16) < ((int32_t)0)))
+		{
+			goto IL_0091;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:708>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		int32_t* L_18;
+		L_18 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_17, NULL);
+		int32_t L_19 = V_7;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_19, ((int32_t)16))),NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_2 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:709>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_22 = ___0_data;
+		NullCheck(L_22);
+		uint8_t* L_23 = L_22->___next;
+		V_3 = (int32_t*)L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:710>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		int32_t* L_25;
+		L_25 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_24, NULL);
+		int32_t L_26 = V_7;
+		intptr_t L_27 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_26, ((int32_t)16))),NULL));
+		int32_t* L_28 = V_3;
+		int32_t L_29 = V_2;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t L_31 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_25, ((intptr_t)il2cpp_codegen_multiply(L_27, 4))))) = L_31;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:711>
+		int32_t* L_32 = V_3;
+		int32_t L_33 = V_2;
+		intptr_t L_34 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_33,NULL));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_32, ((intptr_t)il2cpp_codegen_multiply(L_34, 4))))) = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:712>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_35 = ___0_data;
+		int32_t* L_36;
+		L_36 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_35, NULL);
+		int32_t L_37 = V_2;
+		*(L_36) = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:713>
+		goto IL_009d;
+	}
+
+IL_0091:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_38 = V_7;
+		V_7 = ((int32_t)il2cpp_codegen_add(L_38, 1));
+	}
+
+IL_0097:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_39 = V_7;
+		int32_t L_40 = V_6;
+		if ((((int32_t)L_39) < ((int32_t)L_40)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_009d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:717>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_41 = ___0_data;
+		int32_t* L_42;
+		L_42 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_41, NULL);
+		int32_t L_43 = *(L_42);
+		if ((((int32_t)L_43) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:719>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_44 = ___0_data;
+		NullCheck(L_44);
+		int32_t L_45 = L_44->___keyCapacity;
+		if ((!(((uint32_t)L_45) == ((uint32_t)((int32_t)1073741823)))))
+		{
+			goto IL_00b6;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:721>
+		return (bool)0;
+	}
+
+IL_00b6:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:724>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		NullCheck(L_46);
+		int32_t L_47 = L_46->___keyCapacity;
+		int32_t L_48;
+		L_48 = UnsafeParallelHashMapData_GrowCapacity_m6E0EA2E9EE0A62622C294168DE5E971FDAB37FC6(L_47, NULL);
+		V_8 = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:725>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t L_50 = V_8;
+		int32_t L_51 = V_8;
+		int64_t L_52;
+		L_52 = UnsafeParallelHashMapData_GetBucketSize_m0BDD781341A8273DAE2364FC171828DFD42F7FEE(L_51, NULL);
+		AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A L_53 = ___4_allocation;
+		UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisInstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B_mD11CEA33F53AE633D88B77C54AE93772DFD5BDA8(L_49, L_50, L_52, L_53, NULL);
+	}
+
+IL_00d4:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:729>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_54 = ___0_data;
+		int32_t* L_55;
+		L_55 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_54, NULL);
+		int32_t L_56 = *(L_55);
+		V_2 = L_56;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:731>
+		int32_t L_57 = V_2;
+		if ((((int32_t)L_57) < ((int32_t)0)))
+		{
+			goto IL_00f5;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:733>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_58 = ___0_data;
+		int32_t* L_59;
+		L_59 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_58, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_60 = ___0_data;
+		NullCheck(L_60);
+		uint8_t* L_61 = L_60->___next;
+		int32_t L_62 = V_2;
+		intptr_t L_63 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_62,NULL));
+		int32_t L_64 = *(((int32_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_61, ((intptr_t)il2cpp_codegen_multiply(L_63, 4))))));
+		*(L_59) = L_64;
+		goto IL_0107;
+	}
+
+IL_00f5:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:737>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_65 = ___0_data;
+		NullCheck(L_65);
+		int32_t* L_66 = (int32_t*)(&L_65->___allocatedIndexLength);
+		int32_t* L_67 = L_66;
+		int32_t L_68 = *(L_67);
+		V_9 = L_68;
+		int32_t L_69 = V_9;
+		*(L_67) = ((int32_t)il2cpp_codegen_add(L_69, 1));
+		int32_t L_70 = V_9;
+		V_2 = L_70;
+	}
+
+IL_0107:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:743>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_71 = ___0_data;
+		NullCheck(L_71);
+		uint8_t* L_72 = L_71->___keys;
+		int32_t L_73 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_74 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_72, L_73, L_74, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:744>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_75 = ___0_data;
+		NullCheck(L_75);
+		uint8_t* L_76 = L_75->___values;
+		int32_t L_77 = V_2;
+		InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B L_78 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisInstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B_m0424420FEBF3D36186DDF3DBAC96A0E9C9A47479_inline((void*)L_76, L_77, L_78, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:746>
+		int32_t L_79;
+		L_79 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_80 = ___0_data;
+		NullCheck(L_80);
+		int32_t L_81 = L_80->___bucketCapacityMask;
+		V_4 = ((int32_t)(L_79&L_81));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:748>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_82 = ___0_data;
+		NullCheck(L_82);
+		uint8_t* L_83 = L_82->___buckets;
+		V_5 = (int32_t*)L_83;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:749>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_84 = ___0_data;
+		NullCheck(L_84);
+		uint8_t* L_85 = L_84->___next;
+		V_3 = (int32_t*)L_85;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:750>
+		int32_t* L_86 = V_3;
+		int32_t L_87 = V_2;
+		intptr_t L_88 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_87,NULL));
+		int32_t* L_89 = V_5;
+		int32_t L_90 = V_4;
+		intptr_t L_91 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_90,NULL));
+		int32_t L_92 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_89, ((intptr_t)il2cpp_codegen_multiply(L_91, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_86, ((intptr_t)il2cpp_codegen_multiply(L_88, 4))))) = L_92;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:751>
+		int32_t* L_93 = V_5;
+		int32_t L_94 = V_4;
+		intptr_t L_95 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_94,NULL));
+		int32_t L_96 = V_2;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_93, ((intptr_t)il2cpp_codegen_multiply(L_95, 4))))) = L_96;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:753>
+		return (bool)1;
+	}
+
+IL_0162:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:756>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 114141
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UnsafeParallelHashMapBase_2_Remove_m4793E55E24D7313FAC2A2D10830B0A7EAE9115DD (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, bool ___2_isMultiHashMap, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	int32_t V_5 = 0;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:761>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		int32_t L_1 = L_0->___keyCapacity;
+		if (L_1)
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:763>
+		return 0;
+	}
+
+IL_000a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:766>
+		V_0 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:769>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___buckets;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:770>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		uint8_t* L_5 = L_4->___next;
+		V_2 = (int32_t*)L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:771>
+		int32_t L_6;
+		L_6 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_6&L_8));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:772>
+		V_4 = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:773>
+		int32_t* L_9 = V_1;
+		int32_t L_10 = V_3;
+		intptr_t L_11 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_10,NULL));
+		int32_t L_12 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_9, ((intptr_t)il2cpp_codegen_multiply(L_11, 4)))));
+		V_5 = L_12;
+		goto IL_00bb;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:777>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_13 = ___0_data;
+		NullCheck(L_13);
+		uint8_t* L_14 = L_13->___keys;
+		int32_t L_15 = V_5;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_16;
+		L_16 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_14, L_15, NULL);
+		V_6 = L_16;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_17 = ___1_key;
+		bool L_18;
+		L_18 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_6), L_17, NULL);
+		if (!L_18)
+		{
+			goto IL_00ad;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:779>
+		int32_t L_19 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:782>
+		int32_t L_20 = V_4;
+		if ((((int32_t)L_20) >= ((int32_t)0)))
+		{
+			goto IL_0076;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:784>
+		int32_t* L_21 = V_1;
+		int32_t L_22 = V_3;
+		intptr_t L_23 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_22,NULL));
+		int32_t* L_24 = V_2;
+		int32_t L_25 = V_5;
+		intptr_t L_26 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_25,NULL));
+		int32_t L_27 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_24, ((intptr_t)il2cpp_codegen_multiply(L_26, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_21, ((intptr_t)il2cpp_codegen_multiply(L_23, 4))))) = L_27;
+		goto IL_0086;
+	}
+
+IL_0076:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:788>
+		int32_t* L_28 = V_2;
+		int32_t L_29 = V_4;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t* L_31 = V_2;
+		int32_t L_32 = V_5;
+		intptr_t L_33 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_32,NULL));
+		int32_t L_34 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_31, ((intptr_t)il2cpp_codegen_multiply(L_33, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4))))) = L_34;
+	}
+
+IL_0086:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:792>
+		int32_t* L_35 = V_2;
+		int32_t L_36 = V_5;
+		intptr_t L_37 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_36,NULL));
+		int32_t L_38 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_35, ((intptr_t)il2cpp_codegen_multiply(L_37, 4)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:793>
+		int32_t* L_39 = V_2;
+		int32_t L_40 = V_5;
+		intptr_t L_41 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_40,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_42 = ___0_data;
+		int32_t* L_43;
+		L_43 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_42, NULL);
+		int32_t L_44 = *(L_43);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_39, ((intptr_t)il2cpp_codegen_multiply(L_41, 4))))) = L_44;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:794>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_45 = ___0_data;
+		int32_t* L_46;
+		L_46 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_45, NULL);
+		int32_t L_47 = V_5;
+		*(L_46) = L_47;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:795>
+		V_5 = L_38;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:798>
+		bool L_48 = ___2_isMultiHashMap;
+		if (L_48)
+		{
+			goto IL_00bb;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:800>
+		goto IL_00cd;
+	}
+
+IL_00ad:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:805>
+		int32_t L_49 = V_5;
+		V_4 = L_49;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:806>
+		int32_t* L_50 = V_2;
+		int32_t L_51 = V_5;
+		intptr_t L_52 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_51,NULL));
+		int32_t L_53 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_50, ((intptr_t)il2cpp_codegen_multiply(L_52, 4)))));
+		V_5 = L_53;
+	}
+
+IL_00bb:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:775>
+		int32_t L_54 = V_5;
+		if ((((int32_t)L_54) < ((int32_t)0)))
+		{
+			goto IL_00cd;
+		}
+	}
+	{
+		int32_t L_55 = V_5;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_56 = ___0_data;
+		NullCheck(L_56);
+		int32_t L_57 = L_56->___keyCapacity;
+		if ((((int32_t)L_55) < ((int32_t)L_57)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_00cd:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:810>
+		int32_t L_58 = V_0;
+		return L_58;
+	}
+}
+// Method Definition Index: 114142
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_Remove_m300F81375414390A4C89B9C0F3D51064885FE136 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A ___1_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t* V_1 = NULL;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:816>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		uint8_t* L_1 = L_0->___buckets;
+		V_0 = (int32_t*)L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:817>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___next;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:818>
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* L_4 = (EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8*)(&(&___1_it)->___key);
+		int32_t L_5;
+		L_5 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410(L_4, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___bucketCapacityMask;
+		V_2 = ((int32_t)(L_5&L_7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:820>
+		int32_t* L_8 = V_0;
+		int32_t L_9 = V_2;
+		intptr_t L_10 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_9,NULL));
+		int32_t L_11 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_8, ((intptr_t)il2cpp_codegen_multiply(L_10, 4)))));
+		V_3 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:822>
+		int32_t L_12 = V_3;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_13 = ___1_it;
+		int32_t L_14 = L_13.___EntryIndex;
+		if ((!(((uint32_t)L_12) == ((uint32_t)L_14))))
+		{
+			goto IL_0051;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:824>
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_2;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t* L_18 = V_1;
+		int32_t L_19 = V_3;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4))))) = L_21;
+		goto IL_007b;
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:830>
+		int32_t* L_22 = V_1;
+		int32_t L_23 = V_3;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4)))));
+		V_3 = L_25;
+	}
+
+IL_0051:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:828>
+		int32_t L_26 = V_3;
+		if ((((int32_t)L_26) < ((int32_t)0)))
+		{
+			goto IL_0064;
+		}
+	}
+	{
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_3;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_31 = ___1_it;
+		int32_t L_32 = L_31.___EntryIndex;
+		if ((!(((uint32_t)L_30) == ((uint32_t)L_32))))
+		{
+			goto IL_0049;
+		}
+	}
+
+IL_0064:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:833>
+		int32_t L_33 = V_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:838>
+		int32_t* L_34 = V_1;
+		int32_t L_35 = V_3;
+		intptr_t L_36 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_35,NULL));
+		int32_t* L_37 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_38 = ___1_it;
+		int32_t L_39 = L_38.___EntryIndex;
+		intptr_t L_40 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_39,NULL));
+		int32_t L_41 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_37, ((intptr_t)il2cpp_codegen_multiply(L_40, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_34, ((intptr_t)il2cpp_codegen_multiply(L_36, 4))))) = L_41;
+	}
+
+IL_007b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:842>
+		int32_t* L_42 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_43 = ___1_it;
+		int32_t L_44 = L_43.___EntryIndex;
+		intptr_t L_45 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_44,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		int32_t* L_47;
+		L_47 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_46, NULL);
+		int32_t L_48 = *(L_47);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_42, ((intptr_t)il2cpp_codegen_multiply(L_45, 4))))) = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:843>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t* L_50;
+		L_50 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_49, NULL);
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_51 = ___1_it;
+		int32_t L_52 = L_51.___EntryIndex;
+		*(L_50) = L_52;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:844>
+		return;
+	}
+}
+// Method Definition Index: 114144
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mF02F7DB242187EC5471CFC75CCD349B062FC1E5C (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:891>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___3_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		L_0->___key = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:893>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		int32_t L_3 = L_2->___allocatedIndexLength;
+		if ((((int32_t)L_3) > ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:895>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_4 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_5 = ___3_it;
+		V_2 = (-1);
+		L_5->___NextEntryIndex = (-1);
+		int32_t L_6 = V_2;
+		L_4->___EntryIndex = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:896>
+		InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B* L_7 = ___2_item;
+		il2cpp_codegen_initobj(L_7, sizeof(InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:897>
+		return (bool)0;
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:901>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		NullCheck(L_8);
+		uint8_t* L_9 = L_8->___buckets;
+		V_0 = (int32_t*)L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:902>
+		int32_t L_10;
+		L_10 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_11 = ___0_data;
+		NullCheck(L_11);
+		int32_t L_12 = L_11->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_10&L_12));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:903>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_13 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_14 = ___3_it;
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_1;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t L_18 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4)))));
+		int32_t L_19 = L_18;
+		V_2 = L_19;
+		L_14->___NextEntryIndex = L_19;
+		int32_t L_20 = V_2;
+		L_13->___EntryIndex = L_20;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:904>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_21 = ___0_data;
+		InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B* L_22 = ___2_item;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___3_it;
+		bool L_24;
+		L_24 = UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_mA8424BCBA1D4AF1C528145AFDF6D7E0D6BDF4FB9(L_21, L_22, L_23, NULL);
+		return L_24;
+	}
+}
+// Method Definition Index: 114145
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_mA8424BCBA1D4AF1C528145AFDF6D7E0D6BDF4FB9 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:909>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___2_it;
+		int32_t L_1 = L_0->___NextEntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:910>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_2 = ___2_it;
+		L_2->___NextEntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:911>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_3 = ___2_it;
+		L_3->___EntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:912>
+		InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B* L_4 = ___1_item;
+		il2cpp_codegen_initobj(L_4, sizeof(InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:913>
+		int32_t L_5 = V_0;
+		if ((((int32_t)L_5) < ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		int32_t L_6 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___keyCapacity;
+		if ((((int32_t)L_6) < ((int32_t)L_8)))
+		{
+			goto IL_002b;
+		}
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:915>
+		return (bool)0;
+	}
+
+IL_002b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:918>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_9 = ___0_data;
+		NullCheck(L_9);
+		uint8_t* L_10 = L_9->___next;
+		V_1 = (int32_t*)L_10;
+		goto IL_004b;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:921>
+		int32_t* L_11 = V_1;
+		int32_t L_12 = V_0;
+		intptr_t L_13 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_12,NULL));
+		int32_t L_14 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_11, ((intptr_t)il2cpp_codegen_multiply(L_13, 4)))));
+		V_0 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:922>
+		int32_t L_15 = V_0;
+		if ((((int32_t)L_15) < ((int32_t)0)))
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		int32_t L_16 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		int32_t L_18 = L_17->___keyCapacity;
+		if ((((int32_t)L_16) < ((int32_t)L_18)))
+		{
+			goto IL_004b;
+		}
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:924>
+		return (bool)0;
+	}
+
+IL_004b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:919>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_19 = ___0_data;
+		NullCheck(L_19);
+		uint8_t* L_20 = L_19->___keys;
+		int32_t L_21 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_22;
+		L_22 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_20, L_21, NULL);
+		V_2 = L_22;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___2_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_24 = L_23->___key;
+		bool L_25;
+		L_25 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_2), L_24, NULL);
+		if (!L_25)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:928>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_26 = ___2_it;
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_0;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		L_26->___NextEntryIndex = L_30;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:929>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_31 = ___2_it;
+		int32_t L_32 = V_0;
+		L_31->___EntryIndex = L_32;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:932>
+		InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B* L_33 = ___1_item;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		NullCheck(L_34);
+		uint8_t* L_35 = L_34->___values;
+		int32_t L_36 = V_0;
+		InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B L_37;
+		L_37 = UnsafeUtility_ReadArrayElement_TisInstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B_m736A750F62D9A13A3FFF65BC1596C698C032BA62_inline((void*)L_35, L_36, NULL);
+		*(InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B*)L_33 = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:934>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114146
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_SetValue_m80FB11EC932231A78730D74EE02C07B3D314D2F3 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___1_it, InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B* ___2_item, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:939>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___1_it;
+		int32_t L_1 = L_0->___EntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:940>
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) < ((int32_t)0)))
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___keyCapacity;
+		if ((((int32_t)L_3) < ((int32_t)L_5)))
+		{
+			goto IL_0016;
+		}
+	}
+
+IL_0014:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:942>
+		return (bool)0;
+	}
+
+IL_0016:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:945>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___values;
+		int32_t L_8 = V_0;
+		InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B* L_9 = ___2_item;
+		InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B L_10 = (*(InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B*)L_9);
+		UnsafeUtility_WriteArrayElement_TisInstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B_m0424420FEBF3D36186DDF3DBAC96A0E9C9A47479_inline((void*)L_7, L_8, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:946>
+		return (bool)1;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 114135
+// Method Definition Index: 114136
+// Method Definition Index: 114137
+// Method Definition Index: 114138
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAddAtomic_m33760E187458B289C0C82A8C9B6EA6A2DEB2AA6D (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, int32_t ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:621>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		bool L_2;
+		L_2 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m303CB653CFA0193872E6401C3AB477422600A05E(L_0, L_1, (&V_0), (&V_1), NULL);
+		if (!L_2)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:623>
+		return (bool)0;
+	}
+
+IL_000f:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:627>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		int32_t L_4 = ___3_threadIndex;
+		int32_t L_5;
+		L_5 = UnsafeParallelHashMapBase_2_AllocEntry_m39FE894BA94CE599A88754EA557C94F44D2D1737(L_3, L_4, NULL);
+		V_2 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:630>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___keys;
+		int32_t L_8 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_9 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_7, L_8, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:631>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_10 = ___0_data;
+		NullCheck(L_10);
+		uint8_t* L_11 = L_10->___values;
+		int32_t L_12 = V_2;
+		int32_t L_13 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m5835CBF6969B1FAF4DBB11DB39F73EFD9A9E7F76_inline((void*)L_11, L_12, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:633>
+		int32_t L_14;
+		L_14 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_15 = ___0_data;
+		NullCheck(L_15);
+		int32_t L_16 = L_15->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_14&L_16));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:635>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		uint8_t* L_18 = L_17->___buckets;
+		V_4 = (int32_t*)L_18;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:639>
+		int32_t* L_19 = V_4;
+		int32_t L_20 = V_3;
+		intptr_t L_21 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_20,NULL));
+		int32_t L_22 = V_2;
+		int32_t L_23;
+		L_23 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_19, ((intptr_t)il2cpp_codegen_multiply(L_21, 4)))), L_22, (-1));
+		if ((((int32_t)L_23) == ((int32_t)(-1))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:641>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		NullCheck(L_24);
+		uint8_t* L_25 = L_24->___next;
+		V_5 = (int32_t*)L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:642>
+		V_6 = (-1);
+	}
+
+IL_006a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:649>
+		int32_t* L_26 = V_4;
+		int32_t L_27 = V_3;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))));
+		V_6 = L_29;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:650>
+		int32_t* L_30 = V_5;
+		int32_t L_31 = V_2;
+		intptr_t L_32 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_31,NULL));
+		int32_t L_33 = V_6;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_30, ((intptr_t)il2cpp_codegen_multiply(L_32, 4))))) = L_33;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:653>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_35 = ___1_key;
+		bool L_36;
+		L_36 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m303CB653CFA0193872E6401C3AB477422600A05E(L_34, L_35, (&V_0), (&V_1), NULL);
+		if (!L_36)
+		{
+			goto IL_0095;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:656>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_37 = ___0_data;
+		int32_t L_38 = V_2;
+		int32_t L_39 = ___3_threadIndex;
+		UnsafeParallelHashMapBase_2_FreeEntry_mED21702B3AE4B541003D6FE8B4EA7317604872AE(L_37, L_38, L_39, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:658>
+		return (bool)0;
+	}
+
+IL_0095:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:661>
+		int32_t* L_40 = V_4;
+		int32_t L_41 = V_3;
+		intptr_t L_42 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_41,NULL));
+		int32_t L_43 = V_2;
+		int32_t L_44 = V_6;
+		int32_t L_45;
+		L_45 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_40, ((intptr_t)il2cpp_codegen_multiply(L_42, 4)))), L_43, L_44);
+		int32_t L_46 = V_6;
+		if ((!(((uint32_t)L_45) == ((uint32_t)L_46))))
+		{
+			goto IL_006a;
+		}
+	}
+
+IL_00a8:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:664>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114139
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_AddAtomicMulti_m24E0436DC0F58AC2D90D70A58CC4DE074E5BB772 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, int32_t ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:670>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		int32_t L_1 = ___3_threadIndex;
+		int32_t L_2;
+		L_2 = UnsafeParallelHashMapBase_2_AllocEntry_m39FE894BA94CE599A88754EA557C94F44D2D1737(L_0, L_1, NULL);
+		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:673>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		NullCheck(L_3);
+		uint8_t* L_4 = L_3->___keys;
+		int32_t L_5 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_6 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_4, L_5, L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:674>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		uint8_t* L_8 = L_7->___values;
+		int32_t L_9 = V_0;
+		int32_t L_10 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m5835CBF6969B1FAF4DBB11DB39F73EFD9A9E7F76_inline((void*)L_8, L_9, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:676>
+		int32_t L_11;
+		L_11 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		NullCheck(L_12);
+		int32_t L_13 = L_12->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_11&L_13));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:678>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_14 = ___0_data;
+		NullCheck(L_14);
+		uint8_t* L_15 = L_14->___buckets;
+		V_2 = (int32_t*)L_15;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:681>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_16 = ___0_data;
+		NullCheck(L_16);
+		uint8_t* L_17 = L_16->___next;
+		V_4 = (int32_t*)L_17;
+	}
+
+IL_0046:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:684>
+		int32_t* L_18 = V_2;
+		int32_t L_19 = V_1;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_3 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:685>
+		int32_t* L_22 = V_4;
+		int32_t L_23 = V_0;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = V_3;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4))))) = L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:687>
+		int32_t* L_26 = V_2;
+		int32_t L_27 = V_1;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = V_0;
+		int32_t L_30 = V_3;
+		int32_t L_31;
+		L_31 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))), L_29, L_30);
+		int32_t L_32 = V_3;
+		if ((!(((uint32_t)L_31) == ((uint32_t)L_32))))
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:688>
+		return;
+	}
+}
+// Method Definition Index: 114140
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAdd_mD3C924D725F5D6924274F8EB107C6F0A00415904 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, int32_t ___2_item, bool ___3_isMultiHashMap, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___4_allocation, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit);
+	int32_t V_0 = 0;
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t* V_3 = NULL;
+	int32_t V_4 = 0;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	int32_t V_7 = 0;
+	int32_t V_8 = 0;
+	int32_t V_9 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:695>
+		bool L_0 = ___3_isMultiHashMap;
+		if (L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_1 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_2 = ___1_key;
+		bool L_3;
+		L_3 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m303CB653CFA0193872E6401C3AB477422600A05E(L_1, L_2, (&V_0), (&V_1), NULL);
+		if (L_3)
+		{
+			goto IL_0162;
+		}
+	}
+
+IL_0013:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:701>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___allocatedIndexLength;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___keyCapacity;
+		if ((((int32_t)L_5) < ((int32_t)L_7)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		int32_t* L_9;
+		L_9 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_8, NULL);
+		int32_t L_10 = *(L_9);
+		if ((((int32_t)L_10) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:703>
+		CHECKED_LOCAL_INIT(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit,(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_11;
+		L_11 = JobsUtility_get_ThreadIndexCount_mACE01CF323EEA395955468DBF3138A5447879526(NULL);
+		V_6 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		V_7 = 1;
+		goto IL_0097;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:706>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		int32_t* L_13;
+		L_13 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_12, NULL);
+		int32_t L_14 = V_7;
+		intptr_t L_15 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_14, ((int32_t)16))),NULL));
+		int32_t L_16 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_13, ((intptr_t)il2cpp_codegen_multiply(L_15, 4)))));
+		if ((((int32_t)L_16) < ((int32_t)0)))
+		{
+			goto IL_0091;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:708>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		int32_t* L_18;
+		L_18 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_17, NULL);
+		int32_t L_19 = V_7;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_19, ((int32_t)16))),NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_2 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:709>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_22 = ___0_data;
+		NullCheck(L_22);
+		uint8_t* L_23 = L_22->___next;
+		V_3 = (int32_t*)L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:710>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		int32_t* L_25;
+		L_25 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_24, NULL);
+		int32_t L_26 = V_7;
+		intptr_t L_27 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_26, ((int32_t)16))),NULL));
+		int32_t* L_28 = V_3;
+		int32_t L_29 = V_2;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t L_31 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_25, ((intptr_t)il2cpp_codegen_multiply(L_27, 4))))) = L_31;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:711>
+		int32_t* L_32 = V_3;
+		int32_t L_33 = V_2;
+		intptr_t L_34 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_33,NULL));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_32, ((intptr_t)il2cpp_codegen_multiply(L_34, 4))))) = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:712>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_35 = ___0_data;
+		int32_t* L_36;
+		L_36 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_35, NULL);
+		int32_t L_37 = V_2;
+		*(L_36) = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:713>
+		goto IL_009d;
+	}
+
+IL_0091:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_38 = V_7;
+		V_7 = ((int32_t)il2cpp_codegen_add(L_38, 1));
+	}
+
+IL_0097:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_39 = V_7;
+		int32_t L_40 = V_6;
+		if ((((int32_t)L_39) < ((int32_t)L_40)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_009d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:717>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_41 = ___0_data;
+		int32_t* L_42;
+		L_42 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_41, NULL);
+		int32_t L_43 = *(L_42);
+		if ((((int32_t)L_43) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:719>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_44 = ___0_data;
+		NullCheck(L_44);
+		int32_t L_45 = L_44->___keyCapacity;
+		if ((!(((uint32_t)L_45) == ((uint32_t)((int32_t)1073741823)))))
+		{
+			goto IL_00b6;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:721>
+		return (bool)0;
+	}
+
+IL_00b6:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:724>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		NullCheck(L_46);
+		int32_t L_47 = L_46->___keyCapacity;
+		int32_t L_48;
+		L_48 = UnsafeParallelHashMapData_GrowCapacity_m6E0EA2E9EE0A62622C294168DE5E971FDAB37FC6(L_47, NULL);
+		V_8 = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:725>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t L_50 = V_8;
+		int32_t L_51 = V_8;
+		int64_t L_52;
+		L_52 = UnsafeParallelHashMapData_GetBucketSize_m0BDD781341A8273DAE2364FC171828DFD42F7FEE(L_51, NULL);
+		AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A L_53 = ___4_allocation;
+		UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m1674FCBB4E801C3661CAF093B9A67372E941D6CA(L_49, L_50, L_52, L_53, NULL);
+	}
+
+IL_00d4:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:729>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_54 = ___0_data;
+		int32_t* L_55;
+		L_55 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_54, NULL);
+		int32_t L_56 = *(L_55);
+		V_2 = L_56;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:731>
+		int32_t L_57 = V_2;
+		if ((((int32_t)L_57) < ((int32_t)0)))
+		{
+			goto IL_00f5;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:733>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_58 = ___0_data;
+		int32_t* L_59;
+		L_59 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_58, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_60 = ___0_data;
+		NullCheck(L_60);
+		uint8_t* L_61 = L_60->___next;
+		int32_t L_62 = V_2;
+		intptr_t L_63 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_62,NULL));
+		int32_t L_64 = *(((int32_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_61, ((intptr_t)il2cpp_codegen_multiply(L_63, 4))))));
+		*(L_59) = L_64;
+		goto IL_0107;
+	}
+
+IL_00f5:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:737>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_65 = ___0_data;
+		NullCheck(L_65);
+		int32_t* L_66 = (int32_t*)(&L_65->___allocatedIndexLength);
+		int32_t* L_67 = L_66;
+		int32_t L_68 = *(L_67);
+		V_9 = L_68;
+		int32_t L_69 = V_9;
+		*(L_67) = ((int32_t)il2cpp_codegen_add(L_69, 1));
+		int32_t L_70 = V_9;
+		V_2 = L_70;
+	}
+
+IL_0107:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:743>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_71 = ___0_data;
+		NullCheck(L_71);
+		uint8_t* L_72 = L_71->___keys;
+		int32_t L_73 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_74 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_72, L_73, L_74, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:744>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_75 = ___0_data;
+		NullCheck(L_75);
+		uint8_t* L_76 = L_75->___values;
+		int32_t L_77 = V_2;
+		int32_t L_78 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m5835CBF6969B1FAF4DBB11DB39F73EFD9A9E7F76_inline((void*)L_76, L_77, L_78, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:746>
+		int32_t L_79;
+		L_79 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_80 = ___0_data;
+		NullCheck(L_80);
+		int32_t L_81 = L_80->___bucketCapacityMask;
+		V_4 = ((int32_t)(L_79&L_81));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:748>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_82 = ___0_data;
+		NullCheck(L_82);
+		uint8_t* L_83 = L_82->___buckets;
+		V_5 = (int32_t*)L_83;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:749>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_84 = ___0_data;
+		NullCheck(L_84);
+		uint8_t* L_85 = L_84->___next;
+		V_3 = (int32_t*)L_85;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:750>
+		int32_t* L_86 = V_3;
+		int32_t L_87 = V_2;
+		intptr_t L_88 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_87,NULL));
+		int32_t* L_89 = V_5;
+		int32_t L_90 = V_4;
+		intptr_t L_91 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_90,NULL));
+		int32_t L_92 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_89, ((intptr_t)il2cpp_codegen_multiply(L_91, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_86, ((intptr_t)il2cpp_codegen_multiply(L_88, 4))))) = L_92;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:751>
+		int32_t* L_93 = V_5;
+		int32_t L_94 = V_4;
+		intptr_t L_95 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_94,NULL));
+		int32_t L_96 = V_2;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_93, ((intptr_t)il2cpp_codegen_multiply(L_95, 4))))) = L_96;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:753>
+		return (bool)1;
+	}
+
+IL_0162:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:756>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 114141
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UnsafeParallelHashMapBase_2_Remove_m3554B6454ECC00E6C0FFE4A42CF0B14C4761AD0F (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, bool ___2_isMultiHashMap, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	int32_t V_5 = 0;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:761>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		int32_t L_1 = L_0->___keyCapacity;
+		if (L_1)
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:763>
+		return 0;
+	}
+
+IL_000a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:766>
+		V_0 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:769>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___buckets;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:770>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		uint8_t* L_5 = L_4->___next;
+		V_2 = (int32_t*)L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:771>
+		int32_t L_6;
+		L_6 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_6&L_8));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:772>
+		V_4 = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:773>
+		int32_t* L_9 = V_1;
+		int32_t L_10 = V_3;
+		intptr_t L_11 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_10,NULL));
+		int32_t L_12 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_9, ((intptr_t)il2cpp_codegen_multiply(L_11, 4)))));
+		V_5 = L_12;
+		goto IL_00bb;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:777>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_13 = ___0_data;
+		NullCheck(L_13);
+		uint8_t* L_14 = L_13->___keys;
+		int32_t L_15 = V_5;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_16;
+		L_16 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_14, L_15, NULL);
+		V_6 = L_16;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_17 = ___1_key;
+		bool L_18;
+		L_18 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_6), L_17, NULL);
+		if (!L_18)
+		{
+			goto IL_00ad;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:779>
+		int32_t L_19 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:782>
+		int32_t L_20 = V_4;
+		if ((((int32_t)L_20) >= ((int32_t)0)))
+		{
+			goto IL_0076;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:784>
+		int32_t* L_21 = V_1;
+		int32_t L_22 = V_3;
+		intptr_t L_23 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_22,NULL));
+		int32_t* L_24 = V_2;
+		int32_t L_25 = V_5;
+		intptr_t L_26 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_25,NULL));
+		int32_t L_27 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_24, ((intptr_t)il2cpp_codegen_multiply(L_26, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_21, ((intptr_t)il2cpp_codegen_multiply(L_23, 4))))) = L_27;
+		goto IL_0086;
+	}
+
+IL_0076:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:788>
+		int32_t* L_28 = V_2;
+		int32_t L_29 = V_4;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t* L_31 = V_2;
+		int32_t L_32 = V_5;
+		intptr_t L_33 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_32,NULL));
+		int32_t L_34 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_31, ((intptr_t)il2cpp_codegen_multiply(L_33, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4))))) = L_34;
+	}
+
+IL_0086:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:792>
+		int32_t* L_35 = V_2;
+		int32_t L_36 = V_5;
+		intptr_t L_37 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_36,NULL));
+		int32_t L_38 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_35, ((intptr_t)il2cpp_codegen_multiply(L_37, 4)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:793>
+		int32_t* L_39 = V_2;
+		int32_t L_40 = V_5;
+		intptr_t L_41 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_40,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_42 = ___0_data;
+		int32_t* L_43;
+		L_43 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_42, NULL);
+		int32_t L_44 = *(L_43);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_39, ((intptr_t)il2cpp_codegen_multiply(L_41, 4))))) = L_44;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:794>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_45 = ___0_data;
+		int32_t* L_46;
+		L_46 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_45, NULL);
+		int32_t L_47 = V_5;
+		*(L_46) = L_47;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:795>
+		V_5 = L_38;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:798>
+		bool L_48 = ___2_isMultiHashMap;
+		if (L_48)
+		{
+			goto IL_00bb;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:800>
+		goto IL_00cd;
+	}
+
+IL_00ad:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:805>
+		int32_t L_49 = V_5;
+		V_4 = L_49;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:806>
+		int32_t* L_50 = V_2;
+		int32_t L_51 = V_5;
+		intptr_t L_52 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_51,NULL));
+		int32_t L_53 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_50, ((intptr_t)il2cpp_codegen_multiply(L_52, 4)))));
+		V_5 = L_53;
+	}
+
+IL_00bb:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:775>
+		int32_t L_54 = V_5;
+		if ((((int32_t)L_54) < ((int32_t)0)))
+		{
+			goto IL_00cd;
+		}
+	}
+	{
+		int32_t L_55 = V_5;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_56 = ___0_data;
+		NullCheck(L_56);
+		int32_t L_57 = L_56->___keyCapacity;
+		if ((((int32_t)L_55) < ((int32_t)L_57)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_00cd:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:810>
+		int32_t L_58 = V_0;
+		return L_58;
+	}
+}
+// Method Definition Index: 114142
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_Remove_m02E4EB202AE89EF5C13546DE5E825A63E42AD2B6 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A ___1_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t* V_1 = NULL;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:816>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		uint8_t* L_1 = L_0->___buckets;
+		V_0 = (int32_t*)L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:817>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___next;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:818>
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* L_4 = (EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8*)(&(&___1_it)->___key);
+		int32_t L_5;
+		L_5 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410(L_4, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___bucketCapacityMask;
+		V_2 = ((int32_t)(L_5&L_7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:820>
+		int32_t* L_8 = V_0;
+		int32_t L_9 = V_2;
+		intptr_t L_10 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_9,NULL));
+		int32_t L_11 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_8, ((intptr_t)il2cpp_codegen_multiply(L_10, 4)))));
+		V_3 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:822>
+		int32_t L_12 = V_3;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_13 = ___1_it;
+		int32_t L_14 = L_13.___EntryIndex;
+		if ((!(((uint32_t)L_12) == ((uint32_t)L_14))))
+		{
+			goto IL_0051;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:824>
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_2;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t* L_18 = V_1;
+		int32_t L_19 = V_3;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4))))) = L_21;
+		goto IL_007b;
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:830>
+		int32_t* L_22 = V_1;
+		int32_t L_23 = V_3;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4)))));
+		V_3 = L_25;
+	}
+
+IL_0051:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:828>
+		int32_t L_26 = V_3;
+		if ((((int32_t)L_26) < ((int32_t)0)))
+		{
+			goto IL_0064;
+		}
+	}
+	{
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_3;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_31 = ___1_it;
+		int32_t L_32 = L_31.___EntryIndex;
+		if ((!(((uint32_t)L_30) == ((uint32_t)L_32))))
+		{
+			goto IL_0049;
+		}
+	}
+
+IL_0064:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:833>
+		int32_t L_33 = V_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:838>
+		int32_t* L_34 = V_1;
+		int32_t L_35 = V_3;
+		intptr_t L_36 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_35,NULL));
+		int32_t* L_37 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_38 = ___1_it;
+		int32_t L_39 = L_38.___EntryIndex;
+		intptr_t L_40 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_39,NULL));
+		int32_t L_41 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_37, ((intptr_t)il2cpp_codegen_multiply(L_40, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_34, ((intptr_t)il2cpp_codegen_multiply(L_36, 4))))) = L_41;
+	}
+
+IL_007b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:842>
+		int32_t* L_42 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_43 = ___1_it;
+		int32_t L_44 = L_43.___EntryIndex;
+		intptr_t L_45 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_44,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		int32_t* L_47;
+		L_47 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_46, NULL);
+		int32_t L_48 = *(L_47);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_42, ((intptr_t)il2cpp_codegen_multiply(L_45, 4))))) = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:843>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t* L_50;
+		L_50 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_49, NULL);
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_51 = ___1_it;
+		int32_t L_52 = L_51.___EntryIndex;
+		*(L_50) = L_52;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:844>
+		return;
+	}
+}
+// Method Definition Index: 114144
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m303CB653CFA0193872E6401C3AB477422600A05E (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, int32_t* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:891>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___3_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		L_0->___key = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:893>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		int32_t L_3 = L_2->___allocatedIndexLength;
+		if ((((int32_t)L_3) > ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:895>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_4 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_5 = ___3_it;
+		V_2 = (-1);
+		L_5->___NextEntryIndex = (-1);
+		int32_t L_6 = V_2;
+		L_4->___EntryIndex = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:896>
+		int32_t* L_7 = ___2_item;
+		il2cpp_codegen_initobj(L_7, sizeof(int32_t));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:897>
+		return (bool)0;
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:901>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		NullCheck(L_8);
+		uint8_t* L_9 = L_8->___buckets;
+		V_0 = (int32_t*)L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:902>
+		int32_t L_10;
+		L_10 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_11 = ___0_data;
+		NullCheck(L_11);
+		int32_t L_12 = L_11->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_10&L_12));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:903>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_13 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_14 = ___3_it;
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_1;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t L_18 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4)))));
+		int32_t L_19 = L_18;
+		V_2 = L_19;
+		L_14->___NextEntryIndex = L_19;
+		int32_t L_20 = V_2;
+		L_13->___EntryIndex = L_20;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:904>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_21 = ___0_data;
+		int32_t* L_22 = ___2_item;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___3_it;
+		bool L_24;
+		L_24 = UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_mA06ED1EE42B9D717F157327DA313CD566044415B(L_21, L_22, L_23, NULL);
+		return L_24;
+	}
+}
+// Method Definition Index: 114145
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_mA06ED1EE42B9D717F157327DA313CD566044415B (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, int32_t* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:909>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___2_it;
+		int32_t L_1 = L_0->___NextEntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:910>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_2 = ___2_it;
+		L_2->___NextEntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:911>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_3 = ___2_it;
+		L_3->___EntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:912>
+		int32_t* L_4 = ___1_item;
+		il2cpp_codegen_initobj(L_4, sizeof(int32_t));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:913>
+		int32_t L_5 = V_0;
+		if ((((int32_t)L_5) < ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		int32_t L_6 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___keyCapacity;
+		if ((((int32_t)L_6) < ((int32_t)L_8)))
+		{
+			goto IL_002b;
+		}
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:915>
+		return (bool)0;
+	}
+
+IL_002b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:918>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_9 = ___0_data;
+		NullCheck(L_9);
+		uint8_t* L_10 = L_9->___next;
+		V_1 = (int32_t*)L_10;
+		goto IL_004b;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:921>
+		int32_t* L_11 = V_1;
+		int32_t L_12 = V_0;
+		intptr_t L_13 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_12,NULL));
+		int32_t L_14 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_11, ((intptr_t)il2cpp_codegen_multiply(L_13, 4)))));
+		V_0 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:922>
+		int32_t L_15 = V_0;
+		if ((((int32_t)L_15) < ((int32_t)0)))
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		int32_t L_16 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		int32_t L_18 = L_17->___keyCapacity;
+		if ((((int32_t)L_16) < ((int32_t)L_18)))
+		{
+			goto IL_004b;
+		}
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:924>
+		return (bool)0;
+	}
+
+IL_004b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:919>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_19 = ___0_data;
+		NullCheck(L_19);
+		uint8_t* L_20 = L_19->___keys;
+		int32_t L_21 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_22;
+		L_22 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_20, L_21, NULL);
+		V_2 = L_22;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___2_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_24 = L_23->___key;
+		bool L_25;
+		L_25 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_2), L_24, NULL);
+		if (!L_25)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:928>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_26 = ___2_it;
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_0;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		L_26->___NextEntryIndex = L_30;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:929>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_31 = ___2_it;
+		int32_t L_32 = V_0;
+		L_31->___EntryIndex = L_32;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:932>
+		int32_t* L_33 = ___1_item;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		NullCheck(L_34);
+		uint8_t* L_35 = L_34->___values;
+		int32_t L_36 = V_0;
+		int32_t L_37;
+		L_37 = UnsafeUtility_ReadArrayElement_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m1F4F087E5CA558F8696DD081979FB6367B1F6BED_inline((void*)L_35, L_36, NULL);
+		*(int32_t*)L_33 = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:934>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114146
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_SetValue_m5260BC670C1DB22CB6FE71319094E1282A63CE2F (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___1_it, int32_t* ___2_item, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:939>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___1_it;
+		int32_t L_1 = L_0->___EntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:940>
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) < ((int32_t)0)))
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___keyCapacity;
+		if ((((int32_t)L_3) < ((int32_t)L_5)))
+		{
+			goto IL_0016;
+		}
+	}
+
+IL_0014:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:942>
+		return (bool)0;
+	}
+
+IL_0016:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:945>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___values;
+		int32_t L_8 = V_0;
+		int32_t* L_9 = ___2_item;
+		int32_t L_10 = (*(int32_t*)L_9);
+		UnsafeUtility_WriteArrayElement_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m5835CBF6969B1FAF4DBB11DB39F73EFD9A9E7F76_inline((void*)L_7, L_8, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:946>
+		return (bool)1;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 114135
+// Method Definition Index: 114136
+// Method Definition Index: 114137
+// Method Definition Index: 114138
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAddAtomic_m3891A19B414DFFF8FF0B0A159F25A558DC950A65 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:621>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		bool L_2;
+		L_2 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m076BC1A2C43C90C3B6339E113229C2F57B68F9FA(L_0, L_1, (&V_0), (&V_1), NULL);
+		if (!L_2)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:623>
+		return (bool)0;
+	}
+
+IL_000f:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:627>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		int32_t L_4 = ___3_threadIndex;
+		int32_t L_5;
+		L_5 = UnsafeParallelHashMapBase_2_AllocEntry_m6CF6F9E1D5CA27DBCA20CD120609F242999F4FE2(L_3, L_4, NULL);
+		V_2 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:630>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___keys;
+		int32_t L_8 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_9 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_7, L_8, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:631>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_10 = ___0_data;
+		NullCheck(L_10);
+		uint8_t* L_11 = L_10->___values;
+		int32_t L_12 = V_2;
+		MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 L_13 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisMeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254_m3EF22E77FD89D3F173F2765EB48D7B5444253A4A_inline((void*)L_11, L_12, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:633>
+		int32_t L_14;
+		L_14 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_15 = ___0_data;
+		NullCheck(L_15);
+		int32_t L_16 = L_15->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_14&L_16));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:635>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		uint8_t* L_18 = L_17->___buckets;
+		V_4 = (int32_t*)L_18;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:639>
+		int32_t* L_19 = V_4;
+		int32_t L_20 = V_3;
+		intptr_t L_21 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_20,NULL));
+		int32_t L_22 = V_2;
+		int32_t L_23;
+		L_23 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_19, ((intptr_t)il2cpp_codegen_multiply(L_21, 4)))), L_22, (-1));
+		if ((((int32_t)L_23) == ((int32_t)(-1))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:641>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		NullCheck(L_24);
+		uint8_t* L_25 = L_24->___next;
+		V_5 = (int32_t*)L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:642>
+		V_6 = (-1);
+	}
+
+IL_006a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:649>
+		int32_t* L_26 = V_4;
+		int32_t L_27 = V_3;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))));
+		V_6 = L_29;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:650>
+		int32_t* L_30 = V_5;
+		int32_t L_31 = V_2;
+		intptr_t L_32 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_31,NULL));
+		int32_t L_33 = V_6;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_30, ((intptr_t)il2cpp_codegen_multiply(L_32, 4))))) = L_33;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:653>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_35 = ___1_key;
+		bool L_36;
+		L_36 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m076BC1A2C43C90C3B6339E113229C2F57B68F9FA(L_34, L_35, (&V_0), (&V_1), NULL);
+		if (!L_36)
+		{
+			goto IL_0095;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:656>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_37 = ___0_data;
+		int32_t L_38 = V_2;
+		int32_t L_39 = ___3_threadIndex;
+		UnsafeParallelHashMapBase_2_FreeEntry_mE150F8914132C089DC8391927B15A1A81A5A9013(L_37, L_38, L_39, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:658>
+		return (bool)0;
+	}
+
+IL_0095:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:661>
+		int32_t* L_40 = V_4;
+		int32_t L_41 = V_3;
+		intptr_t L_42 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_41,NULL));
+		int32_t L_43 = V_2;
+		int32_t L_44 = V_6;
+		int32_t L_45;
+		L_45 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_40, ((intptr_t)il2cpp_codegen_multiply(L_42, 4)))), L_43, L_44);
+		int32_t L_46 = V_6;
+		if ((!(((uint32_t)L_45) == ((uint32_t)L_46))))
+		{
+			goto IL_006a;
+		}
+	}
+
+IL_00a8:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:664>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114139
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_AddAtomicMulti_m288E6E059AC1EAE60BA1EB4F967AAB367218E161 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:670>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		int32_t L_1 = ___3_threadIndex;
+		int32_t L_2;
+		L_2 = UnsafeParallelHashMapBase_2_AllocEntry_m6CF6F9E1D5CA27DBCA20CD120609F242999F4FE2(L_0, L_1, NULL);
+		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:673>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		NullCheck(L_3);
+		uint8_t* L_4 = L_3->___keys;
+		int32_t L_5 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_6 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_4, L_5, L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:674>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		uint8_t* L_8 = L_7->___values;
+		int32_t L_9 = V_0;
+		MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 L_10 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisMeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254_m3EF22E77FD89D3F173F2765EB48D7B5444253A4A_inline((void*)L_8, L_9, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:676>
+		int32_t L_11;
+		L_11 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		NullCheck(L_12);
+		int32_t L_13 = L_12->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_11&L_13));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:678>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_14 = ___0_data;
+		NullCheck(L_14);
+		uint8_t* L_15 = L_14->___buckets;
+		V_2 = (int32_t*)L_15;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:681>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_16 = ___0_data;
+		NullCheck(L_16);
+		uint8_t* L_17 = L_16->___next;
+		V_4 = (int32_t*)L_17;
+	}
+
+IL_0046:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:684>
+		int32_t* L_18 = V_2;
+		int32_t L_19 = V_1;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_3 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:685>
+		int32_t* L_22 = V_4;
+		int32_t L_23 = V_0;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = V_3;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4))))) = L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:687>
+		int32_t* L_26 = V_2;
+		int32_t L_27 = V_1;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = V_0;
+		int32_t L_30 = V_3;
+		int32_t L_31;
+		L_31 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))), L_29, L_30);
+		int32_t L_32 = V_3;
+		if ((!(((uint32_t)L_31) == ((uint32_t)L_32))))
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:688>
+		return;
+	}
+}
+// Method Definition Index: 114140
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAdd_m906C82E6F033465FF43A2111E32AD7C505454DA2 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 ___2_item, bool ___3_isMultiHashMap, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___4_allocation, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit);
+	MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t* V_3 = NULL;
+	int32_t V_4 = 0;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	int32_t V_7 = 0;
+	int32_t V_8 = 0;
+	int32_t V_9 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:695>
+		bool L_0 = ___3_isMultiHashMap;
+		if (L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_1 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_2 = ___1_key;
+		bool L_3;
+		L_3 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m076BC1A2C43C90C3B6339E113229C2F57B68F9FA(L_1, L_2, (&V_0), (&V_1), NULL);
+		if (L_3)
+		{
+			goto IL_0162;
+		}
+	}
+
+IL_0013:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:701>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___allocatedIndexLength;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___keyCapacity;
+		if ((((int32_t)L_5) < ((int32_t)L_7)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		int32_t* L_9;
+		L_9 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_8, NULL);
+		int32_t L_10 = *(L_9);
+		if ((((int32_t)L_10) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:703>
+		CHECKED_LOCAL_INIT(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit,(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_11;
+		L_11 = JobsUtility_get_ThreadIndexCount_mACE01CF323EEA395955468DBF3138A5447879526(NULL);
+		V_6 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		V_7 = 1;
+		goto IL_0097;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:706>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		int32_t* L_13;
+		L_13 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_12, NULL);
+		int32_t L_14 = V_7;
+		intptr_t L_15 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_14, ((int32_t)16))),NULL));
+		int32_t L_16 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_13, ((intptr_t)il2cpp_codegen_multiply(L_15, 4)))));
+		if ((((int32_t)L_16) < ((int32_t)0)))
+		{
+			goto IL_0091;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:708>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		int32_t* L_18;
+		L_18 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_17, NULL);
+		int32_t L_19 = V_7;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_19, ((int32_t)16))),NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_2 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:709>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_22 = ___0_data;
+		NullCheck(L_22);
+		uint8_t* L_23 = L_22->___next;
+		V_3 = (int32_t*)L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:710>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		int32_t* L_25;
+		L_25 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_24, NULL);
+		int32_t L_26 = V_7;
+		intptr_t L_27 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_26, ((int32_t)16))),NULL));
+		int32_t* L_28 = V_3;
+		int32_t L_29 = V_2;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t L_31 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_25, ((intptr_t)il2cpp_codegen_multiply(L_27, 4))))) = L_31;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:711>
+		int32_t* L_32 = V_3;
+		int32_t L_33 = V_2;
+		intptr_t L_34 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_33,NULL));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_32, ((intptr_t)il2cpp_codegen_multiply(L_34, 4))))) = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:712>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_35 = ___0_data;
+		int32_t* L_36;
+		L_36 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_35, NULL);
+		int32_t L_37 = V_2;
+		*(L_36) = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:713>
+		goto IL_009d;
+	}
+
+IL_0091:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_38 = V_7;
+		V_7 = ((int32_t)il2cpp_codegen_add(L_38, 1));
+	}
+
+IL_0097:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_39 = V_7;
+		int32_t L_40 = V_6;
+		if ((((int32_t)L_39) < ((int32_t)L_40)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_009d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:717>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_41 = ___0_data;
+		int32_t* L_42;
+		L_42 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_41, NULL);
+		int32_t L_43 = *(L_42);
+		if ((((int32_t)L_43) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:719>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_44 = ___0_data;
+		NullCheck(L_44);
+		int32_t L_45 = L_44->___keyCapacity;
+		if ((!(((uint32_t)L_45) == ((uint32_t)((int32_t)1073741823)))))
+		{
+			goto IL_00b6;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:721>
+		return (bool)0;
+	}
+
+IL_00b6:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:724>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		NullCheck(L_46);
+		int32_t L_47 = L_46->___keyCapacity;
+		int32_t L_48;
+		L_48 = UnsafeParallelHashMapData_GrowCapacity_m6E0EA2E9EE0A62622C294168DE5E971FDAB37FC6(L_47, NULL);
+		V_8 = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:725>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t L_50 = V_8;
+		int32_t L_51 = V_8;
+		int64_t L_52;
+		L_52 = UnsafeParallelHashMapData_GetBucketSize_m0BDD781341A8273DAE2364FC171828DFD42F7FEE(L_51, NULL);
+		AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A L_53 = ___4_allocation;
+		UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisMeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254_mD6C363BA4ACB7A36E053FC0053548C1A416301BA(L_49, L_50, L_52, L_53, NULL);
+	}
+
+IL_00d4:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:729>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_54 = ___0_data;
+		int32_t* L_55;
+		L_55 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_54, NULL);
+		int32_t L_56 = *(L_55);
+		V_2 = L_56;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:731>
+		int32_t L_57 = V_2;
+		if ((((int32_t)L_57) < ((int32_t)0)))
+		{
+			goto IL_00f5;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:733>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_58 = ___0_data;
+		int32_t* L_59;
+		L_59 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_58, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_60 = ___0_data;
+		NullCheck(L_60);
+		uint8_t* L_61 = L_60->___next;
+		int32_t L_62 = V_2;
+		intptr_t L_63 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_62,NULL));
+		int32_t L_64 = *(((int32_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_61, ((intptr_t)il2cpp_codegen_multiply(L_63, 4))))));
+		*(L_59) = L_64;
+		goto IL_0107;
+	}
+
+IL_00f5:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:737>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_65 = ___0_data;
+		NullCheck(L_65);
+		int32_t* L_66 = (int32_t*)(&L_65->___allocatedIndexLength);
+		int32_t* L_67 = L_66;
+		int32_t L_68 = *(L_67);
+		V_9 = L_68;
+		int32_t L_69 = V_9;
+		*(L_67) = ((int32_t)il2cpp_codegen_add(L_69, 1));
+		int32_t L_70 = V_9;
+		V_2 = L_70;
+	}
+
+IL_0107:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:743>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_71 = ___0_data;
+		NullCheck(L_71);
+		uint8_t* L_72 = L_71->___keys;
+		int32_t L_73 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_74 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_72, L_73, L_74, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:744>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_75 = ___0_data;
+		NullCheck(L_75);
+		uint8_t* L_76 = L_75->___values;
+		int32_t L_77 = V_2;
+		MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 L_78 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisMeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254_m3EF22E77FD89D3F173F2765EB48D7B5444253A4A_inline((void*)L_76, L_77, L_78, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:746>
+		int32_t L_79;
+		L_79 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_80 = ___0_data;
+		NullCheck(L_80);
+		int32_t L_81 = L_80->___bucketCapacityMask;
+		V_4 = ((int32_t)(L_79&L_81));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:748>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_82 = ___0_data;
+		NullCheck(L_82);
+		uint8_t* L_83 = L_82->___buckets;
+		V_5 = (int32_t*)L_83;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:749>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_84 = ___0_data;
+		NullCheck(L_84);
+		uint8_t* L_85 = L_84->___next;
+		V_3 = (int32_t*)L_85;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:750>
+		int32_t* L_86 = V_3;
+		int32_t L_87 = V_2;
+		intptr_t L_88 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_87,NULL));
+		int32_t* L_89 = V_5;
+		int32_t L_90 = V_4;
+		intptr_t L_91 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_90,NULL));
+		int32_t L_92 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_89, ((intptr_t)il2cpp_codegen_multiply(L_91, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_86, ((intptr_t)il2cpp_codegen_multiply(L_88, 4))))) = L_92;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:751>
+		int32_t* L_93 = V_5;
+		int32_t L_94 = V_4;
+		intptr_t L_95 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_94,NULL));
+		int32_t L_96 = V_2;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_93, ((intptr_t)il2cpp_codegen_multiply(L_95, 4))))) = L_96;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:753>
+		return (bool)1;
+	}
+
+IL_0162:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:756>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 114141
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UnsafeParallelHashMapBase_2_Remove_mCED09609A783F8CEB7A859110664E81D6623BB31 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, bool ___2_isMultiHashMap, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	int32_t V_5 = 0;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:761>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		int32_t L_1 = L_0->___keyCapacity;
+		if (L_1)
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:763>
+		return 0;
+	}
+
+IL_000a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:766>
+		V_0 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:769>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___buckets;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:770>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		uint8_t* L_5 = L_4->___next;
+		V_2 = (int32_t*)L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:771>
+		int32_t L_6;
+		L_6 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_6&L_8));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:772>
+		V_4 = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:773>
+		int32_t* L_9 = V_1;
+		int32_t L_10 = V_3;
+		intptr_t L_11 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_10,NULL));
+		int32_t L_12 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_9, ((intptr_t)il2cpp_codegen_multiply(L_11, 4)))));
+		V_5 = L_12;
+		goto IL_00bb;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:777>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_13 = ___0_data;
+		NullCheck(L_13);
+		uint8_t* L_14 = L_13->___keys;
+		int32_t L_15 = V_5;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_16;
+		L_16 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_14, L_15, NULL);
+		V_6 = L_16;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_17 = ___1_key;
+		bool L_18;
+		L_18 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_6), L_17, NULL);
+		if (!L_18)
+		{
+			goto IL_00ad;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:779>
+		int32_t L_19 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:782>
+		int32_t L_20 = V_4;
+		if ((((int32_t)L_20) >= ((int32_t)0)))
+		{
+			goto IL_0076;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:784>
+		int32_t* L_21 = V_1;
+		int32_t L_22 = V_3;
+		intptr_t L_23 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_22,NULL));
+		int32_t* L_24 = V_2;
+		int32_t L_25 = V_5;
+		intptr_t L_26 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_25,NULL));
+		int32_t L_27 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_24, ((intptr_t)il2cpp_codegen_multiply(L_26, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_21, ((intptr_t)il2cpp_codegen_multiply(L_23, 4))))) = L_27;
+		goto IL_0086;
+	}
+
+IL_0076:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:788>
+		int32_t* L_28 = V_2;
+		int32_t L_29 = V_4;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t* L_31 = V_2;
+		int32_t L_32 = V_5;
+		intptr_t L_33 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_32,NULL));
+		int32_t L_34 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_31, ((intptr_t)il2cpp_codegen_multiply(L_33, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4))))) = L_34;
+	}
+
+IL_0086:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:792>
+		int32_t* L_35 = V_2;
+		int32_t L_36 = V_5;
+		intptr_t L_37 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_36,NULL));
+		int32_t L_38 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_35, ((intptr_t)il2cpp_codegen_multiply(L_37, 4)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:793>
+		int32_t* L_39 = V_2;
+		int32_t L_40 = V_5;
+		intptr_t L_41 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_40,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_42 = ___0_data;
+		int32_t* L_43;
+		L_43 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_42, NULL);
+		int32_t L_44 = *(L_43);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_39, ((intptr_t)il2cpp_codegen_multiply(L_41, 4))))) = L_44;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:794>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_45 = ___0_data;
+		int32_t* L_46;
+		L_46 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_45, NULL);
+		int32_t L_47 = V_5;
+		*(L_46) = L_47;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:795>
+		V_5 = L_38;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:798>
+		bool L_48 = ___2_isMultiHashMap;
+		if (L_48)
+		{
+			goto IL_00bb;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:800>
+		goto IL_00cd;
+	}
+
+IL_00ad:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:805>
+		int32_t L_49 = V_5;
+		V_4 = L_49;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:806>
+		int32_t* L_50 = V_2;
+		int32_t L_51 = V_5;
+		intptr_t L_52 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_51,NULL));
+		int32_t L_53 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_50, ((intptr_t)il2cpp_codegen_multiply(L_52, 4)))));
+		V_5 = L_53;
+	}
+
+IL_00bb:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:775>
+		int32_t L_54 = V_5;
+		if ((((int32_t)L_54) < ((int32_t)0)))
+		{
+			goto IL_00cd;
+		}
+	}
+	{
+		int32_t L_55 = V_5;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_56 = ___0_data;
+		NullCheck(L_56);
+		int32_t L_57 = L_56->___keyCapacity;
+		if ((((int32_t)L_55) < ((int32_t)L_57)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_00cd:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:810>
+		int32_t L_58 = V_0;
+		return L_58;
+	}
+}
+// Method Definition Index: 114142
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_Remove_mA777DEAE54AE6502252A4731F6C600EF2DC8456C (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A ___1_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t* V_1 = NULL;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:816>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		uint8_t* L_1 = L_0->___buckets;
+		V_0 = (int32_t*)L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:817>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___next;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:818>
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* L_4 = (EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8*)(&(&___1_it)->___key);
+		int32_t L_5;
+		L_5 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410(L_4, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___bucketCapacityMask;
+		V_2 = ((int32_t)(L_5&L_7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:820>
+		int32_t* L_8 = V_0;
+		int32_t L_9 = V_2;
+		intptr_t L_10 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_9,NULL));
+		int32_t L_11 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_8, ((intptr_t)il2cpp_codegen_multiply(L_10, 4)))));
+		V_3 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:822>
+		int32_t L_12 = V_3;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_13 = ___1_it;
+		int32_t L_14 = L_13.___EntryIndex;
+		if ((!(((uint32_t)L_12) == ((uint32_t)L_14))))
+		{
+			goto IL_0051;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:824>
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_2;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t* L_18 = V_1;
+		int32_t L_19 = V_3;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4))))) = L_21;
+		goto IL_007b;
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:830>
+		int32_t* L_22 = V_1;
+		int32_t L_23 = V_3;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4)))));
+		V_3 = L_25;
+	}
+
+IL_0051:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:828>
+		int32_t L_26 = V_3;
+		if ((((int32_t)L_26) < ((int32_t)0)))
+		{
+			goto IL_0064;
+		}
+	}
+	{
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_3;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_31 = ___1_it;
+		int32_t L_32 = L_31.___EntryIndex;
+		if ((!(((uint32_t)L_30) == ((uint32_t)L_32))))
+		{
+			goto IL_0049;
+		}
+	}
+
+IL_0064:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:833>
+		int32_t L_33 = V_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:838>
+		int32_t* L_34 = V_1;
+		int32_t L_35 = V_3;
+		intptr_t L_36 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_35,NULL));
+		int32_t* L_37 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_38 = ___1_it;
+		int32_t L_39 = L_38.___EntryIndex;
+		intptr_t L_40 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_39,NULL));
+		int32_t L_41 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_37, ((intptr_t)il2cpp_codegen_multiply(L_40, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_34, ((intptr_t)il2cpp_codegen_multiply(L_36, 4))))) = L_41;
+	}
+
+IL_007b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:842>
+		int32_t* L_42 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_43 = ___1_it;
+		int32_t L_44 = L_43.___EntryIndex;
+		intptr_t L_45 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_44,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		int32_t* L_47;
+		L_47 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_46, NULL);
+		int32_t L_48 = *(L_47);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_42, ((intptr_t)il2cpp_codegen_multiply(L_45, 4))))) = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:843>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t* L_50;
+		L_50 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_49, NULL);
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_51 = ___1_it;
+		int32_t L_52 = L_51.___EntryIndex;
+		*(L_50) = L_52;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:844>
+		return;
+	}
+}
+// Method Definition Index: 114144
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m076BC1A2C43C90C3B6339E113229C2F57B68F9FA (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:891>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___3_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		L_0->___key = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:893>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		int32_t L_3 = L_2->___allocatedIndexLength;
+		if ((((int32_t)L_3) > ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:895>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_4 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_5 = ___3_it;
+		V_2 = (-1);
+		L_5->___NextEntryIndex = (-1);
+		int32_t L_6 = V_2;
+		L_4->___EntryIndex = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:896>
+		MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254* L_7 = ___2_item;
+		il2cpp_codegen_initobj(L_7, sizeof(MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:897>
+		return (bool)0;
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:901>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		NullCheck(L_8);
+		uint8_t* L_9 = L_8->___buckets;
+		V_0 = (int32_t*)L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:902>
+		int32_t L_10;
+		L_10 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_11 = ___0_data;
+		NullCheck(L_11);
+		int32_t L_12 = L_11->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_10&L_12));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:903>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_13 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_14 = ___3_it;
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_1;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t L_18 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4)))));
+		int32_t L_19 = L_18;
+		V_2 = L_19;
+		L_14->___NextEntryIndex = L_19;
+		int32_t L_20 = V_2;
+		L_13->___EntryIndex = L_20;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:904>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_21 = ___0_data;
+		MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254* L_22 = ___2_item;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___3_it;
+		bool L_24;
+		L_24 = UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m5EC589AD1D85865C771A8CDAEC5B5E74F6F84503(L_21, L_22, L_23, NULL);
+		return L_24;
+	}
+}
+// Method Definition Index: 114145
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m5EC589AD1D85865C771A8CDAEC5B5E74F6F84503 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:909>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___2_it;
+		int32_t L_1 = L_0->___NextEntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:910>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_2 = ___2_it;
+		L_2->___NextEntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:911>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_3 = ___2_it;
+		L_3->___EntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:912>
+		MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254* L_4 = ___1_item;
+		il2cpp_codegen_initobj(L_4, sizeof(MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:913>
+		int32_t L_5 = V_0;
+		if ((((int32_t)L_5) < ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		int32_t L_6 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___keyCapacity;
+		if ((((int32_t)L_6) < ((int32_t)L_8)))
+		{
+			goto IL_002b;
+		}
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:915>
+		return (bool)0;
+	}
+
+IL_002b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:918>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_9 = ___0_data;
+		NullCheck(L_9);
+		uint8_t* L_10 = L_9->___next;
+		V_1 = (int32_t*)L_10;
+		goto IL_004b;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:921>
+		int32_t* L_11 = V_1;
+		int32_t L_12 = V_0;
+		intptr_t L_13 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_12,NULL));
+		int32_t L_14 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_11, ((intptr_t)il2cpp_codegen_multiply(L_13, 4)))));
+		V_0 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:922>
+		int32_t L_15 = V_0;
+		if ((((int32_t)L_15) < ((int32_t)0)))
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		int32_t L_16 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		int32_t L_18 = L_17->___keyCapacity;
+		if ((((int32_t)L_16) < ((int32_t)L_18)))
+		{
+			goto IL_004b;
+		}
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:924>
+		return (bool)0;
+	}
+
+IL_004b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:919>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_19 = ___0_data;
+		NullCheck(L_19);
+		uint8_t* L_20 = L_19->___keys;
+		int32_t L_21 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_22;
+		L_22 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_20, L_21, NULL);
+		V_2 = L_22;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___2_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_24 = L_23->___key;
+		bool L_25;
+		L_25 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_2), L_24, NULL);
+		if (!L_25)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:928>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_26 = ___2_it;
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_0;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		L_26->___NextEntryIndex = L_30;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:929>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_31 = ___2_it;
+		int32_t L_32 = V_0;
+		L_31->___EntryIndex = L_32;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:932>
+		MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254* L_33 = ___1_item;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		NullCheck(L_34);
+		uint8_t* L_35 = L_34->___values;
+		int32_t L_36 = V_0;
+		MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 L_37;
+		L_37 = UnsafeUtility_ReadArrayElement_TisMeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254_mD47E81510996E6745448C158008FE1D951F7CEF7_inline((void*)L_35, L_36, NULL);
+		*(MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254*)L_33 = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:934>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114146
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_SetValue_m9BB45A41C37F0A98AAC8C2E0B4FF0702F8CCEC60 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___1_it, MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254* ___2_item, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:939>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___1_it;
+		int32_t L_1 = L_0->___EntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:940>
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) < ((int32_t)0)))
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___keyCapacity;
+		if ((((int32_t)L_3) < ((int32_t)L_5)))
+		{
+			goto IL_0016;
+		}
+	}
+
+IL_0014:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:942>
+		return (bool)0;
+	}
+
+IL_0016:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:945>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___values;
+		int32_t L_8 = V_0;
+		MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254* L_9 = ___2_item;
+		MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 L_10 = (*(MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254*)L_9);
+		UnsafeUtility_WriteArrayElement_TisMeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254_m3EF22E77FD89D3F173F2765EB48D7B5444253A4A_inline((void*)L_7, L_8, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:946>
+		return (bool)1;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 114135
+// Method Definition Index: 114136
+// Method Definition Index: 114137
+// Method Definition Index: 114138
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAddAtomic_m80CD04909633E75E5BB0E46A056FF45EC9535788 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:621>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		bool L_2;
+		L_2 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m5A4447155D72855D54866EDCEA5383864A7B9836(L_0, L_1, (&V_0), (&V_1), NULL);
+		if (!L_2)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:623>
+		return (bool)0;
+	}
+
+IL_000f:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:627>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		int32_t L_4 = ___3_threadIndex;
+		int32_t L_5;
+		L_5 = UnsafeParallelHashMapBase_2_AllocEntry_mC5B30DB879B816451B16B356C4793012E2EF301F(L_3, L_4, NULL);
+		V_2 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:630>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___keys;
+		int32_t L_8 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_9 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_7, L_8, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:631>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_10 = ___0_data;
+		NullCheck(L_10);
+		uint8_t* L_11 = L_10->___values;
+		int32_t L_12 = V_2;
+		PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 L_13 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisPrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751_m92D593ED6C307F992AB2FED4973AEB35789845FD_inline((void*)L_11, L_12, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:633>
+		int32_t L_14;
+		L_14 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_15 = ___0_data;
+		NullCheck(L_15);
+		int32_t L_16 = L_15->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_14&L_16));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:635>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		uint8_t* L_18 = L_17->___buckets;
+		V_4 = (int32_t*)L_18;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:639>
+		int32_t* L_19 = V_4;
+		int32_t L_20 = V_3;
+		intptr_t L_21 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_20,NULL));
+		int32_t L_22 = V_2;
+		int32_t L_23;
+		L_23 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_19, ((intptr_t)il2cpp_codegen_multiply(L_21, 4)))), L_22, (-1));
+		if ((((int32_t)L_23) == ((int32_t)(-1))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:641>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		NullCheck(L_24);
+		uint8_t* L_25 = L_24->___next;
+		V_5 = (int32_t*)L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:642>
+		V_6 = (-1);
+	}
+
+IL_006a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:649>
+		int32_t* L_26 = V_4;
+		int32_t L_27 = V_3;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))));
+		V_6 = L_29;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:650>
+		int32_t* L_30 = V_5;
+		int32_t L_31 = V_2;
+		intptr_t L_32 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_31,NULL));
+		int32_t L_33 = V_6;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_30, ((intptr_t)il2cpp_codegen_multiply(L_32, 4))))) = L_33;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:653>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_35 = ___1_key;
+		bool L_36;
+		L_36 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m5A4447155D72855D54866EDCEA5383864A7B9836(L_34, L_35, (&V_0), (&V_1), NULL);
+		if (!L_36)
+		{
+			goto IL_0095;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:656>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_37 = ___0_data;
+		int32_t L_38 = V_2;
+		int32_t L_39 = ___3_threadIndex;
+		UnsafeParallelHashMapBase_2_FreeEntry_mA8F1BD4E35E37D7D985AA87A513BB2AC4422734A(L_37, L_38, L_39, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:658>
+		return (bool)0;
+	}
+
+IL_0095:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:661>
+		int32_t* L_40 = V_4;
+		int32_t L_41 = V_3;
+		intptr_t L_42 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_41,NULL));
+		int32_t L_43 = V_2;
+		int32_t L_44 = V_6;
+		int32_t L_45;
+		L_45 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_40, ((intptr_t)il2cpp_codegen_multiply(L_42, 4)))), L_43, L_44);
+		int32_t L_46 = V_6;
+		if ((!(((uint32_t)L_45) == ((uint32_t)L_46))))
+		{
+			goto IL_006a;
+		}
+	}
+
+IL_00a8:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:664>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114139
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_AddAtomicMulti_mD595DB11D991277BFFE2C8EC3D265DC064F84532 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:670>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		int32_t L_1 = ___3_threadIndex;
+		int32_t L_2;
+		L_2 = UnsafeParallelHashMapBase_2_AllocEntry_mC5B30DB879B816451B16B356C4793012E2EF301F(L_0, L_1, NULL);
+		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:673>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		NullCheck(L_3);
+		uint8_t* L_4 = L_3->___keys;
+		int32_t L_5 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_6 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_4, L_5, L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:674>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		uint8_t* L_8 = L_7->___values;
+		int32_t L_9 = V_0;
+		PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 L_10 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisPrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751_m92D593ED6C307F992AB2FED4973AEB35789845FD_inline((void*)L_8, L_9, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:676>
+		int32_t L_11;
+		L_11 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		NullCheck(L_12);
+		int32_t L_13 = L_12->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_11&L_13));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:678>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_14 = ___0_data;
+		NullCheck(L_14);
+		uint8_t* L_15 = L_14->___buckets;
+		V_2 = (int32_t*)L_15;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:681>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_16 = ___0_data;
+		NullCheck(L_16);
+		uint8_t* L_17 = L_16->___next;
+		V_4 = (int32_t*)L_17;
+	}
+
+IL_0046:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:684>
+		int32_t* L_18 = V_2;
+		int32_t L_19 = V_1;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_3 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:685>
+		int32_t* L_22 = V_4;
+		int32_t L_23 = V_0;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = V_3;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4))))) = L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:687>
+		int32_t* L_26 = V_2;
+		int32_t L_27 = V_1;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = V_0;
+		int32_t L_30 = V_3;
+		int32_t L_31;
+		L_31 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))), L_29, L_30);
+		int32_t L_32 = V_3;
+		if ((!(((uint32_t)L_31) == ((uint32_t)L_32))))
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:688>
+		return;
+	}
+}
+// Method Definition Index: 114140
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAdd_m97C10E30BC6E1A826E6CA832F4B21534E45767EC (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 ___2_item, bool ___3_isMultiHashMap, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___4_allocation, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit);
+	PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t* V_3 = NULL;
+	int32_t V_4 = 0;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	int32_t V_7 = 0;
+	int32_t V_8 = 0;
+	int32_t V_9 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:695>
+		bool L_0 = ___3_isMultiHashMap;
+		if (L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_1 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_2 = ___1_key;
+		bool L_3;
+		L_3 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m5A4447155D72855D54866EDCEA5383864A7B9836(L_1, L_2, (&V_0), (&V_1), NULL);
+		if (L_3)
+		{
+			goto IL_0162;
+		}
+	}
+
+IL_0013:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:701>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___allocatedIndexLength;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___keyCapacity;
+		if ((((int32_t)L_5) < ((int32_t)L_7)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		int32_t* L_9;
+		L_9 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_8, NULL);
+		int32_t L_10 = *(L_9);
+		if ((((int32_t)L_10) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:703>
+		CHECKED_LOCAL_INIT(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit,(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_11;
+		L_11 = JobsUtility_get_ThreadIndexCount_mACE01CF323EEA395955468DBF3138A5447879526(NULL);
+		V_6 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		V_7 = 1;
+		goto IL_0097;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:706>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		int32_t* L_13;
+		L_13 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_12, NULL);
+		int32_t L_14 = V_7;
+		intptr_t L_15 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_14, ((int32_t)16))),NULL));
+		int32_t L_16 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_13, ((intptr_t)il2cpp_codegen_multiply(L_15, 4)))));
+		if ((((int32_t)L_16) < ((int32_t)0)))
+		{
+			goto IL_0091;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:708>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		int32_t* L_18;
+		L_18 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_17, NULL);
+		int32_t L_19 = V_7;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_19, ((int32_t)16))),NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_2 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:709>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_22 = ___0_data;
+		NullCheck(L_22);
+		uint8_t* L_23 = L_22->___next;
+		V_3 = (int32_t*)L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:710>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		int32_t* L_25;
+		L_25 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_24, NULL);
+		int32_t L_26 = V_7;
+		intptr_t L_27 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_26, ((int32_t)16))),NULL));
+		int32_t* L_28 = V_3;
+		int32_t L_29 = V_2;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t L_31 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_25, ((intptr_t)il2cpp_codegen_multiply(L_27, 4))))) = L_31;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:711>
+		int32_t* L_32 = V_3;
+		int32_t L_33 = V_2;
+		intptr_t L_34 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_33,NULL));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_32, ((intptr_t)il2cpp_codegen_multiply(L_34, 4))))) = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:712>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_35 = ___0_data;
+		int32_t* L_36;
+		L_36 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_35, NULL);
+		int32_t L_37 = V_2;
+		*(L_36) = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:713>
+		goto IL_009d;
+	}
+
+IL_0091:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_38 = V_7;
+		V_7 = ((int32_t)il2cpp_codegen_add(L_38, 1));
+	}
+
+IL_0097:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_39 = V_7;
+		int32_t L_40 = V_6;
+		if ((((int32_t)L_39) < ((int32_t)L_40)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_009d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:717>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_41 = ___0_data;
+		int32_t* L_42;
+		L_42 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_41, NULL);
+		int32_t L_43 = *(L_42);
+		if ((((int32_t)L_43) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:719>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_44 = ___0_data;
+		NullCheck(L_44);
+		int32_t L_45 = L_44->___keyCapacity;
+		if ((!(((uint32_t)L_45) == ((uint32_t)((int32_t)1073741823)))))
+		{
+			goto IL_00b6;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:721>
+		return (bool)0;
+	}
+
+IL_00b6:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:724>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		NullCheck(L_46);
+		int32_t L_47 = L_46->___keyCapacity;
+		int32_t L_48;
+		L_48 = UnsafeParallelHashMapData_GrowCapacity_m6E0EA2E9EE0A62622C294168DE5E971FDAB37FC6(L_47, NULL);
+		V_8 = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:725>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t L_50 = V_8;
+		int32_t L_51 = V_8;
+		int64_t L_52;
+		L_52 = UnsafeParallelHashMapData_GetBucketSize_m0BDD781341A8273DAE2364FC171828DFD42F7FEE(L_51, NULL);
+		AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A L_53 = ___4_allocation;
+		UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisPrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751_m8EA7FCDE33D9E8E127A5B398ACAFE1747D024ED9(L_49, L_50, L_52, L_53, NULL);
+	}
+
+IL_00d4:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:729>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_54 = ___0_data;
+		int32_t* L_55;
+		L_55 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_54, NULL);
+		int32_t L_56 = *(L_55);
+		V_2 = L_56;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:731>
+		int32_t L_57 = V_2;
+		if ((((int32_t)L_57) < ((int32_t)0)))
+		{
+			goto IL_00f5;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:733>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_58 = ___0_data;
+		int32_t* L_59;
+		L_59 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_58, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_60 = ___0_data;
+		NullCheck(L_60);
+		uint8_t* L_61 = L_60->___next;
+		int32_t L_62 = V_2;
+		intptr_t L_63 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_62,NULL));
+		int32_t L_64 = *(((int32_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_61, ((intptr_t)il2cpp_codegen_multiply(L_63, 4))))));
+		*(L_59) = L_64;
+		goto IL_0107;
+	}
+
+IL_00f5:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:737>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_65 = ___0_data;
+		NullCheck(L_65);
+		int32_t* L_66 = (int32_t*)(&L_65->___allocatedIndexLength);
+		int32_t* L_67 = L_66;
+		int32_t L_68 = *(L_67);
+		V_9 = L_68;
+		int32_t L_69 = V_9;
+		*(L_67) = ((int32_t)il2cpp_codegen_add(L_69, 1));
+		int32_t L_70 = V_9;
+		V_2 = L_70;
+	}
+
+IL_0107:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:743>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_71 = ___0_data;
+		NullCheck(L_71);
+		uint8_t* L_72 = L_71->___keys;
+		int32_t L_73 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_74 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_72, L_73, L_74, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:744>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_75 = ___0_data;
+		NullCheck(L_75);
+		uint8_t* L_76 = L_75->___values;
+		int32_t L_77 = V_2;
+		PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 L_78 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisPrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751_m92D593ED6C307F992AB2FED4973AEB35789845FD_inline((void*)L_76, L_77, L_78, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:746>
+		int32_t L_79;
+		L_79 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_80 = ___0_data;
+		NullCheck(L_80);
+		int32_t L_81 = L_80->___bucketCapacityMask;
+		V_4 = ((int32_t)(L_79&L_81));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:748>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_82 = ___0_data;
+		NullCheck(L_82);
+		uint8_t* L_83 = L_82->___buckets;
+		V_5 = (int32_t*)L_83;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:749>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_84 = ___0_data;
+		NullCheck(L_84);
+		uint8_t* L_85 = L_84->___next;
+		V_3 = (int32_t*)L_85;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:750>
+		int32_t* L_86 = V_3;
+		int32_t L_87 = V_2;
+		intptr_t L_88 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_87,NULL));
+		int32_t* L_89 = V_5;
+		int32_t L_90 = V_4;
+		intptr_t L_91 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_90,NULL));
+		int32_t L_92 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_89, ((intptr_t)il2cpp_codegen_multiply(L_91, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_86, ((intptr_t)il2cpp_codegen_multiply(L_88, 4))))) = L_92;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:751>
+		int32_t* L_93 = V_5;
+		int32_t L_94 = V_4;
+		intptr_t L_95 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_94,NULL));
+		int32_t L_96 = V_2;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_93, ((intptr_t)il2cpp_codegen_multiply(L_95, 4))))) = L_96;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:753>
+		return (bool)1;
+	}
+
+IL_0162:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:756>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 114141
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UnsafeParallelHashMapBase_2_Remove_mDACB1A4FE5E5DB668A08C47D2820F8116D3FA78F (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, bool ___2_isMultiHashMap, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	int32_t V_5 = 0;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:761>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		int32_t L_1 = L_0->___keyCapacity;
+		if (L_1)
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:763>
+		return 0;
+	}
+
+IL_000a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:766>
+		V_0 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:769>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___buckets;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:770>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		uint8_t* L_5 = L_4->___next;
+		V_2 = (int32_t*)L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:771>
+		int32_t L_6;
+		L_6 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_6&L_8));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:772>
+		V_4 = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:773>
+		int32_t* L_9 = V_1;
+		int32_t L_10 = V_3;
+		intptr_t L_11 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_10,NULL));
+		int32_t L_12 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_9, ((intptr_t)il2cpp_codegen_multiply(L_11, 4)))));
+		V_5 = L_12;
+		goto IL_00bb;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:777>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_13 = ___0_data;
+		NullCheck(L_13);
+		uint8_t* L_14 = L_13->___keys;
+		int32_t L_15 = V_5;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_16;
+		L_16 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_14, L_15, NULL);
+		V_6 = L_16;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_17 = ___1_key;
+		bool L_18;
+		L_18 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_6), L_17, NULL);
+		if (!L_18)
+		{
+			goto IL_00ad;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:779>
+		int32_t L_19 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:782>
+		int32_t L_20 = V_4;
+		if ((((int32_t)L_20) >= ((int32_t)0)))
+		{
+			goto IL_0076;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:784>
+		int32_t* L_21 = V_1;
+		int32_t L_22 = V_3;
+		intptr_t L_23 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_22,NULL));
+		int32_t* L_24 = V_2;
+		int32_t L_25 = V_5;
+		intptr_t L_26 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_25,NULL));
+		int32_t L_27 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_24, ((intptr_t)il2cpp_codegen_multiply(L_26, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_21, ((intptr_t)il2cpp_codegen_multiply(L_23, 4))))) = L_27;
+		goto IL_0086;
+	}
+
+IL_0076:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:788>
+		int32_t* L_28 = V_2;
+		int32_t L_29 = V_4;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t* L_31 = V_2;
+		int32_t L_32 = V_5;
+		intptr_t L_33 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_32,NULL));
+		int32_t L_34 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_31, ((intptr_t)il2cpp_codegen_multiply(L_33, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4))))) = L_34;
+	}
+
+IL_0086:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:792>
+		int32_t* L_35 = V_2;
+		int32_t L_36 = V_5;
+		intptr_t L_37 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_36,NULL));
+		int32_t L_38 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_35, ((intptr_t)il2cpp_codegen_multiply(L_37, 4)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:793>
+		int32_t* L_39 = V_2;
+		int32_t L_40 = V_5;
+		intptr_t L_41 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_40,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_42 = ___0_data;
+		int32_t* L_43;
+		L_43 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_42, NULL);
+		int32_t L_44 = *(L_43);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_39, ((intptr_t)il2cpp_codegen_multiply(L_41, 4))))) = L_44;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:794>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_45 = ___0_data;
+		int32_t* L_46;
+		L_46 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_45, NULL);
+		int32_t L_47 = V_5;
+		*(L_46) = L_47;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:795>
+		V_5 = L_38;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:798>
+		bool L_48 = ___2_isMultiHashMap;
+		if (L_48)
+		{
+			goto IL_00bb;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:800>
+		goto IL_00cd;
+	}
+
+IL_00ad:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:805>
+		int32_t L_49 = V_5;
+		V_4 = L_49;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:806>
+		int32_t* L_50 = V_2;
+		int32_t L_51 = V_5;
+		intptr_t L_52 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_51,NULL));
+		int32_t L_53 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_50, ((intptr_t)il2cpp_codegen_multiply(L_52, 4)))));
+		V_5 = L_53;
+	}
+
+IL_00bb:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:775>
+		int32_t L_54 = V_5;
+		if ((((int32_t)L_54) < ((int32_t)0)))
+		{
+			goto IL_00cd;
+		}
+	}
+	{
+		int32_t L_55 = V_5;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_56 = ___0_data;
+		NullCheck(L_56);
+		int32_t L_57 = L_56->___keyCapacity;
+		if ((((int32_t)L_55) < ((int32_t)L_57)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_00cd:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:810>
+		int32_t L_58 = V_0;
+		return L_58;
+	}
+}
+// Method Definition Index: 114142
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_Remove_m6968255B2EE5E87ED3408EC824CE01664FBF0A90 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A ___1_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t* V_1 = NULL;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:816>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		uint8_t* L_1 = L_0->___buckets;
+		V_0 = (int32_t*)L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:817>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___next;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:818>
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* L_4 = (EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8*)(&(&___1_it)->___key);
+		int32_t L_5;
+		L_5 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410(L_4, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___bucketCapacityMask;
+		V_2 = ((int32_t)(L_5&L_7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:820>
+		int32_t* L_8 = V_0;
+		int32_t L_9 = V_2;
+		intptr_t L_10 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_9,NULL));
+		int32_t L_11 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_8, ((intptr_t)il2cpp_codegen_multiply(L_10, 4)))));
+		V_3 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:822>
+		int32_t L_12 = V_3;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_13 = ___1_it;
+		int32_t L_14 = L_13.___EntryIndex;
+		if ((!(((uint32_t)L_12) == ((uint32_t)L_14))))
+		{
+			goto IL_0051;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:824>
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_2;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t* L_18 = V_1;
+		int32_t L_19 = V_3;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4))))) = L_21;
+		goto IL_007b;
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:830>
+		int32_t* L_22 = V_1;
+		int32_t L_23 = V_3;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4)))));
+		V_3 = L_25;
+	}
+
+IL_0051:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:828>
+		int32_t L_26 = V_3;
+		if ((((int32_t)L_26) < ((int32_t)0)))
+		{
+			goto IL_0064;
+		}
+	}
+	{
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_3;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_31 = ___1_it;
+		int32_t L_32 = L_31.___EntryIndex;
+		if ((!(((uint32_t)L_30) == ((uint32_t)L_32))))
+		{
+			goto IL_0049;
+		}
+	}
+
+IL_0064:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:833>
+		int32_t L_33 = V_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:838>
+		int32_t* L_34 = V_1;
+		int32_t L_35 = V_3;
+		intptr_t L_36 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_35,NULL));
+		int32_t* L_37 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_38 = ___1_it;
+		int32_t L_39 = L_38.___EntryIndex;
+		intptr_t L_40 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_39,NULL));
+		int32_t L_41 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_37, ((intptr_t)il2cpp_codegen_multiply(L_40, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_34, ((intptr_t)il2cpp_codegen_multiply(L_36, 4))))) = L_41;
+	}
+
+IL_007b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:842>
+		int32_t* L_42 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_43 = ___1_it;
+		int32_t L_44 = L_43.___EntryIndex;
+		intptr_t L_45 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_44,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		int32_t* L_47;
+		L_47 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_46, NULL);
+		int32_t L_48 = *(L_47);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_42, ((intptr_t)il2cpp_codegen_multiply(L_45, 4))))) = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:843>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t* L_50;
+		L_50 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_49, NULL);
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_51 = ___1_it;
+		int32_t L_52 = L_51.___EntryIndex;
+		*(L_50) = L_52;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:844>
+		return;
+	}
+}
+// Method Definition Index: 114144
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m5A4447155D72855D54866EDCEA5383864A7B9836 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:891>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___3_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		L_0->___key = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:893>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		int32_t L_3 = L_2->___allocatedIndexLength;
+		if ((((int32_t)L_3) > ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:895>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_4 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_5 = ___3_it;
+		V_2 = (-1);
+		L_5->___NextEntryIndex = (-1);
+		int32_t L_6 = V_2;
+		L_4->___EntryIndex = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:896>
+		PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751* L_7 = ___2_item;
+		il2cpp_codegen_initobj(L_7, sizeof(PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:897>
+		return (bool)0;
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:901>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		NullCheck(L_8);
+		uint8_t* L_9 = L_8->___buckets;
+		V_0 = (int32_t*)L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:902>
+		int32_t L_10;
+		L_10 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_11 = ___0_data;
+		NullCheck(L_11);
+		int32_t L_12 = L_11->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_10&L_12));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:903>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_13 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_14 = ___3_it;
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_1;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t L_18 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4)))));
+		int32_t L_19 = L_18;
+		V_2 = L_19;
+		L_14->___NextEntryIndex = L_19;
+		int32_t L_20 = V_2;
+		L_13->___EntryIndex = L_20;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:904>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_21 = ___0_data;
+		PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751* L_22 = ___2_item;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___3_it;
+		bool L_24;
+		L_24 = UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m182D4059751080F3E7846376AFCDED7C0C0ACE55(L_21, L_22, L_23, NULL);
+		return L_24;
+	}
+}
+// Method Definition Index: 114145
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m182D4059751080F3E7846376AFCDED7C0C0ACE55 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:909>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___2_it;
+		int32_t L_1 = L_0->___NextEntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:910>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_2 = ___2_it;
+		L_2->___NextEntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:911>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_3 = ___2_it;
+		L_3->___EntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:912>
+		PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751* L_4 = ___1_item;
+		il2cpp_codegen_initobj(L_4, sizeof(PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:913>
+		int32_t L_5 = V_0;
+		if ((((int32_t)L_5) < ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		int32_t L_6 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___keyCapacity;
+		if ((((int32_t)L_6) < ((int32_t)L_8)))
+		{
+			goto IL_002b;
+		}
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:915>
+		return (bool)0;
+	}
+
+IL_002b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:918>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_9 = ___0_data;
+		NullCheck(L_9);
+		uint8_t* L_10 = L_9->___next;
+		V_1 = (int32_t*)L_10;
+		goto IL_004b;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:921>
+		int32_t* L_11 = V_1;
+		int32_t L_12 = V_0;
+		intptr_t L_13 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_12,NULL));
+		int32_t L_14 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_11, ((intptr_t)il2cpp_codegen_multiply(L_13, 4)))));
+		V_0 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:922>
+		int32_t L_15 = V_0;
+		if ((((int32_t)L_15) < ((int32_t)0)))
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		int32_t L_16 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		int32_t L_18 = L_17->___keyCapacity;
+		if ((((int32_t)L_16) < ((int32_t)L_18)))
+		{
+			goto IL_004b;
+		}
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:924>
+		return (bool)0;
+	}
+
+IL_004b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:919>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_19 = ___0_data;
+		NullCheck(L_19);
+		uint8_t* L_20 = L_19->___keys;
+		int32_t L_21 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_22;
+		L_22 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_20, L_21, NULL);
+		V_2 = L_22;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___2_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_24 = L_23->___key;
+		bool L_25;
+		L_25 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_2), L_24, NULL);
+		if (!L_25)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:928>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_26 = ___2_it;
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_0;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		L_26->___NextEntryIndex = L_30;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:929>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_31 = ___2_it;
+		int32_t L_32 = V_0;
+		L_31->___EntryIndex = L_32;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:932>
+		PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751* L_33 = ___1_item;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		NullCheck(L_34);
+		uint8_t* L_35 = L_34->___values;
+		int32_t L_36 = V_0;
+		PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 L_37;
+		L_37 = UnsafeUtility_ReadArrayElement_TisPrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751_m51ED51F90EF4FB8D5BE3E6F2B6D4478CCE1D36D1_inline((void*)L_35, L_36, NULL);
+		*(PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751*)L_33 = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:934>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114146
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_SetValue_m043AC5180E2AD1578955A2A29209EA585DD46E8A (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___1_it, PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751* ___2_item, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:939>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___1_it;
+		int32_t L_1 = L_0->___EntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:940>
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) < ((int32_t)0)))
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___keyCapacity;
+		if ((((int32_t)L_3) < ((int32_t)L_5)))
+		{
+			goto IL_0016;
+		}
+	}
+
+IL_0014:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:942>
+		return (bool)0;
+	}
+
+IL_0016:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:945>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___values;
+		int32_t L_8 = V_0;
+		PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751* L_9 = ___2_item;
+		PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 L_10 = (*(PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751*)L_9);
+		UnsafeUtility_WriteArrayElement_TisPrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751_m92D593ED6C307F992AB2FED4973AEB35789845FD_inline((void*)L_7, L_8, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:946>
+		return (bool)1;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 114135
+// Method Definition Index: 114136
+// Method Definition Index: 114137
+// Method Definition Index: 114138
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAddAtomic_m87708750C0242546879E2C0A9E8A30E8191D7FB6 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:621>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		bool L_2;
+		L_2 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m30B15144CE91C2D3CBDDD44E332AE8613E98EF45(L_0, L_1, (&V_0), (&V_1), NULL);
+		if (!L_2)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:623>
+		return (bool)0;
+	}
+
+IL_000f:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:627>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		int32_t L_4 = ___3_threadIndex;
+		int32_t L_5;
+		L_5 = UnsafeParallelHashMapBase_2_AllocEntry_mD6A8B55CF55CA11FE793E65421192F3209E8A834(L_3, L_4, NULL);
+		V_2 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:630>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___keys;
+		int32_t L_8 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_9 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_7, L_8, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:631>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_10 = ___0_data;
+		NullCheck(L_10);
+		uint8_t* L_11 = L_10->___values;
+		int32_t L_12 = V_2;
+		ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA L_13 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA_m67E7903A5470129D12EDDBFC1C6CC725D0FAEE88_inline((void*)L_11, L_12, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:633>
+		int32_t L_14;
+		L_14 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_15 = ___0_data;
+		NullCheck(L_15);
+		int32_t L_16 = L_15->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_14&L_16));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:635>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		uint8_t* L_18 = L_17->___buckets;
+		V_4 = (int32_t*)L_18;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:639>
+		int32_t* L_19 = V_4;
+		int32_t L_20 = V_3;
+		intptr_t L_21 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_20,NULL));
+		int32_t L_22 = V_2;
+		int32_t L_23;
+		L_23 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_19, ((intptr_t)il2cpp_codegen_multiply(L_21, 4)))), L_22, (-1));
+		if ((((int32_t)L_23) == ((int32_t)(-1))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:641>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		NullCheck(L_24);
+		uint8_t* L_25 = L_24->___next;
+		V_5 = (int32_t*)L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:642>
+		V_6 = (-1);
+	}
+
+IL_006a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:649>
+		int32_t* L_26 = V_4;
+		int32_t L_27 = V_3;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))));
+		V_6 = L_29;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:650>
+		int32_t* L_30 = V_5;
+		int32_t L_31 = V_2;
+		intptr_t L_32 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_31,NULL));
+		int32_t L_33 = V_6;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_30, ((intptr_t)il2cpp_codegen_multiply(L_32, 4))))) = L_33;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:653>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_35 = ___1_key;
+		bool L_36;
+		L_36 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m30B15144CE91C2D3CBDDD44E332AE8613E98EF45(L_34, L_35, (&V_0), (&V_1), NULL);
+		if (!L_36)
+		{
+			goto IL_0095;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:656>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_37 = ___0_data;
+		int32_t L_38 = V_2;
+		int32_t L_39 = ___3_threadIndex;
+		UnsafeParallelHashMapBase_2_FreeEntry_m11F6DF025DD9028BC9DDFA8F5BB48D5606CEE0E8(L_37, L_38, L_39, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:658>
+		return (bool)0;
+	}
+
+IL_0095:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:661>
+		int32_t* L_40 = V_4;
+		int32_t L_41 = V_3;
+		intptr_t L_42 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_41,NULL));
+		int32_t L_43 = V_2;
+		int32_t L_44 = V_6;
+		int32_t L_45;
+		L_45 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_40, ((intptr_t)il2cpp_codegen_multiply(L_42, 4)))), L_43, L_44);
+		int32_t L_46 = V_6;
+		if ((!(((uint32_t)L_45) == ((uint32_t)L_46))))
+		{
+			goto IL_006a;
+		}
+	}
+
+IL_00a8:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:664>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114139
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_AddAtomicMulti_m6856BD8349C27B4126514E72A432BDE5132973E6 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:670>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		int32_t L_1 = ___3_threadIndex;
+		int32_t L_2;
+		L_2 = UnsafeParallelHashMapBase_2_AllocEntry_mD6A8B55CF55CA11FE793E65421192F3209E8A834(L_0, L_1, NULL);
+		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:673>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		NullCheck(L_3);
+		uint8_t* L_4 = L_3->___keys;
+		int32_t L_5 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_6 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_4, L_5, L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:674>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		uint8_t* L_8 = L_7->___values;
+		int32_t L_9 = V_0;
+		ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA L_10 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA_m67E7903A5470129D12EDDBFC1C6CC725D0FAEE88_inline((void*)L_8, L_9, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:676>
+		int32_t L_11;
+		L_11 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		NullCheck(L_12);
+		int32_t L_13 = L_12->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_11&L_13));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:678>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_14 = ___0_data;
+		NullCheck(L_14);
+		uint8_t* L_15 = L_14->___buckets;
+		V_2 = (int32_t*)L_15;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:681>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_16 = ___0_data;
+		NullCheck(L_16);
+		uint8_t* L_17 = L_16->___next;
+		V_4 = (int32_t*)L_17;
+	}
+
+IL_0046:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:684>
+		int32_t* L_18 = V_2;
+		int32_t L_19 = V_1;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_3 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:685>
+		int32_t* L_22 = V_4;
+		int32_t L_23 = V_0;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = V_3;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4))))) = L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:687>
+		int32_t* L_26 = V_2;
+		int32_t L_27 = V_1;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = V_0;
+		int32_t L_30 = V_3;
+		int32_t L_31;
+		L_31 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))), L_29, L_30);
+		int32_t L_32 = V_3;
+		if ((!(((uint32_t)L_31) == ((uint32_t)L_32))))
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:688>
+		return;
+	}
+}
+// Method Definition Index: 114140
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAdd_m631A7548A345D0CA8EA1DA7D649A1AA90A6D276D (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA ___2_item, bool ___3_isMultiHashMap, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___4_allocation, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit);
+	ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t* V_3 = NULL;
+	int32_t V_4 = 0;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	int32_t V_7 = 0;
+	int32_t V_8 = 0;
+	int32_t V_9 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:695>
+		bool L_0 = ___3_isMultiHashMap;
+		if (L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_1 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_2 = ___1_key;
+		bool L_3;
+		L_3 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m30B15144CE91C2D3CBDDD44E332AE8613E98EF45(L_1, L_2, (&V_0), (&V_1), NULL);
+		if (L_3)
+		{
+			goto IL_0162;
+		}
+	}
+
+IL_0013:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:701>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___allocatedIndexLength;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___keyCapacity;
+		if ((((int32_t)L_5) < ((int32_t)L_7)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		int32_t* L_9;
+		L_9 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_8, NULL);
+		int32_t L_10 = *(L_9);
+		if ((((int32_t)L_10) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:703>
+		CHECKED_LOCAL_INIT(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit,(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_11;
+		L_11 = JobsUtility_get_ThreadIndexCount_mACE01CF323EEA395955468DBF3138A5447879526(NULL);
+		V_6 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		V_7 = 1;
+		goto IL_0097;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:706>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		int32_t* L_13;
+		L_13 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_12, NULL);
+		int32_t L_14 = V_7;
+		intptr_t L_15 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_14, ((int32_t)16))),NULL));
+		int32_t L_16 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_13, ((intptr_t)il2cpp_codegen_multiply(L_15, 4)))));
+		if ((((int32_t)L_16) < ((int32_t)0)))
+		{
+			goto IL_0091;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:708>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		int32_t* L_18;
+		L_18 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_17, NULL);
+		int32_t L_19 = V_7;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_19, ((int32_t)16))),NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_2 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:709>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_22 = ___0_data;
+		NullCheck(L_22);
+		uint8_t* L_23 = L_22->___next;
+		V_3 = (int32_t*)L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:710>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		int32_t* L_25;
+		L_25 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_24, NULL);
+		int32_t L_26 = V_7;
+		intptr_t L_27 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_26, ((int32_t)16))),NULL));
+		int32_t* L_28 = V_3;
+		int32_t L_29 = V_2;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t L_31 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_25, ((intptr_t)il2cpp_codegen_multiply(L_27, 4))))) = L_31;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:711>
+		int32_t* L_32 = V_3;
+		int32_t L_33 = V_2;
+		intptr_t L_34 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_33,NULL));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_32, ((intptr_t)il2cpp_codegen_multiply(L_34, 4))))) = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:712>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_35 = ___0_data;
+		int32_t* L_36;
+		L_36 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_35, NULL);
+		int32_t L_37 = V_2;
+		*(L_36) = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:713>
+		goto IL_009d;
+	}
+
+IL_0091:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_38 = V_7;
+		V_7 = ((int32_t)il2cpp_codegen_add(L_38, 1));
+	}
+
+IL_0097:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_39 = V_7;
+		int32_t L_40 = V_6;
+		if ((((int32_t)L_39) < ((int32_t)L_40)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_009d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:717>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_41 = ___0_data;
+		int32_t* L_42;
+		L_42 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_41, NULL);
+		int32_t L_43 = *(L_42);
+		if ((((int32_t)L_43) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:719>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_44 = ___0_data;
+		NullCheck(L_44);
+		int32_t L_45 = L_44->___keyCapacity;
+		if ((!(((uint32_t)L_45) == ((uint32_t)((int32_t)1073741823)))))
+		{
+			goto IL_00b6;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:721>
+		return (bool)0;
+	}
+
+IL_00b6:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:724>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		NullCheck(L_46);
+		int32_t L_47 = L_46->___keyCapacity;
+		int32_t L_48;
+		L_48 = UnsafeParallelHashMapData_GrowCapacity_m6E0EA2E9EE0A62622C294168DE5E971FDAB37FC6(L_47, NULL);
+		V_8 = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:725>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t L_50 = V_8;
+		int32_t L_51 = V_8;
+		int64_t L_52;
+		L_52 = UnsafeParallelHashMapData_GetBucketSize_m0BDD781341A8273DAE2364FC171828DFD42F7FEE(L_51, NULL);
+		AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A L_53 = ___4_allocation;
+		UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA_m1D92C776AA2DB855C480C05E0ECBFFE2AFD5755C(L_49, L_50, L_52, L_53, NULL);
+	}
+
+IL_00d4:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:729>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_54 = ___0_data;
+		int32_t* L_55;
+		L_55 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_54, NULL);
+		int32_t L_56 = *(L_55);
+		V_2 = L_56;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:731>
+		int32_t L_57 = V_2;
+		if ((((int32_t)L_57) < ((int32_t)0)))
+		{
+			goto IL_00f5;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:733>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_58 = ___0_data;
+		int32_t* L_59;
+		L_59 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_58, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_60 = ___0_data;
+		NullCheck(L_60);
+		uint8_t* L_61 = L_60->___next;
+		int32_t L_62 = V_2;
+		intptr_t L_63 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_62,NULL));
+		int32_t L_64 = *(((int32_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_61, ((intptr_t)il2cpp_codegen_multiply(L_63, 4))))));
+		*(L_59) = L_64;
+		goto IL_0107;
+	}
+
+IL_00f5:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:737>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_65 = ___0_data;
+		NullCheck(L_65);
+		int32_t* L_66 = (int32_t*)(&L_65->___allocatedIndexLength);
+		int32_t* L_67 = L_66;
+		int32_t L_68 = *(L_67);
+		V_9 = L_68;
+		int32_t L_69 = V_9;
+		*(L_67) = ((int32_t)il2cpp_codegen_add(L_69, 1));
+		int32_t L_70 = V_9;
+		V_2 = L_70;
+	}
+
+IL_0107:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:743>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_71 = ___0_data;
+		NullCheck(L_71);
+		uint8_t* L_72 = L_71->___keys;
+		int32_t L_73 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_74 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_72, L_73, L_74, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:744>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_75 = ___0_data;
+		NullCheck(L_75);
+		uint8_t* L_76 = L_75->___values;
+		int32_t L_77 = V_2;
+		ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA L_78 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA_m67E7903A5470129D12EDDBFC1C6CC725D0FAEE88_inline((void*)L_76, L_77, L_78, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:746>
+		int32_t L_79;
+		L_79 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_80 = ___0_data;
+		NullCheck(L_80);
+		int32_t L_81 = L_80->___bucketCapacityMask;
+		V_4 = ((int32_t)(L_79&L_81));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:748>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_82 = ___0_data;
+		NullCheck(L_82);
+		uint8_t* L_83 = L_82->___buckets;
+		V_5 = (int32_t*)L_83;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:749>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_84 = ___0_data;
+		NullCheck(L_84);
+		uint8_t* L_85 = L_84->___next;
+		V_3 = (int32_t*)L_85;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:750>
+		int32_t* L_86 = V_3;
+		int32_t L_87 = V_2;
+		intptr_t L_88 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_87,NULL));
+		int32_t* L_89 = V_5;
+		int32_t L_90 = V_4;
+		intptr_t L_91 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_90,NULL));
+		int32_t L_92 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_89, ((intptr_t)il2cpp_codegen_multiply(L_91, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_86, ((intptr_t)il2cpp_codegen_multiply(L_88, 4))))) = L_92;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:751>
+		int32_t* L_93 = V_5;
+		int32_t L_94 = V_4;
+		intptr_t L_95 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_94,NULL));
+		int32_t L_96 = V_2;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_93, ((intptr_t)il2cpp_codegen_multiply(L_95, 4))))) = L_96;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:753>
+		return (bool)1;
+	}
+
+IL_0162:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:756>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 114141
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UnsafeParallelHashMapBase_2_Remove_m8EA2B00DFB4BE844DDB69C351C2D912AA252BDF1 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, bool ___2_isMultiHashMap, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	int32_t V_5 = 0;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:761>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		int32_t L_1 = L_0->___keyCapacity;
+		if (L_1)
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:763>
+		return 0;
+	}
+
+IL_000a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:766>
+		V_0 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:769>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___buckets;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:770>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		uint8_t* L_5 = L_4->___next;
+		V_2 = (int32_t*)L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:771>
+		int32_t L_6;
+		L_6 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_6&L_8));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:772>
+		V_4 = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:773>
+		int32_t* L_9 = V_1;
+		int32_t L_10 = V_3;
+		intptr_t L_11 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_10,NULL));
+		int32_t L_12 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_9, ((intptr_t)il2cpp_codegen_multiply(L_11, 4)))));
+		V_5 = L_12;
+		goto IL_00bb;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:777>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_13 = ___0_data;
+		NullCheck(L_13);
+		uint8_t* L_14 = L_13->___keys;
+		int32_t L_15 = V_5;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_16;
+		L_16 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_14, L_15, NULL);
+		V_6 = L_16;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_17 = ___1_key;
+		bool L_18;
+		L_18 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_6), L_17, NULL);
+		if (!L_18)
+		{
+			goto IL_00ad;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:779>
+		int32_t L_19 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:782>
+		int32_t L_20 = V_4;
+		if ((((int32_t)L_20) >= ((int32_t)0)))
+		{
+			goto IL_0076;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:784>
+		int32_t* L_21 = V_1;
+		int32_t L_22 = V_3;
+		intptr_t L_23 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_22,NULL));
+		int32_t* L_24 = V_2;
+		int32_t L_25 = V_5;
+		intptr_t L_26 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_25,NULL));
+		int32_t L_27 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_24, ((intptr_t)il2cpp_codegen_multiply(L_26, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_21, ((intptr_t)il2cpp_codegen_multiply(L_23, 4))))) = L_27;
+		goto IL_0086;
+	}
+
+IL_0076:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:788>
+		int32_t* L_28 = V_2;
+		int32_t L_29 = V_4;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t* L_31 = V_2;
+		int32_t L_32 = V_5;
+		intptr_t L_33 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_32,NULL));
+		int32_t L_34 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_31, ((intptr_t)il2cpp_codegen_multiply(L_33, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4))))) = L_34;
+	}
+
+IL_0086:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:792>
+		int32_t* L_35 = V_2;
+		int32_t L_36 = V_5;
+		intptr_t L_37 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_36,NULL));
+		int32_t L_38 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_35, ((intptr_t)il2cpp_codegen_multiply(L_37, 4)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:793>
+		int32_t* L_39 = V_2;
+		int32_t L_40 = V_5;
+		intptr_t L_41 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_40,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_42 = ___0_data;
+		int32_t* L_43;
+		L_43 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_42, NULL);
+		int32_t L_44 = *(L_43);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_39, ((intptr_t)il2cpp_codegen_multiply(L_41, 4))))) = L_44;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:794>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_45 = ___0_data;
+		int32_t* L_46;
+		L_46 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_45, NULL);
+		int32_t L_47 = V_5;
+		*(L_46) = L_47;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:795>
+		V_5 = L_38;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:798>
+		bool L_48 = ___2_isMultiHashMap;
+		if (L_48)
+		{
+			goto IL_00bb;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:800>
+		goto IL_00cd;
+	}
+
+IL_00ad:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:805>
+		int32_t L_49 = V_5;
+		V_4 = L_49;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:806>
+		int32_t* L_50 = V_2;
+		int32_t L_51 = V_5;
+		intptr_t L_52 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_51,NULL));
+		int32_t L_53 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_50, ((intptr_t)il2cpp_codegen_multiply(L_52, 4)))));
+		V_5 = L_53;
+	}
+
+IL_00bb:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:775>
+		int32_t L_54 = V_5;
+		if ((((int32_t)L_54) < ((int32_t)0)))
+		{
+			goto IL_00cd;
+		}
+	}
+	{
+		int32_t L_55 = V_5;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_56 = ___0_data;
+		NullCheck(L_56);
+		int32_t L_57 = L_56->___keyCapacity;
+		if ((((int32_t)L_55) < ((int32_t)L_57)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_00cd:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:810>
+		int32_t L_58 = V_0;
+		return L_58;
+	}
+}
+// Method Definition Index: 114142
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_Remove_mBFF3A9BAA01BE1800326D57F019A58AC19156D81 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A ___1_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t* V_1 = NULL;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:816>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		uint8_t* L_1 = L_0->___buckets;
+		V_0 = (int32_t*)L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:817>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___next;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:818>
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* L_4 = (EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8*)(&(&___1_it)->___key);
+		int32_t L_5;
+		L_5 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410(L_4, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___bucketCapacityMask;
+		V_2 = ((int32_t)(L_5&L_7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:820>
+		int32_t* L_8 = V_0;
+		int32_t L_9 = V_2;
+		intptr_t L_10 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_9,NULL));
+		int32_t L_11 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_8, ((intptr_t)il2cpp_codegen_multiply(L_10, 4)))));
+		V_3 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:822>
+		int32_t L_12 = V_3;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_13 = ___1_it;
+		int32_t L_14 = L_13.___EntryIndex;
+		if ((!(((uint32_t)L_12) == ((uint32_t)L_14))))
+		{
+			goto IL_0051;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:824>
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_2;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t* L_18 = V_1;
+		int32_t L_19 = V_3;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4))))) = L_21;
+		goto IL_007b;
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:830>
+		int32_t* L_22 = V_1;
+		int32_t L_23 = V_3;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4)))));
+		V_3 = L_25;
+	}
+
+IL_0051:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:828>
+		int32_t L_26 = V_3;
+		if ((((int32_t)L_26) < ((int32_t)0)))
+		{
+			goto IL_0064;
+		}
+	}
+	{
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_3;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_31 = ___1_it;
+		int32_t L_32 = L_31.___EntryIndex;
+		if ((!(((uint32_t)L_30) == ((uint32_t)L_32))))
+		{
+			goto IL_0049;
+		}
+	}
+
+IL_0064:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:833>
+		int32_t L_33 = V_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:838>
+		int32_t* L_34 = V_1;
+		int32_t L_35 = V_3;
+		intptr_t L_36 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_35,NULL));
+		int32_t* L_37 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_38 = ___1_it;
+		int32_t L_39 = L_38.___EntryIndex;
+		intptr_t L_40 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_39,NULL));
+		int32_t L_41 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_37, ((intptr_t)il2cpp_codegen_multiply(L_40, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_34, ((intptr_t)il2cpp_codegen_multiply(L_36, 4))))) = L_41;
+	}
+
+IL_007b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:842>
+		int32_t* L_42 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_43 = ___1_it;
+		int32_t L_44 = L_43.___EntryIndex;
+		intptr_t L_45 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_44,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		int32_t* L_47;
+		L_47 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_46, NULL);
+		int32_t L_48 = *(L_47);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_42, ((intptr_t)il2cpp_codegen_multiply(L_45, 4))))) = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:843>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t* L_50;
+		L_50 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_49, NULL);
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_51 = ___1_it;
+		int32_t L_52 = L_51.___EntryIndex;
+		*(L_50) = L_52;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:844>
+		return;
+	}
+}
+// Method Definition Index: 114144
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m30B15144CE91C2D3CBDDD44E332AE8613E98EF45 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:891>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___3_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		L_0->___key = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:893>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		int32_t L_3 = L_2->___allocatedIndexLength;
+		if ((((int32_t)L_3) > ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:895>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_4 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_5 = ___3_it;
+		V_2 = (-1);
+		L_5->___NextEntryIndex = (-1);
+		int32_t L_6 = V_2;
+		L_4->___EntryIndex = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:896>
+		ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA* L_7 = ___2_item;
+		il2cpp_codegen_initobj(L_7, sizeof(ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:897>
+		return (bool)0;
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:901>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		NullCheck(L_8);
+		uint8_t* L_9 = L_8->___buckets;
+		V_0 = (int32_t*)L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:902>
+		int32_t L_10;
+		L_10 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_11 = ___0_data;
+		NullCheck(L_11);
+		int32_t L_12 = L_11->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_10&L_12));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:903>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_13 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_14 = ___3_it;
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_1;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t L_18 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4)))));
+		int32_t L_19 = L_18;
+		V_2 = L_19;
+		L_14->___NextEntryIndex = L_19;
+		int32_t L_20 = V_2;
+		L_13->___EntryIndex = L_20;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:904>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_21 = ___0_data;
+		ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA* L_22 = ___2_item;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___3_it;
+		bool L_24;
+		L_24 = UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m7B702125EC90A638077EFFA52D05D4A9AAD8FC69(L_21, L_22, L_23, NULL);
+		return L_24;
+	}
+}
+// Method Definition Index: 114145
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m7B702125EC90A638077EFFA52D05D4A9AAD8FC69 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:909>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___2_it;
+		int32_t L_1 = L_0->___NextEntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:910>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_2 = ___2_it;
+		L_2->___NextEntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:911>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_3 = ___2_it;
+		L_3->___EntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:912>
+		ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA* L_4 = ___1_item;
+		il2cpp_codegen_initobj(L_4, sizeof(ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:913>
+		int32_t L_5 = V_0;
+		if ((((int32_t)L_5) < ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		int32_t L_6 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___keyCapacity;
+		if ((((int32_t)L_6) < ((int32_t)L_8)))
+		{
+			goto IL_002b;
+		}
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:915>
+		return (bool)0;
+	}
+
+IL_002b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:918>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_9 = ___0_data;
+		NullCheck(L_9);
+		uint8_t* L_10 = L_9->___next;
+		V_1 = (int32_t*)L_10;
+		goto IL_004b;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:921>
+		int32_t* L_11 = V_1;
+		int32_t L_12 = V_0;
+		intptr_t L_13 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_12,NULL));
+		int32_t L_14 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_11, ((intptr_t)il2cpp_codegen_multiply(L_13, 4)))));
+		V_0 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:922>
+		int32_t L_15 = V_0;
+		if ((((int32_t)L_15) < ((int32_t)0)))
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		int32_t L_16 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		int32_t L_18 = L_17->___keyCapacity;
+		if ((((int32_t)L_16) < ((int32_t)L_18)))
+		{
+			goto IL_004b;
+		}
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:924>
+		return (bool)0;
+	}
+
+IL_004b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:919>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_19 = ___0_data;
+		NullCheck(L_19);
+		uint8_t* L_20 = L_19->___keys;
+		int32_t L_21 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_22;
+		L_22 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_20, L_21, NULL);
+		V_2 = L_22;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___2_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_24 = L_23->___key;
+		bool L_25;
+		L_25 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_2), L_24, NULL);
+		if (!L_25)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:928>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_26 = ___2_it;
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_0;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		L_26->___NextEntryIndex = L_30;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:929>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_31 = ___2_it;
+		int32_t L_32 = V_0;
+		L_31->___EntryIndex = L_32;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:932>
+		ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA* L_33 = ___1_item;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		NullCheck(L_34);
+		uint8_t* L_35 = L_34->___values;
+		int32_t L_36 = V_0;
+		ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA L_37;
+		L_37 = UnsafeUtility_ReadArrayElement_TisActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA_m1F39CE5B7AB9CE0D0250E062468D7316660223D9_inline((void*)L_35, L_36, NULL);
+		*(ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA*)L_33 = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:934>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114146
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_SetValue_mF8390D8DBC0F2F68D6A0C1CB926E137279C59FF4 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___1_it, ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA* ___2_item, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:939>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___1_it;
+		int32_t L_1 = L_0->___EntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:940>
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) < ((int32_t)0)))
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___keyCapacity;
+		if ((((int32_t)L_3) < ((int32_t)L_5)))
+		{
+			goto IL_0016;
+		}
+	}
+
+IL_0014:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:942>
+		return (bool)0;
+	}
+
+IL_0016:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:945>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___values;
+		int32_t L_8 = V_0;
+		ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA* L_9 = ___2_item;
+		ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA L_10 = (*(ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA*)L_9);
+		UnsafeUtility_WriteArrayElement_TisActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA_m67E7903A5470129D12EDDBFC1C6CC725D0FAEE88_inline((void*)L_7, L_8, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:946>
+		return (bool)1;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 114135
+// Method Definition Index: 114136
+// Method Definition Index: 114137
+// Method Definition Index: 114138
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAddAtomic_m98E48162F02CDACCE513C3213625A90458EFB91F (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:621>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		bool L_2;
+		L_2 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mEA2AF71C579D65CCC8497070E003D7B374D63627(L_0, L_1, (&V_0), (&V_1), NULL);
+		if (!L_2)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:623>
+		return (bool)0;
+	}
+
+IL_000f:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:627>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		int32_t L_4 = ___3_threadIndex;
+		int32_t L_5;
+		L_5 = UnsafeParallelHashMapBase_2_AllocEntry_mB617305E341A33576A93E106C14AA2ABF2E8553F(L_3, L_4, NULL);
+		V_2 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:630>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___keys;
+		int32_t L_8 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_9 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_7, L_8, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:631>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_10 = ___0_data;
+		NullCheck(L_10);
+		uint8_t* L_11 = L_10->___values;
+		int32_t L_12 = V_2;
+		GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE L_13 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisGetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE_mDB78804EA3D927D67A30E26C69B1C76E457B3543_inline((void*)L_11, L_12, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:633>
+		int32_t L_14;
+		L_14 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_15 = ___0_data;
+		NullCheck(L_15);
+		int32_t L_16 = L_15->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_14&L_16));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:635>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		uint8_t* L_18 = L_17->___buckets;
+		V_4 = (int32_t*)L_18;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:639>
+		int32_t* L_19 = V_4;
+		int32_t L_20 = V_3;
+		intptr_t L_21 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_20,NULL));
+		int32_t L_22 = V_2;
+		int32_t L_23;
+		L_23 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_19, ((intptr_t)il2cpp_codegen_multiply(L_21, 4)))), L_22, (-1));
+		if ((((int32_t)L_23) == ((int32_t)(-1))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:641>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		NullCheck(L_24);
+		uint8_t* L_25 = L_24->___next;
+		V_5 = (int32_t*)L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:642>
+		V_6 = (-1);
+	}
+
+IL_006a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:649>
+		int32_t* L_26 = V_4;
+		int32_t L_27 = V_3;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))));
+		V_6 = L_29;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:650>
+		int32_t* L_30 = V_5;
+		int32_t L_31 = V_2;
+		intptr_t L_32 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_31,NULL));
+		int32_t L_33 = V_6;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_30, ((intptr_t)il2cpp_codegen_multiply(L_32, 4))))) = L_33;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:653>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_35 = ___1_key;
+		bool L_36;
+		L_36 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mEA2AF71C579D65CCC8497070E003D7B374D63627(L_34, L_35, (&V_0), (&V_1), NULL);
+		if (!L_36)
+		{
+			goto IL_0095;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:656>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_37 = ___0_data;
+		int32_t L_38 = V_2;
+		int32_t L_39 = ___3_threadIndex;
+		UnsafeParallelHashMapBase_2_FreeEntry_m78E4A29626EE3FD3EA3EB193B6FC5D4E35237768(L_37, L_38, L_39, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:658>
+		return (bool)0;
+	}
+
+IL_0095:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:661>
+		int32_t* L_40 = V_4;
+		int32_t L_41 = V_3;
+		intptr_t L_42 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_41,NULL));
+		int32_t L_43 = V_2;
+		int32_t L_44 = V_6;
+		int32_t L_45;
+		L_45 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_40, ((intptr_t)il2cpp_codegen_multiply(L_42, 4)))), L_43, L_44);
+		int32_t L_46 = V_6;
+		if ((!(((uint32_t)L_45) == ((uint32_t)L_46))))
+		{
+			goto IL_006a;
+		}
+	}
+
+IL_00a8:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:664>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114139
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_AddAtomicMulti_m85B79FC4AE3EFD72F3354319468C749CD8491286 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:670>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		int32_t L_1 = ___3_threadIndex;
+		int32_t L_2;
+		L_2 = UnsafeParallelHashMapBase_2_AllocEntry_mB617305E341A33576A93E106C14AA2ABF2E8553F(L_0, L_1, NULL);
+		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:673>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		NullCheck(L_3);
+		uint8_t* L_4 = L_3->___keys;
+		int32_t L_5 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_6 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_4, L_5, L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:674>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		uint8_t* L_8 = L_7->___values;
+		int32_t L_9 = V_0;
+		GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE L_10 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisGetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE_mDB78804EA3D927D67A30E26C69B1C76E457B3543_inline((void*)L_8, L_9, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:676>
+		int32_t L_11;
+		L_11 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		NullCheck(L_12);
+		int32_t L_13 = L_12->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_11&L_13));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:678>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_14 = ___0_data;
+		NullCheck(L_14);
+		uint8_t* L_15 = L_14->___buckets;
+		V_2 = (int32_t*)L_15;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:681>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_16 = ___0_data;
+		NullCheck(L_16);
+		uint8_t* L_17 = L_16->___next;
+		V_4 = (int32_t*)L_17;
+	}
+
+IL_0046:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:684>
+		int32_t* L_18 = V_2;
+		int32_t L_19 = V_1;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_3 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:685>
+		int32_t* L_22 = V_4;
+		int32_t L_23 = V_0;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = V_3;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4))))) = L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:687>
+		int32_t* L_26 = V_2;
+		int32_t L_27 = V_1;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = V_0;
+		int32_t L_30 = V_3;
+		int32_t L_31;
+		L_31 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))), L_29, L_30);
+		int32_t L_32 = V_3;
+		if ((!(((uint32_t)L_31) == ((uint32_t)L_32))))
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:688>
+		return;
+	}
+}
+// Method Definition Index: 114140
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAdd_mA3CF3D9D7246E2EC45C549DC05D3117D6147081C (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE ___2_item, bool ___3_isMultiHashMap, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___4_allocation, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit);
+	GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t* V_3 = NULL;
+	int32_t V_4 = 0;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	int32_t V_7 = 0;
+	int32_t V_8 = 0;
+	int32_t V_9 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:695>
+		bool L_0 = ___3_isMultiHashMap;
+		if (L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_1 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_2 = ___1_key;
+		bool L_3;
+		L_3 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mEA2AF71C579D65CCC8497070E003D7B374D63627(L_1, L_2, (&V_0), (&V_1), NULL);
+		if (L_3)
+		{
+			goto IL_0162;
+		}
+	}
+
+IL_0013:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:701>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___allocatedIndexLength;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___keyCapacity;
+		if ((((int32_t)L_5) < ((int32_t)L_7)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		int32_t* L_9;
+		L_9 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_8, NULL);
+		int32_t L_10 = *(L_9);
+		if ((((int32_t)L_10) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:703>
+		CHECKED_LOCAL_INIT(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit,(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_11;
+		L_11 = JobsUtility_get_ThreadIndexCount_mACE01CF323EEA395955468DBF3138A5447879526(NULL);
+		V_6 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		V_7 = 1;
+		goto IL_0097;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:706>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		int32_t* L_13;
+		L_13 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_12, NULL);
+		int32_t L_14 = V_7;
+		intptr_t L_15 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_14, ((int32_t)16))),NULL));
+		int32_t L_16 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_13, ((intptr_t)il2cpp_codegen_multiply(L_15, 4)))));
+		if ((((int32_t)L_16) < ((int32_t)0)))
+		{
+			goto IL_0091;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:708>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		int32_t* L_18;
+		L_18 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_17, NULL);
+		int32_t L_19 = V_7;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_19, ((int32_t)16))),NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_2 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:709>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_22 = ___0_data;
+		NullCheck(L_22);
+		uint8_t* L_23 = L_22->___next;
+		V_3 = (int32_t*)L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:710>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		int32_t* L_25;
+		L_25 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_24, NULL);
+		int32_t L_26 = V_7;
+		intptr_t L_27 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_26, ((int32_t)16))),NULL));
+		int32_t* L_28 = V_3;
+		int32_t L_29 = V_2;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t L_31 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_25, ((intptr_t)il2cpp_codegen_multiply(L_27, 4))))) = L_31;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:711>
+		int32_t* L_32 = V_3;
+		int32_t L_33 = V_2;
+		intptr_t L_34 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_33,NULL));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_32, ((intptr_t)il2cpp_codegen_multiply(L_34, 4))))) = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:712>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_35 = ___0_data;
+		int32_t* L_36;
+		L_36 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_35, NULL);
+		int32_t L_37 = V_2;
+		*(L_36) = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:713>
+		goto IL_009d;
+	}
+
+IL_0091:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_38 = V_7;
+		V_7 = ((int32_t)il2cpp_codegen_add(L_38, 1));
+	}
+
+IL_0097:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_39 = V_7;
+		int32_t L_40 = V_6;
+		if ((((int32_t)L_39) < ((int32_t)L_40)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_009d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:717>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_41 = ___0_data;
+		int32_t* L_42;
+		L_42 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_41, NULL);
+		int32_t L_43 = *(L_42);
+		if ((((int32_t)L_43) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:719>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_44 = ___0_data;
+		NullCheck(L_44);
+		int32_t L_45 = L_44->___keyCapacity;
+		if ((!(((uint32_t)L_45) == ((uint32_t)((int32_t)1073741823)))))
+		{
+			goto IL_00b6;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:721>
+		return (bool)0;
+	}
+
+IL_00b6:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:724>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		NullCheck(L_46);
+		int32_t L_47 = L_46->___keyCapacity;
+		int32_t L_48;
+		L_48 = UnsafeParallelHashMapData_GrowCapacity_m6E0EA2E9EE0A62622C294168DE5E971FDAB37FC6(L_47, NULL);
+		V_8 = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:725>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t L_50 = V_8;
+		int32_t L_51 = V_8;
+		int64_t L_52;
+		L_52 = UnsafeParallelHashMapData_GetBucketSize_m0BDD781341A8273DAE2364FC171828DFD42F7FEE(L_51, NULL);
+		AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A L_53 = ___4_allocation;
+		UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisGetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE_mC0E82A0B1A1EC050352545F5EC93D6BC31F4462C(L_49, L_50, L_52, L_53, NULL);
+	}
+
+IL_00d4:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:729>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_54 = ___0_data;
+		int32_t* L_55;
+		L_55 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_54, NULL);
+		int32_t L_56 = *(L_55);
+		V_2 = L_56;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:731>
+		int32_t L_57 = V_2;
+		if ((((int32_t)L_57) < ((int32_t)0)))
+		{
+			goto IL_00f5;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:733>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_58 = ___0_data;
+		int32_t* L_59;
+		L_59 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_58, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_60 = ___0_data;
+		NullCheck(L_60);
+		uint8_t* L_61 = L_60->___next;
+		int32_t L_62 = V_2;
+		intptr_t L_63 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_62,NULL));
+		int32_t L_64 = *(((int32_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_61, ((intptr_t)il2cpp_codegen_multiply(L_63, 4))))));
+		*(L_59) = L_64;
+		goto IL_0107;
+	}
+
+IL_00f5:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:737>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_65 = ___0_data;
+		NullCheck(L_65);
+		int32_t* L_66 = (int32_t*)(&L_65->___allocatedIndexLength);
+		int32_t* L_67 = L_66;
+		int32_t L_68 = *(L_67);
+		V_9 = L_68;
+		int32_t L_69 = V_9;
+		*(L_67) = ((int32_t)il2cpp_codegen_add(L_69, 1));
+		int32_t L_70 = V_9;
+		V_2 = L_70;
+	}
+
+IL_0107:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:743>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_71 = ___0_data;
+		NullCheck(L_71);
+		uint8_t* L_72 = L_71->___keys;
+		int32_t L_73 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_74 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_72, L_73, L_74, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:744>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_75 = ___0_data;
+		NullCheck(L_75);
+		uint8_t* L_76 = L_75->___values;
+		int32_t L_77 = V_2;
+		GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE L_78 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisGetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE_mDB78804EA3D927D67A30E26C69B1C76E457B3543_inline((void*)L_76, L_77, L_78, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:746>
+		int32_t L_79;
+		L_79 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_80 = ___0_data;
+		NullCheck(L_80);
+		int32_t L_81 = L_80->___bucketCapacityMask;
+		V_4 = ((int32_t)(L_79&L_81));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:748>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_82 = ___0_data;
+		NullCheck(L_82);
+		uint8_t* L_83 = L_82->___buckets;
+		V_5 = (int32_t*)L_83;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:749>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_84 = ___0_data;
+		NullCheck(L_84);
+		uint8_t* L_85 = L_84->___next;
+		V_3 = (int32_t*)L_85;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:750>
+		int32_t* L_86 = V_3;
+		int32_t L_87 = V_2;
+		intptr_t L_88 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_87,NULL));
+		int32_t* L_89 = V_5;
+		int32_t L_90 = V_4;
+		intptr_t L_91 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_90,NULL));
+		int32_t L_92 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_89, ((intptr_t)il2cpp_codegen_multiply(L_91, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_86, ((intptr_t)il2cpp_codegen_multiply(L_88, 4))))) = L_92;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:751>
+		int32_t* L_93 = V_5;
+		int32_t L_94 = V_4;
+		intptr_t L_95 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_94,NULL));
+		int32_t L_96 = V_2;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_93, ((intptr_t)il2cpp_codegen_multiply(L_95, 4))))) = L_96;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:753>
+		return (bool)1;
+	}
+
+IL_0162:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:756>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 114141
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UnsafeParallelHashMapBase_2_Remove_m774C8893E8A166E16080F166FE617F49C3B4C7EB (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, bool ___2_isMultiHashMap, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	int32_t V_5 = 0;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:761>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		int32_t L_1 = L_0->___keyCapacity;
+		if (L_1)
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:763>
+		return 0;
+	}
+
+IL_000a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:766>
+		V_0 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:769>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___buckets;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:770>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		uint8_t* L_5 = L_4->___next;
+		V_2 = (int32_t*)L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:771>
+		int32_t L_6;
+		L_6 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_6&L_8));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:772>
+		V_4 = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:773>
+		int32_t* L_9 = V_1;
+		int32_t L_10 = V_3;
+		intptr_t L_11 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_10,NULL));
+		int32_t L_12 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_9, ((intptr_t)il2cpp_codegen_multiply(L_11, 4)))));
+		V_5 = L_12;
+		goto IL_00bb;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:777>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_13 = ___0_data;
+		NullCheck(L_13);
+		uint8_t* L_14 = L_13->___keys;
+		int32_t L_15 = V_5;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_16;
+		L_16 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_14, L_15, NULL);
+		V_6 = L_16;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_17 = ___1_key;
+		bool L_18;
+		L_18 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_6), L_17, NULL);
+		if (!L_18)
+		{
+			goto IL_00ad;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:779>
+		int32_t L_19 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:782>
+		int32_t L_20 = V_4;
+		if ((((int32_t)L_20) >= ((int32_t)0)))
+		{
+			goto IL_0076;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:784>
+		int32_t* L_21 = V_1;
+		int32_t L_22 = V_3;
+		intptr_t L_23 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_22,NULL));
+		int32_t* L_24 = V_2;
+		int32_t L_25 = V_5;
+		intptr_t L_26 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_25,NULL));
+		int32_t L_27 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_24, ((intptr_t)il2cpp_codegen_multiply(L_26, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_21, ((intptr_t)il2cpp_codegen_multiply(L_23, 4))))) = L_27;
+		goto IL_0086;
+	}
+
+IL_0076:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:788>
+		int32_t* L_28 = V_2;
+		int32_t L_29 = V_4;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t* L_31 = V_2;
+		int32_t L_32 = V_5;
+		intptr_t L_33 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_32,NULL));
+		int32_t L_34 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_31, ((intptr_t)il2cpp_codegen_multiply(L_33, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4))))) = L_34;
+	}
+
+IL_0086:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:792>
+		int32_t* L_35 = V_2;
+		int32_t L_36 = V_5;
+		intptr_t L_37 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_36,NULL));
+		int32_t L_38 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_35, ((intptr_t)il2cpp_codegen_multiply(L_37, 4)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:793>
+		int32_t* L_39 = V_2;
+		int32_t L_40 = V_5;
+		intptr_t L_41 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_40,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_42 = ___0_data;
+		int32_t* L_43;
+		L_43 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_42, NULL);
+		int32_t L_44 = *(L_43);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_39, ((intptr_t)il2cpp_codegen_multiply(L_41, 4))))) = L_44;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:794>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_45 = ___0_data;
+		int32_t* L_46;
+		L_46 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_45, NULL);
+		int32_t L_47 = V_5;
+		*(L_46) = L_47;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:795>
+		V_5 = L_38;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:798>
+		bool L_48 = ___2_isMultiHashMap;
+		if (L_48)
+		{
+			goto IL_00bb;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:800>
+		goto IL_00cd;
+	}
+
+IL_00ad:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:805>
+		int32_t L_49 = V_5;
+		V_4 = L_49;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:806>
+		int32_t* L_50 = V_2;
+		int32_t L_51 = V_5;
+		intptr_t L_52 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_51,NULL));
+		int32_t L_53 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_50, ((intptr_t)il2cpp_codegen_multiply(L_52, 4)))));
+		V_5 = L_53;
+	}
+
+IL_00bb:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:775>
+		int32_t L_54 = V_5;
+		if ((((int32_t)L_54) < ((int32_t)0)))
+		{
+			goto IL_00cd;
+		}
+	}
+	{
+		int32_t L_55 = V_5;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_56 = ___0_data;
+		NullCheck(L_56);
+		int32_t L_57 = L_56->___keyCapacity;
+		if ((((int32_t)L_55) < ((int32_t)L_57)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_00cd:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:810>
+		int32_t L_58 = V_0;
+		return L_58;
+	}
+}
+// Method Definition Index: 114142
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_Remove_mD0A1B0B1715731195CED02FBB5BDF5BBCBA35A2C (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A ___1_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t* V_1 = NULL;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:816>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		uint8_t* L_1 = L_0->___buckets;
+		V_0 = (int32_t*)L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:817>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___next;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:818>
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* L_4 = (EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8*)(&(&___1_it)->___key);
+		int32_t L_5;
+		L_5 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410(L_4, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___bucketCapacityMask;
+		V_2 = ((int32_t)(L_5&L_7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:820>
+		int32_t* L_8 = V_0;
+		int32_t L_9 = V_2;
+		intptr_t L_10 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_9,NULL));
+		int32_t L_11 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_8, ((intptr_t)il2cpp_codegen_multiply(L_10, 4)))));
+		V_3 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:822>
+		int32_t L_12 = V_3;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_13 = ___1_it;
+		int32_t L_14 = L_13.___EntryIndex;
+		if ((!(((uint32_t)L_12) == ((uint32_t)L_14))))
+		{
+			goto IL_0051;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:824>
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_2;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t* L_18 = V_1;
+		int32_t L_19 = V_3;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4))))) = L_21;
+		goto IL_007b;
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:830>
+		int32_t* L_22 = V_1;
+		int32_t L_23 = V_3;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4)))));
+		V_3 = L_25;
+	}
+
+IL_0051:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:828>
+		int32_t L_26 = V_3;
+		if ((((int32_t)L_26) < ((int32_t)0)))
+		{
+			goto IL_0064;
+		}
+	}
+	{
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_3;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_31 = ___1_it;
+		int32_t L_32 = L_31.___EntryIndex;
+		if ((!(((uint32_t)L_30) == ((uint32_t)L_32))))
+		{
+			goto IL_0049;
+		}
+	}
+
+IL_0064:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:833>
+		int32_t L_33 = V_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:838>
+		int32_t* L_34 = V_1;
+		int32_t L_35 = V_3;
+		intptr_t L_36 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_35,NULL));
+		int32_t* L_37 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_38 = ___1_it;
+		int32_t L_39 = L_38.___EntryIndex;
+		intptr_t L_40 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_39,NULL));
+		int32_t L_41 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_37, ((intptr_t)il2cpp_codegen_multiply(L_40, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_34, ((intptr_t)il2cpp_codegen_multiply(L_36, 4))))) = L_41;
+	}
+
+IL_007b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:842>
+		int32_t* L_42 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_43 = ___1_it;
+		int32_t L_44 = L_43.___EntryIndex;
+		intptr_t L_45 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_44,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		int32_t* L_47;
+		L_47 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_46, NULL);
+		int32_t L_48 = *(L_47);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_42, ((intptr_t)il2cpp_codegen_multiply(L_45, 4))))) = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:843>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t* L_50;
+		L_50 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_49, NULL);
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_51 = ___1_it;
+		int32_t L_52 = L_51.___EntryIndex;
+		*(L_50) = L_52;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:844>
+		return;
+	}
+}
+// Method Definition Index: 114144
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mEA2AF71C579D65CCC8497070E003D7B374D63627 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:891>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___3_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		L_0->___key = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:893>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		int32_t L_3 = L_2->___allocatedIndexLength;
+		if ((((int32_t)L_3) > ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:895>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_4 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_5 = ___3_it;
+		V_2 = (-1);
+		L_5->___NextEntryIndex = (-1);
+		int32_t L_6 = V_2;
+		L_4->___EntryIndex = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:896>
+		GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE* L_7 = ___2_item;
+		il2cpp_codegen_initobj(L_7, sizeof(GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:897>
+		return (bool)0;
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:901>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		NullCheck(L_8);
+		uint8_t* L_9 = L_8->___buckets;
+		V_0 = (int32_t*)L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:902>
+		int32_t L_10;
+		L_10 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_11 = ___0_data;
+		NullCheck(L_11);
+		int32_t L_12 = L_11->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_10&L_12));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:903>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_13 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_14 = ___3_it;
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_1;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t L_18 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4)))));
+		int32_t L_19 = L_18;
+		V_2 = L_19;
+		L_14->___NextEntryIndex = L_19;
+		int32_t L_20 = V_2;
+		L_13->___EntryIndex = L_20;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:904>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_21 = ___0_data;
+		GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE* L_22 = ___2_item;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___3_it;
+		bool L_24;
+		L_24 = UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m4737F881339B10AF38F1EE1208BA4972AECFD506(L_21, L_22, L_23, NULL);
+		return L_24;
+	}
+}
+// Method Definition Index: 114145
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m4737F881339B10AF38F1EE1208BA4972AECFD506 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:909>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___2_it;
+		int32_t L_1 = L_0->___NextEntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:910>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_2 = ___2_it;
+		L_2->___NextEntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:911>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_3 = ___2_it;
+		L_3->___EntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:912>
+		GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE* L_4 = ___1_item;
+		il2cpp_codegen_initobj(L_4, sizeof(GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:913>
+		int32_t L_5 = V_0;
+		if ((((int32_t)L_5) < ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		int32_t L_6 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___keyCapacity;
+		if ((((int32_t)L_6) < ((int32_t)L_8)))
+		{
+			goto IL_002b;
+		}
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:915>
+		return (bool)0;
+	}
+
+IL_002b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:918>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_9 = ___0_data;
+		NullCheck(L_9);
+		uint8_t* L_10 = L_9->___next;
+		V_1 = (int32_t*)L_10;
+		goto IL_004b;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:921>
+		int32_t* L_11 = V_1;
+		int32_t L_12 = V_0;
+		intptr_t L_13 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_12,NULL));
+		int32_t L_14 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_11, ((intptr_t)il2cpp_codegen_multiply(L_13, 4)))));
+		V_0 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:922>
+		int32_t L_15 = V_0;
+		if ((((int32_t)L_15) < ((int32_t)0)))
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		int32_t L_16 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		int32_t L_18 = L_17->___keyCapacity;
+		if ((((int32_t)L_16) < ((int32_t)L_18)))
+		{
+			goto IL_004b;
+		}
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:924>
+		return (bool)0;
+	}
+
+IL_004b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:919>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_19 = ___0_data;
+		NullCheck(L_19);
+		uint8_t* L_20 = L_19->___keys;
+		int32_t L_21 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_22;
+		L_22 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_20, L_21, NULL);
+		V_2 = L_22;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___2_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_24 = L_23->___key;
+		bool L_25;
+		L_25 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_2), L_24, NULL);
+		if (!L_25)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:928>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_26 = ___2_it;
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_0;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		L_26->___NextEntryIndex = L_30;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:929>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_31 = ___2_it;
+		int32_t L_32 = V_0;
+		L_31->___EntryIndex = L_32;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:932>
+		GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE* L_33 = ___1_item;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		NullCheck(L_34);
+		uint8_t* L_35 = L_34->___values;
+		int32_t L_36 = V_0;
+		GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE L_37;
+		L_37 = UnsafeUtility_ReadArrayElement_TisGetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE_mEEA15398541E5337C75C6BABB0D8F991BFE564C6_inline((void*)L_35, L_36, NULL);
+		*(GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE*)L_33 = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:934>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114146
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_SetValue_mBD4A9229EA7323AB6D9679348C71F61F0AD722AC (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___1_it, GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE* ___2_item, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:939>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___1_it;
+		int32_t L_1 = L_0->___EntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:940>
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) < ((int32_t)0)))
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___keyCapacity;
+		if ((((int32_t)L_3) < ((int32_t)L_5)))
+		{
+			goto IL_0016;
+		}
+	}
+
+IL_0014:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:942>
+		return (bool)0;
+	}
+
+IL_0016:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:945>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___values;
+		int32_t L_8 = V_0;
+		GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE* L_9 = ___2_item;
+		GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE L_10 = (*(GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE*)L_9);
+		UnsafeUtility_WriteArrayElement_TisGetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE_mDB78804EA3D927D67A30E26C69B1C76E457B3543_inline((void*)L_7, L_8, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:946>
+		return (bool)1;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 114135
+// Method Definition Index: 114136
+// Method Definition Index: 114137
+// Method Definition Index: 114138
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAddAtomic_mF73780254D1624B41E08411B25858B2D4765E419 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:621>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		bool L_2;
+		L_2 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m54C3DB4A64298D00AAE072BEAE9A83BA2899A4EE(L_0, L_1, (&V_0), (&V_1), NULL);
+		if (!L_2)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:623>
+		return (bool)0;
+	}
+
+IL_000f:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:627>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		int32_t L_4 = ___3_threadIndex;
+		int32_t L_5;
+		L_5 = UnsafeParallelHashMapBase_2_AllocEntry_m42C5A8997605DB1A06EAFD059615FB4566E24CAF(L_3, L_4, NULL);
+		V_2 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:630>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___keys;
+		int32_t L_8 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_9 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_7, L_8, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:631>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_10 = ___0_data;
+		NullCheck(L_10);
+		uint8_t* L_11 = L_10->___values;
+		int32_t L_12 = V_2;
+		GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E L_13 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisGetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E_mF26DCA4D767F8B496D025E1FF0F9ECC15EE1C608_inline((void*)L_11, L_12, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:633>
+		int32_t L_14;
+		L_14 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_15 = ___0_data;
+		NullCheck(L_15);
+		int32_t L_16 = L_15->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_14&L_16));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:635>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		uint8_t* L_18 = L_17->___buckets;
+		V_4 = (int32_t*)L_18;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:639>
+		int32_t* L_19 = V_4;
+		int32_t L_20 = V_3;
+		intptr_t L_21 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_20,NULL));
+		int32_t L_22 = V_2;
+		int32_t L_23;
+		L_23 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_19, ((intptr_t)il2cpp_codegen_multiply(L_21, 4)))), L_22, (-1));
+		if ((((int32_t)L_23) == ((int32_t)(-1))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:641>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		NullCheck(L_24);
+		uint8_t* L_25 = L_24->___next;
+		V_5 = (int32_t*)L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:642>
+		V_6 = (-1);
+	}
+
+IL_006a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:649>
+		int32_t* L_26 = V_4;
+		int32_t L_27 = V_3;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))));
+		V_6 = L_29;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:650>
+		int32_t* L_30 = V_5;
+		int32_t L_31 = V_2;
+		intptr_t L_32 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_31,NULL));
+		int32_t L_33 = V_6;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_30, ((intptr_t)il2cpp_codegen_multiply(L_32, 4))))) = L_33;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:653>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_35 = ___1_key;
+		bool L_36;
+		L_36 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m54C3DB4A64298D00AAE072BEAE9A83BA2899A4EE(L_34, L_35, (&V_0), (&V_1), NULL);
+		if (!L_36)
+		{
+			goto IL_0095;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:656>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_37 = ___0_data;
+		int32_t L_38 = V_2;
+		int32_t L_39 = ___3_threadIndex;
+		UnsafeParallelHashMapBase_2_FreeEntry_mFD9621CF474F5EAD494A772F87915CF92E9A1A08(L_37, L_38, L_39, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:658>
+		return (bool)0;
+	}
+
+IL_0095:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:661>
+		int32_t* L_40 = V_4;
+		int32_t L_41 = V_3;
+		intptr_t L_42 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_41,NULL));
+		int32_t L_43 = V_2;
+		int32_t L_44 = V_6;
+		int32_t L_45;
+		L_45 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_40, ((intptr_t)il2cpp_codegen_multiply(L_42, 4)))), L_43, L_44);
+		int32_t L_46 = V_6;
+		if ((!(((uint32_t)L_45) == ((uint32_t)L_46))))
+		{
+			goto IL_006a;
+		}
+	}
+
+IL_00a8:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:664>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114139
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_AddAtomicMulti_m654CA33B6FD157AB4B977522DD7332831AB2CBBE (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:670>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		int32_t L_1 = ___3_threadIndex;
+		int32_t L_2;
+		L_2 = UnsafeParallelHashMapBase_2_AllocEntry_m42C5A8997605DB1A06EAFD059615FB4566E24CAF(L_0, L_1, NULL);
+		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:673>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		NullCheck(L_3);
+		uint8_t* L_4 = L_3->___keys;
+		int32_t L_5 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_6 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_4, L_5, L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:674>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		uint8_t* L_8 = L_7->___values;
+		int32_t L_9 = V_0;
+		GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E L_10 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisGetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E_mF26DCA4D767F8B496D025E1FF0F9ECC15EE1C608_inline((void*)L_8, L_9, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:676>
+		int32_t L_11;
+		L_11 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		NullCheck(L_12);
+		int32_t L_13 = L_12->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_11&L_13));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:678>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_14 = ___0_data;
+		NullCheck(L_14);
+		uint8_t* L_15 = L_14->___buckets;
+		V_2 = (int32_t*)L_15;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:681>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_16 = ___0_data;
+		NullCheck(L_16);
+		uint8_t* L_17 = L_16->___next;
+		V_4 = (int32_t*)L_17;
+	}
+
+IL_0046:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:684>
+		int32_t* L_18 = V_2;
+		int32_t L_19 = V_1;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_3 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:685>
+		int32_t* L_22 = V_4;
+		int32_t L_23 = V_0;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = V_3;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4))))) = L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:687>
+		int32_t* L_26 = V_2;
+		int32_t L_27 = V_1;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = V_0;
+		int32_t L_30 = V_3;
+		int32_t L_31;
+		L_31 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))), L_29, L_30);
+		int32_t L_32 = V_3;
+		if ((!(((uint32_t)L_31) == ((uint32_t)L_32))))
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:688>
+		return;
+	}
+}
+// Method Definition Index: 114140
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAdd_mD7A11F02BA8A8633205803C315F104C83228E14A (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E ___2_item, bool ___3_isMultiHashMap, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___4_allocation, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit);
+	GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t* V_3 = NULL;
+	int32_t V_4 = 0;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	int32_t V_7 = 0;
+	int32_t V_8 = 0;
+	int32_t V_9 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:695>
+		bool L_0 = ___3_isMultiHashMap;
+		if (L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_1 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_2 = ___1_key;
+		bool L_3;
+		L_3 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m54C3DB4A64298D00AAE072BEAE9A83BA2899A4EE(L_1, L_2, (&V_0), (&V_1), NULL);
+		if (L_3)
+		{
+			goto IL_0162;
+		}
+	}
+
+IL_0013:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:701>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___allocatedIndexLength;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___keyCapacity;
+		if ((((int32_t)L_5) < ((int32_t)L_7)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		int32_t* L_9;
+		L_9 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_8, NULL);
+		int32_t L_10 = *(L_9);
+		if ((((int32_t)L_10) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:703>
+		CHECKED_LOCAL_INIT(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit,(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_11;
+		L_11 = JobsUtility_get_ThreadIndexCount_mACE01CF323EEA395955468DBF3138A5447879526(NULL);
+		V_6 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		V_7 = 1;
+		goto IL_0097;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:706>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		int32_t* L_13;
+		L_13 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_12, NULL);
+		int32_t L_14 = V_7;
+		intptr_t L_15 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_14, ((int32_t)16))),NULL));
+		int32_t L_16 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_13, ((intptr_t)il2cpp_codegen_multiply(L_15, 4)))));
+		if ((((int32_t)L_16) < ((int32_t)0)))
+		{
+			goto IL_0091;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:708>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		int32_t* L_18;
+		L_18 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_17, NULL);
+		int32_t L_19 = V_7;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_19, ((int32_t)16))),NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_2 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:709>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_22 = ___0_data;
+		NullCheck(L_22);
+		uint8_t* L_23 = L_22->___next;
+		V_3 = (int32_t*)L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:710>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		int32_t* L_25;
+		L_25 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_24, NULL);
+		int32_t L_26 = V_7;
+		intptr_t L_27 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_26, ((int32_t)16))),NULL));
+		int32_t* L_28 = V_3;
+		int32_t L_29 = V_2;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t L_31 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_25, ((intptr_t)il2cpp_codegen_multiply(L_27, 4))))) = L_31;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:711>
+		int32_t* L_32 = V_3;
+		int32_t L_33 = V_2;
+		intptr_t L_34 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_33,NULL));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_32, ((intptr_t)il2cpp_codegen_multiply(L_34, 4))))) = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:712>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_35 = ___0_data;
+		int32_t* L_36;
+		L_36 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_35, NULL);
+		int32_t L_37 = V_2;
+		*(L_36) = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:713>
+		goto IL_009d;
+	}
+
+IL_0091:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_38 = V_7;
+		V_7 = ((int32_t)il2cpp_codegen_add(L_38, 1));
+	}
+
+IL_0097:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_39 = V_7;
+		int32_t L_40 = V_6;
+		if ((((int32_t)L_39) < ((int32_t)L_40)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_009d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:717>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_41 = ___0_data;
+		int32_t* L_42;
+		L_42 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_41, NULL);
+		int32_t L_43 = *(L_42);
+		if ((((int32_t)L_43) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:719>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_44 = ___0_data;
+		NullCheck(L_44);
+		int32_t L_45 = L_44->___keyCapacity;
+		if ((!(((uint32_t)L_45) == ((uint32_t)((int32_t)1073741823)))))
+		{
+			goto IL_00b6;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:721>
+		return (bool)0;
+	}
+
+IL_00b6:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:724>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		NullCheck(L_46);
+		int32_t L_47 = L_46->___keyCapacity;
+		int32_t L_48;
+		L_48 = UnsafeParallelHashMapData_GrowCapacity_m6E0EA2E9EE0A62622C294168DE5E971FDAB37FC6(L_47, NULL);
+		V_8 = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:725>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t L_50 = V_8;
+		int32_t L_51 = V_8;
+		int64_t L_52;
+		L_52 = UnsafeParallelHashMapData_GetBucketSize_m0BDD781341A8273DAE2364FC171828DFD42F7FEE(L_51, NULL);
+		AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A L_53 = ___4_allocation;
+		UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisGetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E_m29A4EABD9D2411C23FD101765FD33848AD5D2B5D(L_49, L_50, L_52, L_53, NULL);
+	}
+
+IL_00d4:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:729>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_54 = ___0_data;
+		int32_t* L_55;
+		L_55 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_54, NULL);
+		int32_t L_56 = *(L_55);
+		V_2 = L_56;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:731>
+		int32_t L_57 = V_2;
+		if ((((int32_t)L_57) < ((int32_t)0)))
+		{
+			goto IL_00f5;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:733>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_58 = ___0_data;
+		int32_t* L_59;
+		L_59 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_58, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_60 = ___0_data;
+		NullCheck(L_60);
+		uint8_t* L_61 = L_60->___next;
+		int32_t L_62 = V_2;
+		intptr_t L_63 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_62,NULL));
+		int32_t L_64 = *(((int32_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_61, ((intptr_t)il2cpp_codegen_multiply(L_63, 4))))));
+		*(L_59) = L_64;
+		goto IL_0107;
+	}
+
+IL_00f5:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:737>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_65 = ___0_data;
+		NullCheck(L_65);
+		int32_t* L_66 = (int32_t*)(&L_65->___allocatedIndexLength);
+		int32_t* L_67 = L_66;
+		int32_t L_68 = *(L_67);
+		V_9 = L_68;
+		int32_t L_69 = V_9;
+		*(L_67) = ((int32_t)il2cpp_codegen_add(L_69, 1));
+		int32_t L_70 = V_9;
+		V_2 = L_70;
+	}
+
+IL_0107:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:743>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_71 = ___0_data;
+		NullCheck(L_71);
+		uint8_t* L_72 = L_71->___keys;
+		int32_t L_73 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_74 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_72, L_73, L_74, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:744>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_75 = ___0_data;
+		NullCheck(L_75);
+		uint8_t* L_76 = L_75->___values;
+		int32_t L_77 = V_2;
+		GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E L_78 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisGetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E_mF26DCA4D767F8B496D025E1FF0F9ECC15EE1C608_inline((void*)L_76, L_77, L_78, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:746>
+		int32_t L_79;
+		L_79 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_80 = ___0_data;
+		NullCheck(L_80);
+		int32_t L_81 = L_80->___bucketCapacityMask;
+		V_4 = ((int32_t)(L_79&L_81));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:748>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_82 = ___0_data;
+		NullCheck(L_82);
+		uint8_t* L_83 = L_82->___buckets;
+		V_5 = (int32_t*)L_83;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:749>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_84 = ___0_data;
+		NullCheck(L_84);
+		uint8_t* L_85 = L_84->___next;
+		V_3 = (int32_t*)L_85;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:750>
+		int32_t* L_86 = V_3;
+		int32_t L_87 = V_2;
+		intptr_t L_88 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_87,NULL));
+		int32_t* L_89 = V_5;
+		int32_t L_90 = V_4;
+		intptr_t L_91 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_90,NULL));
+		int32_t L_92 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_89, ((intptr_t)il2cpp_codegen_multiply(L_91, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_86, ((intptr_t)il2cpp_codegen_multiply(L_88, 4))))) = L_92;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:751>
+		int32_t* L_93 = V_5;
+		int32_t L_94 = V_4;
+		intptr_t L_95 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_94,NULL));
+		int32_t L_96 = V_2;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_93, ((intptr_t)il2cpp_codegen_multiply(L_95, 4))))) = L_96;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:753>
+		return (bool)1;
+	}
+
+IL_0162:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:756>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 114141
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UnsafeParallelHashMapBase_2_Remove_mEB1072A09D87664713B49A262B5E200D2F028514 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, bool ___2_isMultiHashMap, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	int32_t V_5 = 0;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:761>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		int32_t L_1 = L_0->___keyCapacity;
+		if (L_1)
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:763>
+		return 0;
+	}
+
+IL_000a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:766>
+		V_0 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:769>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___buckets;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:770>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		uint8_t* L_5 = L_4->___next;
+		V_2 = (int32_t*)L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:771>
+		int32_t L_6;
+		L_6 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_6&L_8));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:772>
+		V_4 = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:773>
+		int32_t* L_9 = V_1;
+		int32_t L_10 = V_3;
+		intptr_t L_11 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_10,NULL));
+		int32_t L_12 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_9, ((intptr_t)il2cpp_codegen_multiply(L_11, 4)))));
+		V_5 = L_12;
+		goto IL_00bb;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:777>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_13 = ___0_data;
+		NullCheck(L_13);
+		uint8_t* L_14 = L_13->___keys;
+		int32_t L_15 = V_5;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_16;
+		L_16 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_14, L_15, NULL);
+		V_6 = L_16;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_17 = ___1_key;
+		bool L_18;
+		L_18 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_6), L_17, NULL);
+		if (!L_18)
+		{
+			goto IL_00ad;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:779>
+		int32_t L_19 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:782>
+		int32_t L_20 = V_4;
+		if ((((int32_t)L_20) >= ((int32_t)0)))
+		{
+			goto IL_0076;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:784>
+		int32_t* L_21 = V_1;
+		int32_t L_22 = V_3;
+		intptr_t L_23 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_22,NULL));
+		int32_t* L_24 = V_2;
+		int32_t L_25 = V_5;
+		intptr_t L_26 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_25,NULL));
+		int32_t L_27 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_24, ((intptr_t)il2cpp_codegen_multiply(L_26, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_21, ((intptr_t)il2cpp_codegen_multiply(L_23, 4))))) = L_27;
+		goto IL_0086;
+	}
+
+IL_0076:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:788>
+		int32_t* L_28 = V_2;
+		int32_t L_29 = V_4;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t* L_31 = V_2;
+		int32_t L_32 = V_5;
+		intptr_t L_33 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_32,NULL));
+		int32_t L_34 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_31, ((intptr_t)il2cpp_codegen_multiply(L_33, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4))))) = L_34;
+	}
+
+IL_0086:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:792>
+		int32_t* L_35 = V_2;
+		int32_t L_36 = V_5;
+		intptr_t L_37 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_36,NULL));
+		int32_t L_38 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_35, ((intptr_t)il2cpp_codegen_multiply(L_37, 4)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:793>
+		int32_t* L_39 = V_2;
+		int32_t L_40 = V_5;
+		intptr_t L_41 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_40,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_42 = ___0_data;
+		int32_t* L_43;
+		L_43 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_42, NULL);
+		int32_t L_44 = *(L_43);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_39, ((intptr_t)il2cpp_codegen_multiply(L_41, 4))))) = L_44;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:794>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_45 = ___0_data;
+		int32_t* L_46;
+		L_46 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_45, NULL);
+		int32_t L_47 = V_5;
+		*(L_46) = L_47;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:795>
+		V_5 = L_38;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:798>
+		bool L_48 = ___2_isMultiHashMap;
+		if (L_48)
+		{
+			goto IL_00bb;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:800>
+		goto IL_00cd;
+	}
+
+IL_00ad:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:805>
+		int32_t L_49 = V_5;
+		V_4 = L_49;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:806>
+		int32_t* L_50 = V_2;
+		int32_t L_51 = V_5;
+		intptr_t L_52 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_51,NULL));
+		int32_t L_53 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_50, ((intptr_t)il2cpp_codegen_multiply(L_52, 4)))));
+		V_5 = L_53;
+	}
+
+IL_00bb:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:775>
+		int32_t L_54 = V_5;
+		if ((((int32_t)L_54) < ((int32_t)0)))
+		{
+			goto IL_00cd;
+		}
+	}
+	{
+		int32_t L_55 = V_5;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_56 = ___0_data;
+		NullCheck(L_56);
+		int32_t L_57 = L_56->___keyCapacity;
+		if ((((int32_t)L_55) < ((int32_t)L_57)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_00cd:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:810>
+		int32_t L_58 = V_0;
+		return L_58;
+	}
+}
+// Method Definition Index: 114142
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_Remove_m8018A379F7BD3419CD5BA62AB7421B7ADA2B6DCA (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A ___1_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t* V_1 = NULL;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:816>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		uint8_t* L_1 = L_0->___buckets;
+		V_0 = (int32_t*)L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:817>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___next;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:818>
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* L_4 = (EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8*)(&(&___1_it)->___key);
+		int32_t L_5;
+		L_5 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410(L_4, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___bucketCapacityMask;
+		V_2 = ((int32_t)(L_5&L_7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:820>
+		int32_t* L_8 = V_0;
+		int32_t L_9 = V_2;
+		intptr_t L_10 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_9,NULL));
+		int32_t L_11 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_8, ((intptr_t)il2cpp_codegen_multiply(L_10, 4)))));
+		V_3 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:822>
+		int32_t L_12 = V_3;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_13 = ___1_it;
+		int32_t L_14 = L_13.___EntryIndex;
+		if ((!(((uint32_t)L_12) == ((uint32_t)L_14))))
+		{
+			goto IL_0051;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:824>
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_2;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t* L_18 = V_1;
+		int32_t L_19 = V_3;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4))))) = L_21;
+		goto IL_007b;
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:830>
+		int32_t* L_22 = V_1;
+		int32_t L_23 = V_3;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4)))));
+		V_3 = L_25;
+	}
+
+IL_0051:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:828>
+		int32_t L_26 = V_3;
+		if ((((int32_t)L_26) < ((int32_t)0)))
+		{
+			goto IL_0064;
+		}
+	}
+	{
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_3;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_31 = ___1_it;
+		int32_t L_32 = L_31.___EntryIndex;
+		if ((!(((uint32_t)L_30) == ((uint32_t)L_32))))
+		{
+			goto IL_0049;
+		}
+	}
+
+IL_0064:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:833>
+		int32_t L_33 = V_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:838>
+		int32_t* L_34 = V_1;
+		int32_t L_35 = V_3;
+		intptr_t L_36 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_35,NULL));
+		int32_t* L_37 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_38 = ___1_it;
+		int32_t L_39 = L_38.___EntryIndex;
+		intptr_t L_40 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_39,NULL));
+		int32_t L_41 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_37, ((intptr_t)il2cpp_codegen_multiply(L_40, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_34, ((intptr_t)il2cpp_codegen_multiply(L_36, 4))))) = L_41;
+	}
+
+IL_007b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:842>
+		int32_t* L_42 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_43 = ___1_it;
+		int32_t L_44 = L_43.___EntryIndex;
+		intptr_t L_45 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_44,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		int32_t* L_47;
+		L_47 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_46, NULL);
+		int32_t L_48 = *(L_47);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_42, ((intptr_t)il2cpp_codegen_multiply(L_45, 4))))) = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:843>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t* L_50;
+		L_50 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_49, NULL);
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_51 = ___1_it;
+		int32_t L_52 = L_51.___EntryIndex;
+		*(L_50) = L_52;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:844>
+		return;
+	}
+}
+// Method Definition Index: 114144
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m54C3DB4A64298D00AAE072BEAE9A83BA2899A4EE (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:891>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___3_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		L_0->___key = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:893>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		int32_t L_3 = L_2->___allocatedIndexLength;
+		if ((((int32_t)L_3) > ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:895>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_4 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_5 = ___3_it;
+		V_2 = (-1);
+		L_5->___NextEntryIndex = (-1);
+		int32_t L_6 = V_2;
+		L_4->___EntryIndex = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:896>
+		GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E* L_7 = ___2_item;
+		il2cpp_codegen_initobj(L_7, sizeof(GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:897>
+		return (bool)0;
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:901>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		NullCheck(L_8);
+		uint8_t* L_9 = L_8->___buckets;
+		V_0 = (int32_t*)L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:902>
+		int32_t L_10;
+		L_10 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_11 = ___0_data;
+		NullCheck(L_11);
+		int32_t L_12 = L_11->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_10&L_12));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:903>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_13 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_14 = ___3_it;
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_1;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t L_18 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4)))));
+		int32_t L_19 = L_18;
+		V_2 = L_19;
+		L_14->___NextEntryIndex = L_19;
+		int32_t L_20 = V_2;
+		L_13->___EntryIndex = L_20;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:904>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_21 = ___0_data;
+		GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E* L_22 = ___2_item;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___3_it;
+		bool L_24;
+		L_24 = UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_mE6E60524BADA4DE3495450F0CBD3F4B1CACD3781(L_21, L_22, L_23, NULL);
+		return L_24;
+	}
+}
+// Method Definition Index: 114145
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_mE6E60524BADA4DE3495450F0CBD3F4B1CACD3781 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:909>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___2_it;
+		int32_t L_1 = L_0->___NextEntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:910>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_2 = ___2_it;
+		L_2->___NextEntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:911>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_3 = ___2_it;
+		L_3->___EntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:912>
+		GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E* L_4 = ___1_item;
+		il2cpp_codegen_initobj(L_4, sizeof(GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:913>
+		int32_t L_5 = V_0;
+		if ((((int32_t)L_5) < ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		int32_t L_6 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___keyCapacity;
+		if ((((int32_t)L_6) < ((int32_t)L_8)))
+		{
+			goto IL_002b;
+		}
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:915>
+		return (bool)0;
+	}
+
+IL_002b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:918>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_9 = ___0_data;
+		NullCheck(L_9);
+		uint8_t* L_10 = L_9->___next;
+		V_1 = (int32_t*)L_10;
+		goto IL_004b;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:921>
+		int32_t* L_11 = V_1;
+		int32_t L_12 = V_0;
+		intptr_t L_13 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_12,NULL));
+		int32_t L_14 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_11, ((intptr_t)il2cpp_codegen_multiply(L_13, 4)))));
+		V_0 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:922>
+		int32_t L_15 = V_0;
+		if ((((int32_t)L_15) < ((int32_t)0)))
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		int32_t L_16 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		int32_t L_18 = L_17->___keyCapacity;
+		if ((((int32_t)L_16) < ((int32_t)L_18)))
+		{
+			goto IL_004b;
+		}
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:924>
+		return (bool)0;
+	}
+
+IL_004b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:919>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_19 = ___0_data;
+		NullCheck(L_19);
+		uint8_t* L_20 = L_19->___keys;
+		int32_t L_21 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_22;
+		L_22 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_20, L_21, NULL);
+		V_2 = L_22;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___2_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_24 = L_23->___key;
+		bool L_25;
+		L_25 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_2), L_24, NULL);
+		if (!L_25)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:928>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_26 = ___2_it;
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_0;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		L_26->___NextEntryIndex = L_30;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:929>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_31 = ___2_it;
+		int32_t L_32 = V_0;
+		L_31->___EntryIndex = L_32;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:932>
+		GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E* L_33 = ___1_item;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		NullCheck(L_34);
+		uint8_t* L_35 = L_34->___values;
+		int32_t L_36 = V_0;
+		GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E L_37;
+		L_37 = UnsafeUtility_ReadArrayElement_TisGetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E_m60B247B6E09D2E8045923AB015E1194CFF00A143_inline((void*)L_35, L_36, NULL);
+		*(GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E*)L_33 = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:934>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114146
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_SetValue_m1F84AB2A75CEE3BCC78C69112A7B1837C0605855 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___1_it, GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E* ___2_item, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:939>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___1_it;
+		int32_t L_1 = L_0->___EntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:940>
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) < ((int32_t)0)))
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___keyCapacity;
+		if ((((int32_t)L_3) < ((int32_t)L_5)))
+		{
+			goto IL_0016;
+		}
+	}
+
+IL_0014:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:942>
+		return (bool)0;
+	}
+
+IL_0016:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:945>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___values;
+		int32_t L_8 = V_0;
+		GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E* L_9 = ___2_item;
+		GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E L_10 = (*(GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E*)L_9);
+		UnsafeUtility_WriteArrayElement_TisGetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E_mF26DCA4D767F8B496D025E1FF0F9ECC15EE1C608_inline((void*)L_7, L_8, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:946>
+		return (bool)1;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 114135
+// Method Definition Index: 114136
+// Method Definition Index: 114137
+// Method Definition Index: 114138
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAddAtomic_m6463845F70C8C35F341D016F80EE78B8D0794C83 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:621>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		bool L_2;
+		L_2 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mD9ADB8F6321B254A317807F290D52D6B2B9CEF3F(L_0, L_1, (&V_0), (&V_1), NULL);
+		if (!L_2)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:623>
+		return (bool)0;
+	}
+
+IL_000f:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:627>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		int32_t L_4 = ___3_threadIndex;
+		int32_t L_5;
+		L_5 = UnsafeParallelHashMapBase_2_AllocEntry_mE14028CC4A50ABDD722C00B8903E3D161B568AF8(L_3, L_4, NULL);
+		V_2 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:630>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___keys;
+		int32_t L_8 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_9 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_7, L_8, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:631>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_10 = ___0_data;
+		NullCheck(L_10);
+		uint8_t* L_11 = L_10->___values;
+		int32_t L_12 = V_2;
+		GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B L_13 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisGetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B_m41F2EC05E767EF76E815A7258401D937CD9C9DC4_inline((void*)L_11, L_12, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:633>
+		int32_t L_14;
+		L_14 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_15 = ___0_data;
+		NullCheck(L_15);
+		int32_t L_16 = L_15->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_14&L_16));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:635>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		uint8_t* L_18 = L_17->___buckets;
+		V_4 = (int32_t*)L_18;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:639>
+		int32_t* L_19 = V_4;
+		int32_t L_20 = V_3;
+		intptr_t L_21 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_20,NULL));
+		int32_t L_22 = V_2;
+		int32_t L_23;
+		L_23 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_19, ((intptr_t)il2cpp_codegen_multiply(L_21, 4)))), L_22, (-1));
+		if ((((int32_t)L_23) == ((int32_t)(-1))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:641>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		NullCheck(L_24);
+		uint8_t* L_25 = L_24->___next;
+		V_5 = (int32_t*)L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:642>
+		V_6 = (-1);
+	}
+
+IL_006a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:649>
+		int32_t* L_26 = V_4;
+		int32_t L_27 = V_3;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))));
+		V_6 = L_29;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:650>
+		int32_t* L_30 = V_5;
+		int32_t L_31 = V_2;
+		intptr_t L_32 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_31,NULL));
+		int32_t L_33 = V_6;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_30, ((intptr_t)il2cpp_codegen_multiply(L_32, 4))))) = L_33;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:653>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_35 = ___1_key;
+		bool L_36;
+		L_36 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mD9ADB8F6321B254A317807F290D52D6B2B9CEF3F(L_34, L_35, (&V_0), (&V_1), NULL);
+		if (!L_36)
+		{
+			goto IL_0095;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:656>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_37 = ___0_data;
+		int32_t L_38 = V_2;
+		int32_t L_39 = ___3_threadIndex;
+		UnsafeParallelHashMapBase_2_FreeEntry_m0D8C4C17FC24D819FD5F6B7E8F87074D4D81B5AB(L_37, L_38, L_39, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:658>
+		return (bool)0;
+	}
+
+IL_0095:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:661>
+		int32_t* L_40 = V_4;
+		int32_t L_41 = V_3;
+		intptr_t L_42 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_41,NULL));
+		int32_t L_43 = V_2;
+		int32_t L_44 = V_6;
+		int32_t L_45;
+		L_45 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_40, ((intptr_t)il2cpp_codegen_multiply(L_42, 4)))), L_43, L_44);
+		int32_t L_46 = V_6;
+		if ((!(((uint32_t)L_45) == ((uint32_t)L_46))))
+		{
+			goto IL_006a;
+		}
+	}
+
+IL_00a8:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:664>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114139
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_AddAtomicMulti_m25D03954442C5F9F429EEE7C2DADB47591F3DD4D (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:670>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		int32_t L_1 = ___3_threadIndex;
+		int32_t L_2;
+		L_2 = UnsafeParallelHashMapBase_2_AllocEntry_mE14028CC4A50ABDD722C00B8903E3D161B568AF8(L_0, L_1, NULL);
+		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:673>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		NullCheck(L_3);
+		uint8_t* L_4 = L_3->___keys;
+		int32_t L_5 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_6 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_4, L_5, L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:674>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		uint8_t* L_8 = L_7->___values;
+		int32_t L_9 = V_0;
+		GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B L_10 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisGetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B_m41F2EC05E767EF76E815A7258401D937CD9C9DC4_inline((void*)L_8, L_9, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:676>
+		int32_t L_11;
+		L_11 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		NullCheck(L_12);
+		int32_t L_13 = L_12->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_11&L_13));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:678>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_14 = ___0_data;
+		NullCheck(L_14);
+		uint8_t* L_15 = L_14->___buckets;
+		V_2 = (int32_t*)L_15;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:681>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_16 = ___0_data;
+		NullCheck(L_16);
+		uint8_t* L_17 = L_16->___next;
+		V_4 = (int32_t*)L_17;
+	}
+
+IL_0046:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:684>
+		int32_t* L_18 = V_2;
+		int32_t L_19 = V_1;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_3 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:685>
+		int32_t* L_22 = V_4;
+		int32_t L_23 = V_0;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = V_3;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4))))) = L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:687>
+		int32_t* L_26 = V_2;
+		int32_t L_27 = V_1;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = V_0;
+		int32_t L_30 = V_3;
+		int32_t L_31;
+		L_31 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))), L_29, L_30);
+		int32_t L_32 = V_3;
+		if ((!(((uint32_t)L_31) == ((uint32_t)L_32))))
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:688>
+		return;
+	}
+}
+// Method Definition Index: 114140
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAdd_m47B1E3B14D14AFBE7885CFBEB1252F1994950671 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B ___2_item, bool ___3_isMultiHashMap, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___4_allocation, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit);
+	GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t* V_3 = NULL;
+	int32_t V_4 = 0;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	int32_t V_7 = 0;
+	int32_t V_8 = 0;
+	int32_t V_9 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:695>
+		bool L_0 = ___3_isMultiHashMap;
+		if (L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_1 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_2 = ___1_key;
+		bool L_3;
+		L_3 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mD9ADB8F6321B254A317807F290D52D6B2B9CEF3F(L_1, L_2, (&V_0), (&V_1), NULL);
+		if (L_3)
+		{
+			goto IL_0162;
+		}
+	}
+
+IL_0013:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:701>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___allocatedIndexLength;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___keyCapacity;
+		if ((((int32_t)L_5) < ((int32_t)L_7)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		int32_t* L_9;
+		L_9 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_8, NULL);
+		int32_t L_10 = *(L_9);
+		if ((((int32_t)L_10) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:703>
+		CHECKED_LOCAL_INIT(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit,(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_11;
+		L_11 = JobsUtility_get_ThreadIndexCount_mACE01CF323EEA395955468DBF3138A5447879526(NULL);
+		V_6 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		V_7 = 1;
+		goto IL_0097;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:706>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		int32_t* L_13;
+		L_13 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_12, NULL);
+		int32_t L_14 = V_7;
+		intptr_t L_15 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_14, ((int32_t)16))),NULL));
+		int32_t L_16 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_13, ((intptr_t)il2cpp_codegen_multiply(L_15, 4)))));
+		if ((((int32_t)L_16) < ((int32_t)0)))
+		{
+			goto IL_0091;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:708>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		int32_t* L_18;
+		L_18 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_17, NULL);
+		int32_t L_19 = V_7;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_19, ((int32_t)16))),NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_2 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:709>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_22 = ___0_data;
+		NullCheck(L_22);
+		uint8_t* L_23 = L_22->___next;
+		V_3 = (int32_t*)L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:710>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		int32_t* L_25;
+		L_25 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_24, NULL);
+		int32_t L_26 = V_7;
+		intptr_t L_27 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_26, ((int32_t)16))),NULL));
+		int32_t* L_28 = V_3;
+		int32_t L_29 = V_2;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t L_31 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_25, ((intptr_t)il2cpp_codegen_multiply(L_27, 4))))) = L_31;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:711>
+		int32_t* L_32 = V_3;
+		int32_t L_33 = V_2;
+		intptr_t L_34 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_33,NULL));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_32, ((intptr_t)il2cpp_codegen_multiply(L_34, 4))))) = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:712>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_35 = ___0_data;
+		int32_t* L_36;
+		L_36 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_35, NULL);
+		int32_t L_37 = V_2;
+		*(L_36) = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:713>
+		goto IL_009d;
+	}
+
+IL_0091:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_38 = V_7;
+		V_7 = ((int32_t)il2cpp_codegen_add(L_38, 1));
+	}
+
+IL_0097:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_39 = V_7;
+		int32_t L_40 = V_6;
+		if ((((int32_t)L_39) < ((int32_t)L_40)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_009d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:717>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_41 = ___0_data;
+		int32_t* L_42;
+		L_42 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_41, NULL);
+		int32_t L_43 = *(L_42);
+		if ((((int32_t)L_43) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:719>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_44 = ___0_data;
+		NullCheck(L_44);
+		int32_t L_45 = L_44->___keyCapacity;
+		if ((!(((uint32_t)L_45) == ((uint32_t)((int32_t)1073741823)))))
+		{
+			goto IL_00b6;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:721>
+		return (bool)0;
+	}
+
+IL_00b6:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:724>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		NullCheck(L_46);
+		int32_t L_47 = L_46->___keyCapacity;
+		int32_t L_48;
+		L_48 = UnsafeParallelHashMapData_GrowCapacity_m6E0EA2E9EE0A62622C294168DE5E971FDAB37FC6(L_47, NULL);
+		V_8 = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:725>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t L_50 = V_8;
+		int32_t L_51 = V_8;
+		int64_t L_52;
+		L_52 = UnsafeParallelHashMapData_GetBucketSize_m0BDD781341A8273DAE2364FC171828DFD42F7FEE(L_51, NULL);
+		AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A L_53 = ___4_allocation;
+		UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisGetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B_m49FA5B870B408E83ABBCACF05031D99A5A84CA45(L_49, L_50, L_52, L_53, NULL);
+	}
+
+IL_00d4:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:729>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_54 = ___0_data;
+		int32_t* L_55;
+		L_55 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_54, NULL);
+		int32_t L_56 = *(L_55);
+		V_2 = L_56;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:731>
+		int32_t L_57 = V_2;
+		if ((((int32_t)L_57) < ((int32_t)0)))
+		{
+			goto IL_00f5;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:733>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_58 = ___0_data;
+		int32_t* L_59;
+		L_59 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_58, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_60 = ___0_data;
+		NullCheck(L_60);
+		uint8_t* L_61 = L_60->___next;
+		int32_t L_62 = V_2;
+		intptr_t L_63 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_62,NULL));
+		int32_t L_64 = *(((int32_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_61, ((intptr_t)il2cpp_codegen_multiply(L_63, 4))))));
+		*(L_59) = L_64;
+		goto IL_0107;
+	}
+
+IL_00f5:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:737>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_65 = ___0_data;
+		NullCheck(L_65);
+		int32_t* L_66 = (int32_t*)(&L_65->___allocatedIndexLength);
+		int32_t* L_67 = L_66;
+		int32_t L_68 = *(L_67);
+		V_9 = L_68;
+		int32_t L_69 = V_9;
+		*(L_67) = ((int32_t)il2cpp_codegen_add(L_69, 1));
+		int32_t L_70 = V_9;
+		V_2 = L_70;
+	}
+
+IL_0107:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:743>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_71 = ___0_data;
+		NullCheck(L_71);
+		uint8_t* L_72 = L_71->___keys;
+		int32_t L_73 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_74 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_72, L_73, L_74, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:744>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_75 = ___0_data;
+		NullCheck(L_75);
+		uint8_t* L_76 = L_75->___values;
+		int32_t L_77 = V_2;
+		GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B L_78 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisGetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B_m41F2EC05E767EF76E815A7258401D937CD9C9DC4_inline((void*)L_76, L_77, L_78, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:746>
+		int32_t L_79;
+		L_79 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_80 = ___0_data;
+		NullCheck(L_80);
+		int32_t L_81 = L_80->___bucketCapacityMask;
+		V_4 = ((int32_t)(L_79&L_81));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:748>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_82 = ___0_data;
+		NullCheck(L_82);
+		uint8_t* L_83 = L_82->___buckets;
+		V_5 = (int32_t*)L_83;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:749>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_84 = ___0_data;
+		NullCheck(L_84);
+		uint8_t* L_85 = L_84->___next;
+		V_3 = (int32_t*)L_85;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:750>
+		int32_t* L_86 = V_3;
+		int32_t L_87 = V_2;
+		intptr_t L_88 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_87,NULL));
+		int32_t* L_89 = V_5;
+		int32_t L_90 = V_4;
+		intptr_t L_91 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_90,NULL));
+		int32_t L_92 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_89, ((intptr_t)il2cpp_codegen_multiply(L_91, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_86, ((intptr_t)il2cpp_codegen_multiply(L_88, 4))))) = L_92;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:751>
+		int32_t* L_93 = V_5;
+		int32_t L_94 = V_4;
+		intptr_t L_95 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_94,NULL));
+		int32_t L_96 = V_2;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_93, ((intptr_t)il2cpp_codegen_multiply(L_95, 4))))) = L_96;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:753>
+		return (bool)1;
+	}
+
+IL_0162:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:756>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 114141
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UnsafeParallelHashMapBase_2_Remove_mD75189FAFFF9BEDC2B5059C7F499ED95F41CE7EF (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, bool ___2_isMultiHashMap, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	int32_t V_5 = 0;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:761>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		int32_t L_1 = L_0->___keyCapacity;
+		if (L_1)
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:763>
+		return 0;
+	}
+
+IL_000a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:766>
+		V_0 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:769>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___buckets;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:770>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		uint8_t* L_5 = L_4->___next;
+		V_2 = (int32_t*)L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:771>
+		int32_t L_6;
+		L_6 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_6&L_8));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:772>
+		V_4 = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:773>
+		int32_t* L_9 = V_1;
+		int32_t L_10 = V_3;
+		intptr_t L_11 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_10,NULL));
+		int32_t L_12 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_9, ((intptr_t)il2cpp_codegen_multiply(L_11, 4)))));
+		V_5 = L_12;
+		goto IL_00bb;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:777>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_13 = ___0_data;
+		NullCheck(L_13);
+		uint8_t* L_14 = L_13->___keys;
+		int32_t L_15 = V_5;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_16;
+		L_16 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_14, L_15, NULL);
+		V_6 = L_16;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_17 = ___1_key;
+		bool L_18;
+		L_18 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_6), L_17, NULL);
+		if (!L_18)
+		{
+			goto IL_00ad;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:779>
+		int32_t L_19 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:782>
+		int32_t L_20 = V_4;
+		if ((((int32_t)L_20) >= ((int32_t)0)))
+		{
+			goto IL_0076;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:784>
+		int32_t* L_21 = V_1;
+		int32_t L_22 = V_3;
+		intptr_t L_23 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_22,NULL));
+		int32_t* L_24 = V_2;
+		int32_t L_25 = V_5;
+		intptr_t L_26 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_25,NULL));
+		int32_t L_27 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_24, ((intptr_t)il2cpp_codegen_multiply(L_26, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_21, ((intptr_t)il2cpp_codegen_multiply(L_23, 4))))) = L_27;
+		goto IL_0086;
+	}
+
+IL_0076:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:788>
+		int32_t* L_28 = V_2;
+		int32_t L_29 = V_4;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t* L_31 = V_2;
+		int32_t L_32 = V_5;
+		intptr_t L_33 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_32,NULL));
+		int32_t L_34 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_31, ((intptr_t)il2cpp_codegen_multiply(L_33, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4))))) = L_34;
+	}
+
+IL_0086:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:792>
+		int32_t* L_35 = V_2;
+		int32_t L_36 = V_5;
+		intptr_t L_37 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_36,NULL));
+		int32_t L_38 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_35, ((intptr_t)il2cpp_codegen_multiply(L_37, 4)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:793>
+		int32_t* L_39 = V_2;
+		int32_t L_40 = V_5;
+		intptr_t L_41 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_40,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_42 = ___0_data;
+		int32_t* L_43;
+		L_43 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_42, NULL);
+		int32_t L_44 = *(L_43);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_39, ((intptr_t)il2cpp_codegen_multiply(L_41, 4))))) = L_44;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:794>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_45 = ___0_data;
+		int32_t* L_46;
+		L_46 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_45, NULL);
+		int32_t L_47 = V_5;
+		*(L_46) = L_47;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:795>
+		V_5 = L_38;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:798>
+		bool L_48 = ___2_isMultiHashMap;
+		if (L_48)
+		{
+			goto IL_00bb;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:800>
+		goto IL_00cd;
+	}
+
+IL_00ad:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:805>
+		int32_t L_49 = V_5;
+		V_4 = L_49;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:806>
+		int32_t* L_50 = V_2;
+		int32_t L_51 = V_5;
+		intptr_t L_52 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_51,NULL));
+		int32_t L_53 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_50, ((intptr_t)il2cpp_codegen_multiply(L_52, 4)))));
+		V_5 = L_53;
+	}
+
+IL_00bb:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:775>
+		int32_t L_54 = V_5;
+		if ((((int32_t)L_54) < ((int32_t)0)))
+		{
+			goto IL_00cd;
+		}
+	}
+	{
+		int32_t L_55 = V_5;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_56 = ___0_data;
+		NullCheck(L_56);
+		int32_t L_57 = L_56->___keyCapacity;
+		if ((((int32_t)L_55) < ((int32_t)L_57)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_00cd:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:810>
+		int32_t L_58 = V_0;
+		return L_58;
+	}
+}
+// Method Definition Index: 114142
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_Remove_m5146E1F5A96BD8CE63D207D5B347A5522907E7D1 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A ___1_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t* V_1 = NULL;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:816>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		uint8_t* L_1 = L_0->___buckets;
+		V_0 = (int32_t*)L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:817>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___next;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:818>
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* L_4 = (EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8*)(&(&___1_it)->___key);
+		int32_t L_5;
+		L_5 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410(L_4, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___bucketCapacityMask;
+		V_2 = ((int32_t)(L_5&L_7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:820>
+		int32_t* L_8 = V_0;
+		int32_t L_9 = V_2;
+		intptr_t L_10 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_9,NULL));
+		int32_t L_11 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_8, ((intptr_t)il2cpp_codegen_multiply(L_10, 4)))));
+		V_3 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:822>
+		int32_t L_12 = V_3;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_13 = ___1_it;
+		int32_t L_14 = L_13.___EntryIndex;
+		if ((!(((uint32_t)L_12) == ((uint32_t)L_14))))
+		{
+			goto IL_0051;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:824>
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_2;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t* L_18 = V_1;
+		int32_t L_19 = V_3;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4))))) = L_21;
+		goto IL_007b;
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:830>
+		int32_t* L_22 = V_1;
+		int32_t L_23 = V_3;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4)))));
+		V_3 = L_25;
+	}
+
+IL_0051:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:828>
+		int32_t L_26 = V_3;
+		if ((((int32_t)L_26) < ((int32_t)0)))
+		{
+			goto IL_0064;
+		}
+	}
+	{
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_3;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_31 = ___1_it;
+		int32_t L_32 = L_31.___EntryIndex;
+		if ((!(((uint32_t)L_30) == ((uint32_t)L_32))))
+		{
+			goto IL_0049;
+		}
+	}
+
+IL_0064:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:833>
+		int32_t L_33 = V_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:838>
+		int32_t* L_34 = V_1;
+		int32_t L_35 = V_3;
+		intptr_t L_36 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_35,NULL));
+		int32_t* L_37 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_38 = ___1_it;
+		int32_t L_39 = L_38.___EntryIndex;
+		intptr_t L_40 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_39,NULL));
+		int32_t L_41 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_37, ((intptr_t)il2cpp_codegen_multiply(L_40, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_34, ((intptr_t)il2cpp_codegen_multiply(L_36, 4))))) = L_41;
+	}
+
+IL_007b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:842>
+		int32_t* L_42 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_43 = ___1_it;
+		int32_t L_44 = L_43.___EntryIndex;
+		intptr_t L_45 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_44,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		int32_t* L_47;
+		L_47 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_46, NULL);
+		int32_t L_48 = *(L_47);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_42, ((intptr_t)il2cpp_codegen_multiply(L_45, 4))))) = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:843>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t* L_50;
+		L_50 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_49, NULL);
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_51 = ___1_it;
+		int32_t L_52 = L_51.___EntryIndex;
+		*(L_50) = L_52;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:844>
+		return;
+	}
+}
+// Method Definition Index: 114144
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mD9ADB8F6321B254A317807F290D52D6B2B9CEF3F (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:891>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___3_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		L_0->___key = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:893>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		int32_t L_3 = L_2->___allocatedIndexLength;
+		if ((((int32_t)L_3) > ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:895>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_4 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_5 = ___3_it;
+		V_2 = (-1);
+		L_5->___NextEntryIndex = (-1);
+		int32_t L_6 = V_2;
+		L_4->___EntryIndex = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:896>
+		GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B* L_7 = ___2_item;
+		il2cpp_codegen_initobj(L_7, sizeof(GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:897>
+		return (bool)0;
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:901>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		NullCheck(L_8);
+		uint8_t* L_9 = L_8->___buckets;
+		V_0 = (int32_t*)L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:902>
+		int32_t L_10;
+		L_10 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_11 = ___0_data;
+		NullCheck(L_11);
+		int32_t L_12 = L_11->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_10&L_12));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:903>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_13 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_14 = ___3_it;
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_1;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t L_18 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4)))));
+		int32_t L_19 = L_18;
+		V_2 = L_19;
+		L_14->___NextEntryIndex = L_19;
+		int32_t L_20 = V_2;
+		L_13->___EntryIndex = L_20;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:904>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_21 = ___0_data;
+		GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B* L_22 = ___2_item;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___3_it;
+		bool L_24;
+		L_24 = UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m01821AAB900B87288C96452D3234AF78DBE068D7(L_21, L_22, L_23, NULL);
+		return L_24;
+	}
+}
+// Method Definition Index: 114145
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m01821AAB900B87288C96452D3234AF78DBE068D7 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:909>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___2_it;
+		int32_t L_1 = L_0->___NextEntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:910>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_2 = ___2_it;
+		L_2->___NextEntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:911>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_3 = ___2_it;
+		L_3->___EntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:912>
+		GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B* L_4 = ___1_item;
+		il2cpp_codegen_initobj(L_4, sizeof(GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:913>
+		int32_t L_5 = V_0;
+		if ((((int32_t)L_5) < ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		int32_t L_6 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___keyCapacity;
+		if ((((int32_t)L_6) < ((int32_t)L_8)))
+		{
+			goto IL_002b;
+		}
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:915>
+		return (bool)0;
+	}
+
+IL_002b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:918>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_9 = ___0_data;
+		NullCheck(L_9);
+		uint8_t* L_10 = L_9->___next;
+		V_1 = (int32_t*)L_10;
+		goto IL_004b;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:921>
+		int32_t* L_11 = V_1;
+		int32_t L_12 = V_0;
+		intptr_t L_13 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_12,NULL));
+		int32_t L_14 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_11, ((intptr_t)il2cpp_codegen_multiply(L_13, 4)))));
+		V_0 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:922>
+		int32_t L_15 = V_0;
+		if ((((int32_t)L_15) < ((int32_t)0)))
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		int32_t L_16 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		int32_t L_18 = L_17->___keyCapacity;
+		if ((((int32_t)L_16) < ((int32_t)L_18)))
+		{
+			goto IL_004b;
+		}
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:924>
+		return (bool)0;
+	}
+
+IL_004b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:919>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_19 = ___0_data;
+		NullCheck(L_19);
+		uint8_t* L_20 = L_19->___keys;
+		int32_t L_21 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_22;
+		L_22 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_20, L_21, NULL);
+		V_2 = L_22;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___2_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_24 = L_23->___key;
+		bool L_25;
+		L_25 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_2), L_24, NULL);
+		if (!L_25)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:928>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_26 = ___2_it;
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_0;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		L_26->___NextEntryIndex = L_30;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:929>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_31 = ___2_it;
+		int32_t L_32 = V_0;
+		L_31->___EntryIndex = L_32;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:932>
+		GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B* L_33 = ___1_item;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		NullCheck(L_34);
+		uint8_t* L_35 = L_34->___values;
+		int32_t L_36 = V_0;
+		GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B L_37;
+		L_37 = UnsafeUtility_ReadArrayElement_TisGetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B_m15EED61EF7AE04EA598AB026689568BE7A711392_inline((void*)L_35, L_36, NULL);
+		*(GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B*)L_33 = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:934>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114146
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_SetValue_mA33DB9DC806BE1206F24D70BC507E6F876559523 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___1_it, GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B* ___2_item, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:939>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___1_it;
+		int32_t L_1 = L_0->___EntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:940>
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) < ((int32_t)0)))
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___keyCapacity;
+		if ((((int32_t)L_3) < ((int32_t)L_5)))
+		{
+			goto IL_0016;
+		}
+	}
+
+IL_0014:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:942>
+		return (bool)0;
+	}
+
+IL_0016:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:945>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___values;
+		int32_t L_8 = V_0;
+		GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B* L_9 = ___2_item;
+		GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B L_10 = (*(GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B*)L_9);
+		UnsafeUtility_WriteArrayElement_TisGetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B_m41F2EC05E767EF76E815A7258401D937CD9C9DC4_inline((void*)L_7, L_8, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:946>
+		return (bool)1;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 114135
+// Method Definition Index: 114136
+// Method Definition Index: 114137
+// Method Definition Index: 114138
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAddAtomic_m96EA3497D909217B68ABA118E6E72BFCFD5ECA01 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:621>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		bool L_2;
+		L_2 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mB43B52DAC780DDCE90439678EA5D4CD3637437FB(L_0, L_1, (&V_0), (&V_1), NULL);
+		if (!L_2)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:623>
+		return (bool)0;
+	}
+
+IL_000f:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:627>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		int32_t L_4 = ___3_threadIndex;
+		int32_t L_5;
+		L_5 = UnsafeParallelHashMapBase_2_AllocEntry_m5DD30BA318CDCB8E6D17786CC18308C635AA2CCB(L_3, L_4, NULL);
+		V_2 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:630>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___keys;
+		int32_t L_8 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_9 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_7, L_8, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:631>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_10 = ___0_data;
+		NullCheck(L_10);
+		uint8_t* L_11 = L_10->___values;
+		int32_t L_12 = V_2;
+		GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 L_13 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisGetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452_m1BEE1938CDD4B12927F0D656DF2F3180EB95B000_inline((void*)L_11, L_12, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:633>
+		int32_t L_14;
+		L_14 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_15 = ___0_data;
+		NullCheck(L_15);
+		int32_t L_16 = L_15->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_14&L_16));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:635>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		uint8_t* L_18 = L_17->___buckets;
+		V_4 = (int32_t*)L_18;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:639>
+		int32_t* L_19 = V_4;
+		int32_t L_20 = V_3;
+		intptr_t L_21 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_20,NULL));
+		int32_t L_22 = V_2;
+		int32_t L_23;
+		L_23 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_19, ((intptr_t)il2cpp_codegen_multiply(L_21, 4)))), L_22, (-1));
+		if ((((int32_t)L_23) == ((int32_t)(-1))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:641>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		NullCheck(L_24);
+		uint8_t* L_25 = L_24->___next;
+		V_5 = (int32_t*)L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:642>
+		V_6 = (-1);
+	}
+
+IL_006a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:649>
+		int32_t* L_26 = V_4;
+		int32_t L_27 = V_3;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))));
+		V_6 = L_29;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:650>
+		int32_t* L_30 = V_5;
+		int32_t L_31 = V_2;
+		intptr_t L_32 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_31,NULL));
+		int32_t L_33 = V_6;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_30, ((intptr_t)il2cpp_codegen_multiply(L_32, 4))))) = L_33;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:653>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_35 = ___1_key;
+		bool L_36;
+		L_36 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mB43B52DAC780DDCE90439678EA5D4CD3637437FB(L_34, L_35, (&V_0), (&V_1), NULL);
+		if (!L_36)
+		{
+			goto IL_0095;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:656>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_37 = ___0_data;
+		int32_t L_38 = V_2;
+		int32_t L_39 = ___3_threadIndex;
+		UnsafeParallelHashMapBase_2_FreeEntry_mF97CB2687F7F599699D1A0C5174F1CB977300DEF(L_37, L_38, L_39, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:658>
+		return (bool)0;
+	}
+
+IL_0095:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:661>
+		int32_t* L_40 = V_4;
+		int32_t L_41 = V_3;
+		intptr_t L_42 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_41,NULL));
+		int32_t L_43 = V_2;
+		int32_t L_44 = V_6;
+		int32_t L_45;
+		L_45 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_40, ((intptr_t)il2cpp_codegen_multiply(L_42, 4)))), L_43, L_44);
+		int32_t L_46 = V_6;
+		if ((!(((uint32_t)L_45) == ((uint32_t)L_46))))
+		{
+			goto IL_006a;
+		}
+	}
+
+IL_00a8:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:664>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114139
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_AddAtomicMulti_mCD4E2F2B59AEC3642BC5529B30898785B84CD0B6 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:670>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		int32_t L_1 = ___3_threadIndex;
+		int32_t L_2;
+		L_2 = UnsafeParallelHashMapBase_2_AllocEntry_m5DD30BA318CDCB8E6D17786CC18308C635AA2CCB(L_0, L_1, NULL);
+		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:673>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		NullCheck(L_3);
+		uint8_t* L_4 = L_3->___keys;
+		int32_t L_5 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_6 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_4, L_5, L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:674>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		uint8_t* L_8 = L_7->___values;
+		int32_t L_9 = V_0;
+		GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 L_10 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisGetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452_m1BEE1938CDD4B12927F0D656DF2F3180EB95B000_inline((void*)L_8, L_9, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:676>
+		int32_t L_11;
+		L_11 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		NullCheck(L_12);
+		int32_t L_13 = L_12->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_11&L_13));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:678>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_14 = ___0_data;
+		NullCheck(L_14);
+		uint8_t* L_15 = L_14->___buckets;
+		V_2 = (int32_t*)L_15;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:681>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_16 = ___0_data;
+		NullCheck(L_16);
+		uint8_t* L_17 = L_16->___next;
+		V_4 = (int32_t*)L_17;
+	}
+
+IL_0046:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:684>
+		int32_t* L_18 = V_2;
+		int32_t L_19 = V_1;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_3 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:685>
+		int32_t* L_22 = V_4;
+		int32_t L_23 = V_0;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = V_3;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4))))) = L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:687>
+		int32_t* L_26 = V_2;
+		int32_t L_27 = V_1;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = V_0;
+		int32_t L_30 = V_3;
+		int32_t L_31;
+		L_31 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))), L_29, L_30);
+		int32_t L_32 = V_3;
+		if ((!(((uint32_t)L_31) == ((uint32_t)L_32))))
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:688>
+		return;
+	}
+}
+// Method Definition Index: 114140
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAdd_mB1FF6C9929C375AF419C822C7178E9FB352975A7 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 ___2_item, bool ___3_isMultiHashMap, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___4_allocation, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit);
+	GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t* V_3 = NULL;
+	int32_t V_4 = 0;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	int32_t V_7 = 0;
+	int32_t V_8 = 0;
+	int32_t V_9 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:695>
+		bool L_0 = ___3_isMultiHashMap;
+		if (L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_1 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_2 = ___1_key;
+		bool L_3;
+		L_3 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mB43B52DAC780DDCE90439678EA5D4CD3637437FB(L_1, L_2, (&V_0), (&V_1), NULL);
+		if (L_3)
+		{
+			goto IL_0162;
+		}
+	}
+
+IL_0013:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:701>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___allocatedIndexLength;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___keyCapacity;
+		if ((((int32_t)L_5) < ((int32_t)L_7)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		int32_t* L_9;
+		L_9 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_8, NULL);
+		int32_t L_10 = *(L_9);
+		if ((((int32_t)L_10) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:703>
+		CHECKED_LOCAL_INIT(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit,(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_11;
+		L_11 = JobsUtility_get_ThreadIndexCount_mACE01CF323EEA395955468DBF3138A5447879526(NULL);
+		V_6 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		V_7 = 1;
+		goto IL_0097;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:706>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		int32_t* L_13;
+		L_13 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_12, NULL);
+		int32_t L_14 = V_7;
+		intptr_t L_15 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_14, ((int32_t)16))),NULL));
+		int32_t L_16 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_13, ((intptr_t)il2cpp_codegen_multiply(L_15, 4)))));
+		if ((((int32_t)L_16) < ((int32_t)0)))
+		{
+			goto IL_0091;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:708>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		int32_t* L_18;
+		L_18 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_17, NULL);
+		int32_t L_19 = V_7;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_19, ((int32_t)16))),NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_2 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:709>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_22 = ___0_data;
+		NullCheck(L_22);
+		uint8_t* L_23 = L_22->___next;
+		V_3 = (int32_t*)L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:710>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		int32_t* L_25;
+		L_25 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_24, NULL);
+		int32_t L_26 = V_7;
+		intptr_t L_27 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_26, ((int32_t)16))),NULL));
+		int32_t* L_28 = V_3;
+		int32_t L_29 = V_2;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t L_31 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_25, ((intptr_t)il2cpp_codegen_multiply(L_27, 4))))) = L_31;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:711>
+		int32_t* L_32 = V_3;
+		int32_t L_33 = V_2;
+		intptr_t L_34 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_33,NULL));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_32, ((intptr_t)il2cpp_codegen_multiply(L_34, 4))))) = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:712>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_35 = ___0_data;
+		int32_t* L_36;
+		L_36 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_35, NULL);
+		int32_t L_37 = V_2;
+		*(L_36) = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:713>
+		goto IL_009d;
+	}
+
+IL_0091:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_38 = V_7;
+		V_7 = ((int32_t)il2cpp_codegen_add(L_38, 1));
+	}
+
+IL_0097:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_39 = V_7;
+		int32_t L_40 = V_6;
+		if ((((int32_t)L_39) < ((int32_t)L_40)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_009d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:717>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_41 = ___0_data;
+		int32_t* L_42;
+		L_42 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_41, NULL);
+		int32_t L_43 = *(L_42);
+		if ((((int32_t)L_43) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:719>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_44 = ___0_data;
+		NullCheck(L_44);
+		int32_t L_45 = L_44->___keyCapacity;
+		if ((!(((uint32_t)L_45) == ((uint32_t)((int32_t)1073741823)))))
+		{
+			goto IL_00b6;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:721>
+		return (bool)0;
+	}
+
+IL_00b6:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:724>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		NullCheck(L_46);
+		int32_t L_47 = L_46->___keyCapacity;
+		int32_t L_48;
+		L_48 = UnsafeParallelHashMapData_GrowCapacity_m6E0EA2E9EE0A62622C294168DE5E971FDAB37FC6(L_47, NULL);
+		V_8 = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:725>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t L_50 = V_8;
+		int32_t L_51 = V_8;
+		int64_t L_52;
+		L_52 = UnsafeParallelHashMapData_GetBucketSize_m0BDD781341A8273DAE2364FC171828DFD42F7FEE(L_51, NULL);
+		AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A L_53 = ___4_allocation;
+		UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisGetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452_m70CFD2C58A897128C76F7FF756AC88BFF32856DD(L_49, L_50, L_52, L_53, NULL);
+	}
+
+IL_00d4:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:729>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_54 = ___0_data;
+		int32_t* L_55;
+		L_55 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_54, NULL);
+		int32_t L_56 = *(L_55);
+		V_2 = L_56;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:731>
+		int32_t L_57 = V_2;
+		if ((((int32_t)L_57) < ((int32_t)0)))
+		{
+			goto IL_00f5;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:733>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_58 = ___0_data;
+		int32_t* L_59;
+		L_59 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_58, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_60 = ___0_data;
+		NullCheck(L_60);
+		uint8_t* L_61 = L_60->___next;
+		int32_t L_62 = V_2;
+		intptr_t L_63 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_62,NULL));
+		int32_t L_64 = *(((int32_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_61, ((intptr_t)il2cpp_codegen_multiply(L_63, 4))))));
+		*(L_59) = L_64;
+		goto IL_0107;
+	}
+
+IL_00f5:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:737>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_65 = ___0_data;
+		NullCheck(L_65);
+		int32_t* L_66 = (int32_t*)(&L_65->___allocatedIndexLength);
+		int32_t* L_67 = L_66;
+		int32_t L_68 = *(L_67);
+		V_9 = L_68;
+		int32_t L_69 = V_9;
+		*(L_67) = ((int32_t)il2cpp_codegen_add(L_69, 1));
+		int32_t L_70 = V_9;
+		V_2 = L_70;
+	}
+
+IL_0107:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:743>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_71 = ___0_data;
+		NullCheck(L_71);
+		uint8_t* L_72 = L_71->___keys;
+		int32_t L_73 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_74 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_72, L_73, L_74, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:744>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_75 = ___0_data;
+		NullCheck(L_75);
+		uint8_t* L_76 = L_75->___values;
+		int32_t L_77 = V_2;
+		GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 L_78 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisGetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452_m1BEE1938CDD4B12927F0D656DF2F3180EB95B000_inline((void*)L_76, L_77, L_78, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:746>
+		int32_t L_79;
+		L_79 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_80 = ___0_data;
+		NullCheck(L_80);
+		int32_t L_81 = L_80->___bucketCapacityMask;
+		V_4 = ((int32_t)(L_79&L_81));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:748>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_82 = ___0_data;
+		NullCheck(L_82);
+		uint8_t* L_83 = L_82->___buckets;
+		V_5 = (int32_t*)L_83;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:749>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_84 = ___0_data;
+		NullCheck(L_84);
+		uint8_t* L_85 = L_84->___next;
+		V_3 = (int32_t*)L_85;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:750>
+		int32_t* L_86 = V_3;
+		int32_t L_87 = V_2;
+		intptr_t L_88 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_87,NULL));
+		int32_t* L_89 = V_5;
+		int32_t L_90 = V_4;
+		intptr_t L_91 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_90,NULL));
+		int32_t L_92 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_89, ((intptr_t)il2cpp_codegen_multiply(L_91, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_86, ((intptr_t)il2cpp_codegen_multiply(L_88, 4))))) = L_92;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:751>
+		int32_t* L_93 = V_5;
+		int32_t L_94 = V_4;
+		intptr_t L_95 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_94,NULL));
+		int32_t L_96 = V_2;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_93, ((intptr_t)il2cpp_codegen_multiply(L_95, 4))))) = L_96;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:753>
+		return (bool)1;
+	}
+
+IL_0162:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:756>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 114141
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UnsafeParallelHashMapBase_2_Remove_m5E7DB2F590AE4DE0C61D0AAE9A6267E30C632C94 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, bool ___2_isMultiHashMap, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	int32_t V_5 = 0;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:761>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		int32_t L_1 = L_0->___keyCapacity;
+		if (L_1)
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:763>
+		return 0;
+	}
+
+IL_000a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:766>
+		V_0 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:769>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___buckets;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:770>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		uint8_t* L_5 = L_4->___next;
+		V_2 = (int32_t*)L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:771>
+		int32_t L_6;
+		L_6 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_6&L_8));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:772>
+		V_4 = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:773>
+		int32_t* L_9 = V_1;
+		int32_t L_10 = V_3;
+		intptr_t L_11 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_10,NULL));
+		int32_t L_12 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_9, ((intptr_t)il2cpp_codegen_multiply(L_11, 4)))));
+		V_5 = L_12;
+		goto IL_00bb;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:777>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_13 = ___0_data;
+		NullCheck(L_13);
+		uint8_t* L_14 = L_13->___keys;
+		int32_t L_15 = V_5;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_16;
+		L_16 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_14, L_15, NULL);
+		V_6 = L_16;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_17 = ___1_key;
+		bool L_18;
+		L_18 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_6), L_17, NULL);
+		if (!L_18)
+		{
+			goto IL_00ad;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:779>
+		int32_t L_19 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:782>
+		int32_t L_20 = V_4;
+		if ((((int32_t)L_20) >= ((int32_t)0)))
+		{
+			goto IL_0076;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:784>
+		int32_t* L_21 = V_1;
+		int32_t L_22 = V_3;
+		intptr_t L_23 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_22,NULL));
+		int32_t* L_24 = V_2;
+		int32_t L_25 = V_5;
+		intptr_t L_26 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_25,NULL));
+		int32_t L_27 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_24, ((intptr_t)il2cpp_codegen_multiply(L_26, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_21, ((intptr_t)il2cpp_codegen_multiply(L_23, 4))))) = L_27;
+		goto IL_0086;
+	}
+
+IL_0076:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:788>
+		int32_t* L_28 = V_2;
+		int32_t L_29 = V_4;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t* L_31 = V_2;
+		int32_t L_32 = V_5;
+		intptr_t L_33 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_32,NULL));
+		int32_t L_34 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_31, ((intptr_t)il2cpp_codegen_multiply(L_33, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4))))) = L_34;
+	}
+
+IL_0086:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:792>
+		int32_t* L_35 = V_2;
+		int32_t L_36 = V_5;
+		intptr_t L_37 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_36,NULL));
+		int32_t L_38 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_35, ((intptr_t)il2cpp_codegen_multiply(L_37, 4)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:793>
+		int32_t* L_39 = V_2;
+		int32_t L_40 = V_5;
+		intptr_t L_41 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_40,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_42 = ___0_data;
+		int32_t* L_43;
+		L_43 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_42, NULL);
+		int32_t L_44 = *(L_43);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_39, ((intptr_t)il2cpp_codegen_multiply(L_41, 4))))) = L_44;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:794>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_45 = ___0_data;
+		int32_t* L_46;
+		L_46 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_45, NULL);
+		int32_t L_47 = V_5;
+		*(L_46) = L_47;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:795>
+		V_5 = L_38;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:798>
+		bool L_48 = ___2_isMultiHashMap;
+		if (L_48)
+		{
+			goto IL_00bb;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:800>
+		goto IL_00cd;
+	}
+
+IL_00ad:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:805>
+		int32_t L_49 = V_5;
+		V_4 = L_49;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:806>
+		int32_t* L_50 = V_2;
+		int32_t L_51 = V_5;
+		intptr_t L_52 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_51,NULL));
+		int32_t L_53 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_50, ((intptr_t)il2cpp_codegen_multiply(L_52, 4)))));
+		V_5 = L_53;
+	}
+
+IL_00bb:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:775>
+		int32_t L_54 = V_5;
+		if ((((int32_t)L_54) < ((int32_t)0)))
+		{
+			goto IL_00cd;
+		}
+	}
+	{
+		int32_t L_55 = V_5;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_56 = ___0_data;
+		NullCheck(L_56);
+		int32_t L_57 = L_56->___keyCapacity;
+		if ((((int32_t)L_55) < ((int32_t)L_57)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_00cd:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:810>
+		int32_t L_58 = V_0;
+		return L_58;
+	}
+}
+// Method Definition Index: 114142
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_Remove_m66630CB225F93F7B388075F8CCB74C5209250825 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A ___1_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t* V_1 = NULL;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:816>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		uint8_t* L_1 = L_0->___buckets;
+		V_0 = (int32_t*)L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:817>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___next;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:818>
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* L_4 = (EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8*)(&(&___1_it)->___key);
+		int32_t L_5;
+		L_5 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410(L_4, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___bucketCapacityMask;
+		V_2 = ((int32_t)(L_5&L_7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:820>
+		int32_t* L_8 = V_0;
+		int32_t L_9 = V_2;
+		intptr_t L_10 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_9,NULL));
+		int32_t L_11 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_8, ((intptr_t)il2cpp_codegen_multiply(L_10, 4)))));
+		V_3 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:822>
+		int32_t L_12 = V_3;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_13 = ___1_it;
+		int32_t L_14 = L_13.___EntryIndex;
+		if ((!(((uint32_t)L_12) == ((uint32_t)L_14))))
+		{
+			goto IL_0051;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:824>
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_2;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t* L_18 = V_1;
+		int32_t L_19 = V_3;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4))))) = L_21;
+		goto IL_007b;
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:830>
+		int32_t* L_22 = V_1;
+		int32_t L_23 = V_3;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4)))));
+		V_3 = L_25;
+	}
+
+IL_0051:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:828>
+		int32_t L_26 = V_3;
+		if ((((int32_t)L_26) < ((int32_t)0)))
+		{
+			goto IL_0064;
+		}
+	}
+	{
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_3;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_31 = ___1_it;
+		int32_t L_32 = L_31.___EntryIndex;
+		if ((!(((uint32_t)L_30) == ((uint32_t)L_32))))
+		{
+			goto IL_0049;
+		}
+	}
+
+IL_0064:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:833>
+		int32_t L_33 = V_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:838>
+		int32_t* L_34 = V_1;
+		int32_t L_35 = V_3;
+		intptr_t L_36 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_35,NULL));
+		int32_t* L_37 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_38 = ___1_it;
+		int32_t L_39 = L_38.___EntryIndex;
+		intptr_t L_40 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_39,NULL));
+		int32_t L_41 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_37, ((intptr_t)il2cpp_codegen_multiply(L_40, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_34, ((intptr_t)il2cpp_codegen_multiply(L_36, 4))))) = L_41;
+	}
+
+IL_007b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:842>
+		int32_t* L_42 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_43 = ___1_it;
+		int32_t L_44 = L_43.___EntryIndex;
+		intptr_t L_45 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_44,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		int32_t* L_47;
+		L_47 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_46, NULL);
+		int32_t L_48 = *(L_47);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_42, ((intptr_t)il2cpp_codegen_multiply(L_45, 4))))) = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:843>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t* L_50;
+		L_50 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_49, NULL);
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_51 = ___1_it;
+		int32_t L_52 = L_51.___EntryIndex;
+		*(L_50) = L_52;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:844>
+		return;
+	}
+}
+// Method Definition Index: 114144
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mB43B52DAC780DDCE90439678EA5D4CD3637437FB (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:891>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___3_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		L_0->___key = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:893>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		int32_t L_3 = L_2->___allocatedIndexLength;
+		if ((((int32_t)L_3) > ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:895>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_4 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_5 = ___3_it;
+		V_2 = (-1);
+		L_5->___NextEntryIndex = (-1);
+		int32_t L_6 = V_2;
+		L_4->___EntryIndex = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:896>
+		GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452* L_7 = ___2_item;
+		il2cpp_codegen_initobj(L_7, sizeof(GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:897>
+		return (bool)0;
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:901>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		NullCheck(L_8);
+		uint8_t* L_9 = L_8->___buckets;
+		V_0 = (int32_t*)L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:902>
+		int32_t L_10;
+		L_10 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_11 = ___0_data;
+		NullCheck(L_11);
+		int32_t L_12 = L_11->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_10&L_12));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:903>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_13 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_14 = ___3_it;
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_1;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t L_18 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4)))));
+		int32_t L_19 = L_18;
+		V_2 = L_19;
+		L_14->___NextEntryIndex = L_19;
+		int32_t L_20 = V_2;
+		L_13->___EntryIndex = L_20;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:904>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_21 = ___0_data;
+		GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452* L_22 = ___2_item;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___3_it;
+		bool L_24;
+		L_24 = UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m89A4BFD17DD23DC80E4B1E3A2914D7358CD7F8EC(L_21, L_22, L_23, NULL);
+		return L_24;
+	}
+}
+// Method Definition Index: 114145
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m89A4BFD17DD23DC80E4B1E3A2914D7358CD7F8EC (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:909>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___2_it;
+		int32_t L_1 = L_0->___NextEntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:910>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_2 = ___2_it;
+		L_2->___NextEntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:911>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_3 = ___2_it;
+		L_3->___EntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:912>
+		GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452* L_4 = ___1_item;
+		il2cpp_codegen_initobj(L_4, sizeof(GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:913>
+		int32_t L_5 = V_0;
+		if ((((int32_t)L_5) < ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		int32_t L_6 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___keyCapacity;
+		if ((((int32_t)L_6) < ((int32_t)L_8)))
+		{
+			goto IL_002b;
+		}
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:915>
+		return (bool)0;
+	}
+
+IL_002b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:918>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_9 = ___0_data;
+		NullCheck(L_9);
+		uint8_t* L_10 = L_9->___next;
+		V_1 = (int32_t*)L_10;
+		goto IL_004b;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:921>
+		int32_t* L_11 = V_1;
+		int32_t L_12 = V_0;
+		intptr_t L_13 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_12,NULL));
+		int32_t L_14 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_11, ((intptr_t)il2cpp_codegen_multiply(L_13, 4)))));
+		V_0 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:922>
+		int32_t L_15 = V_0;
+		if ((((int32_t)L_15) < ((int32_t)0)))
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		int32_t L_16 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		int32_t L_18 = L_17->___keyCapacity;
+		if ((((int32_t)L_16) < ((int32_t)L_18)))
+		{
+			goto IL_004b;
+		}
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:924>
+		return (bool)0;
+	}
+
+IL_004b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:919>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_19 = ___0_data;
+		NullCheck(L_19);
+		uint8_t* L_20 = L_19->___keys;
+		int32_t L_21 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_22;
+		L_22 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_20, L_21, NULL);
+		V_2 = L_22;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___2_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_24 = L_23->___key;
+		bool L_25;
+		L_25 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_2), L_24, NULL);
+		if (!L_25)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:928>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_26 = ___2_it;
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_0;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		L_26->___NextEntryIndex = L_30;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:929>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_31 = ___2_it;
+		int32_t L_32 = V_0;
+		L_31->___EntryIndex = L_32;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:932>
+		GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452* L_33 = ___1_item;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		NullCheck(L_34);
+		uint8_t* L_35 = L_34->___values;
+		int32_t L_36 = V_0;
+		GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 L_37;
+		L_37 = UnsafeUtility_ReadArrayElement_TisGetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452_m1D900B7163D63C0F5682057D9C549DF15AE23A4E_inline((void*)L_35, L_36, NULL);
+		*(GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452*)L_33 = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:934>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114146
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_SetValue_m9FDBD0A835A146F4C6D15AEB1210A6E06253844D (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___1_it, GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452* ___2_item, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:939>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___1_it;
+		int32_t L_1 = L_0->___EntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:940>
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) < ((int32_t)0)))
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___keyCapacity;
+		if ((((int32_t)L_3) < ((int32_t)L_5)))
+		{
+			goto IL_0016;
+		}
+	}
+
+IL_0014:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:942>
+		return (bool)0;
+	}
+
+IL_0016:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:945>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___values;
+		int32_t L_8 = V_0;
+		GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452* L_9 = ___2_item;
+		GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 L_10 = (*(GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452*)L_9);
+		UnsafeUtility_WriteArrayElement_TisGetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452_m1BEE1938CDD4B12927F0D656DF2F3180EB95B000_inline((void*)L_7, L_8, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:946>
+		return (bool)1;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 114135
+// Method Definition Index: 114136
+// Method Definition Index: 114137
+// Method Definition Index: 114138
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAddAtomic_m2414EEEE731674468B94F8C215982B3152832301 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:621>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		bool L_2;
+		L_2 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mAD54FD58F95BDF41E5901E0F4C7700CBE3E9C580(L_0, L_1, (&V_0), (&V_1), NULL);
+		if (!L_2)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:623>
+		return (bool)0;
+	}
+
+IL_000f:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:627>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		int32_t L_4 = ___3_threadIndex;
+		int32_t L_5;
+		L_5 = UnsafeParallelHashMapBase_2_AllocEntry_m19F10F0880E52D1DBD674BBC1BA7D6903B491C75(L_3, L_4, NULL);
+		V_2 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:630>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___keys;
+		int32_t L_8 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_9 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_7, L_8, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:631>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_10 = ___0_data;
+		NullCheck(L_10);
+		uint8_t* L_11 = L_10->___values;
+		int32_t L_12 = V_2;
+		ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 L_13 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34_m8D438B85B0802D13AAEA2AB811178EF1DFC77F13_inline((void*)L_11, L_12, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:633>
+		int32_t L_14;
+		L_14 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_15 = ___0_data;
+		NullCheck(L_15);
+		int32_t L_16 = L_15->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_14&L_16));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:635>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		uint8_t* L_18 = L_17->___buckets;
+		V_4 = (int32_t*)L_18;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:639>
+		int32_t* L_19 = V_4;
+		int32_t L_20 = V_3;
+		intptr_t L_21 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_20,NULL));
+		int32_t L_22 = V_2;
+		int32_t L_23;
+		L_23 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_19, ((intptr_t)il2cpp_codegen_multiply(L_21, 4)))), L_22, (-1));
+		if ((((int32_t)L_23) == ((int32_t)(-1))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:641>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		NullCheck(L_24);
+		uint8_t* L_25 = L_24->___next;
+		V_5 = (int32_t*)L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:642>
+		V_6 = (-1);
+	}
+
+IL_006a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:649>
+		int32_t* L_26 = V_4;
+		int32_t L_27 = V_3;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))));
+		V_6 = L_29;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:650>
+		int32_t* L_30 = V_5;
+		int32_t L_31 = V_2;
+		intptr_t L_32 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_31,NULL));
+		int32_t L_33 = V_6;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_30, ((intptr_t)il2cpp_codegen_multiply(L_32, 4))))) = L_33;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:653>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_35 = ___1_key;
+		bool L_36;
+		L_36 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mAD54FD58F95BDF41E5901E0F4C7700CBE3E9C580(L_34, L_35, (&V_0), (&V_1), NULL);
+		if (!L_36)
+		{
+			goto IL_0095;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:656>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_37 = ___0_data;
+		int32_t L_38 = V_2;
+		int32_t L_39 = ___3_threadIndex;
+		UnsafeParallelHashMapBase_2_FreeEntry_m6589C132838C27BDC43163D217BC3EAB466E5BAD(L_37, L_38, L_39, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:658>
+		return (bool)0;
+	}
+
+IL_0095:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:661>
+		int32_t* L_40 = V_4;
+		int32_t L_41 = V_3;
+		intptr_t L_42 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_41,NULL));
+		int32_t L_43 = V_2;
+		int32_t L_44 = V_6;
+		int32_t L_45;
+		L_45 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_40, ((intptr_t)il2cpp_codegen_multiply(L_42, 4)))), L_43, L_44);
+		int32_t L_46 = V_6;
+		if ((!(((uint32_t)L_45) == ((uint32_t)L_46))))
+		{
+			goto IL_006a;
+		}
+	}
+
+IL_00a8:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:664>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114139
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_AddAtomicMulti_m4E6FC979DC43FF70D8652AA5914CB76D44810733 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:670>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		int32_t L_1 = ___3_threadIndex;
+		int32_t L_2;
+		L_2 = UnsafeParallelHashMapBase_2_AllocEntry_m19F10F0880E52D1DBD674BBC1BA7D6903B491C75(L_0, L_1, NULL);
+		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:673>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		NullCheck(L_3);
+		uint8_t* L_4 = L_3->___keys;
+		int32_t L_5 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_6 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_4, L_5, L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:674>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		uint8_t* L_8 = L_7->___values;
+		int32_t L_9 = V_0;
+		ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 L_10 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34_m8D438B85B0802D13AAEA2AB811178EF1DFC77F13_inline((void*)L_8, L_9, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:676>
+		int32_t L_11;
+		L_11 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		NullCheck(L_12);
+		int32_t L_13 = L_12->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_11&L_13));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:678>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_14 = ___0_data;
+		NullCheck(L_14);
+		uint8_t* L_15 = L_14->___buckets;
+		V_2 = (int32_t*)L_15;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:681>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_16 = ___0_data;
+		NullCheck(L_16);
+		uint8_t* L_17 = L_16->___next;
+		V_4 = (int32_t*)L_17;
+	}
+
+IL_0046:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:684>
+		int32_t* L_18 = V_2;
+		int32_t L_19 = V_1;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_3 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:685>
+		int32_t* L_22 = V_4;
+		int32_t L_23 = V_0;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = V_3;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4))))) = L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:687>
+		int32_t* L_26 = V_2;
+		int32_t L_27 = V_1;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = V_0;
+		int32_t L_30 = V_3;
+		int32_t L_31;
+		L_31 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))), L_29, L_30);
+		int32_t L_32 = V_3;
+		if ((!(((uint32_t)L_31) == ((uint32_t)L_32))))
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:688>
+		return;
+	}
+}
+// Method Definition Index: 114140
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAdd_mE04CCC65999DEA1F1631A442FDAC416C53CDC93E (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 ___2_item, bool ___3_isMultiHashMap, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___4_allocation, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit);
+	ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t* V_3 = NULL;
+	int32_t V_4 = 0;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	int32_t V_7 = 0;
+	int32_t V_8 = 0;
+	int32_t V_9 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:695>
+		bool L_0 = ___3_isMultiHashMap;
+		if (L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_1 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_2 = ___1_key;
+		bool L_3;
+		L_3 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mAD54FD58F95BDF41E5901E0F4C7700CBE3E9C580(L_1, L_2, (&V_0), (&V_1), NULL);
+		if (L_3)
+		{
+			goto IL_0162;
+		}
+	}
+
+IL_0013:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:701>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___allocatedIndexLength;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___keyCapacity;
+		if ((((int32_t)L_5) < ((int32_t)L_7)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		int32_t* L_9;
+		L_9 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_8, NULL);
+		int32_t L_10 = *(L_9);
+		if ((((int32_t)L_10) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:703>
+		CHECKED_LOCAL_INIT(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit,(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_11;
+		L_11 = JobsUtility_get_ThreadIndexCount_mACE01CF323EEA395955468DBF3138A5447879526(NULL);
+		V_6 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		V_7 = 1;
+		goto IL_0097;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:706>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		int32_t* L_13;
+		L_13 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_12, NULL);
+		int32_t L_14 = V_7;
+		intptr_t L_15 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_14, ((int32_t)16))),NULL));
+		int32_t L_16 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_13, ((intptr_t)il2cpp_codegen_multiply(L_15, 4)))));
+		if ((((int32_t)L_16) < ((int32_t)0)))
+		{
+			goto IL_0091;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:708>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		int32_t* L_18;
+		L_18 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_17, NULL);
+		int32_t L_19 = V_7;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_19, ((int32_t)16))),NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_2 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:709>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_22 = ___0_data;
+		NullCheck(L_22);
+		uint8_t* L_23 = L_22->___next;
+		V_3 = (int32_t*)L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:710>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		int32_t* L_25;
+		L_25 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_24, NULL);
+		int32_t L_26 = V_7;
+		intptr_t L_27 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_26, ((int32_t)16))),NULL));
+		int32_t* L_28 = V_3;
+		int32_t L_29 = V_2;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t L_31 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_25, ((intptr_t)il2cpp_codegen_multiply(L_27, 4))))) = L_31;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:711>
+		int32_t* L_32 = V_3;
+		int32_t L_33 = V_2;
+		intptr_t L_34 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_33,NULL));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_32, ((intptr_t)il2cpp_codegen_multiply(L_34, 4))))) = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:712>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_35 = ___0_data;
+		int32_t* L_36;
+		L_36 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_35, NULL);
+		int32_t L_37 = V_2;
+		*(L_36) = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:713>
+		goto IL_009d;
+	}
+
+IL_0091:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_38 = V_7;
+		V_7 = ((int32_t)il2cpp_codegen_add(L_38, 1));
+	}
+
+IL_0097:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_39 = V_7;
+		int32_t L_40 = V_6;
+		if ((((int32_t)L_39) < ((int32_t)L_40)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_009d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:717>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_41 = ___0_data;
+		int32_t* L_42;
+		L_42 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_41, NULL);
+		int32_t L_43 = *(L_42);
+		if ((((int32_t)L_43) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:719>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_44 = ___0_data;
+		NullCheck(L_44);
+		int32_t L_45 = L_44->___keyCapacity;
+		if ((!(((uint32_t)L_45) == ((uint32_t)((int32_t)1073741823)))))
+		{
+			goto IL_00b6;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:721>
+		return (bool)0;
+	}
+
+IL_00b6:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:724>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		NullCheck(L_46);
+		int32_t L_47 = L_46->___keyCapacity;
+		int32_t L_48;
+		L_48 = UnsafeParallelHashMapData_GrowCapacity_m6E0EA2E9EE0A62622C294168DE5E971FDAB37FC6(L_47, NULL);
+		V_8 = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:725>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t L_50 = V_8;
+		int32_t L_51 = V_8;
+		int64_t L_52;
+		L_52 = UnsafeParallelHashMapData_GetBucketSize_m0BDD781341A8273DAE2364FC171828DFD42F7FEE(L_51, NULL);
+		AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A L_53 = ___4_allocation;
+		UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34_m19C99C14DD2A6402503909E0C06B5BCC6F2383D2(L_49, L_50, L_52, L_53, NULL);
+	}
+
+IL_00d4:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:729>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_54 = ___0_data;
+		int32_t* L_55;
+		L_55 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_54, NULL);
+		int32_t L_56 = *(L_55);
+		V_2 = L_56;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:731>
+		int32_t L_57 = V_2;
+		if ((((int32_t)L_57) < ((int32_t)0)))
+		{
+			goto IL_00f5;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:733>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_58 = ___0_data;
+		int32_t* L_59;
+		L_59 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_58, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_60 = ___0_data;
+		NullCheck(L_60);
+		uint8_t* L_61 = L_60->___next;
+		int32_t L_62 = V_2;
+		intptr_t L_63 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_62,NULL));
+		int32_t L_64 = *(((int32_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_61, ((intptr_t)il2cpp_codegen_multiply(L_63, 4))))));
+		*(L_59) = L_64;
+		goto IL_0107;
+	}
+
+IL_00f5:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:737>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_65 = ___0_data;
+		NullCheck(L_65);
+		int32_t* L_66 = (int32_t*)(&L_65->___allocatedIndexLength);
+		int32_t* L_67 = L_66;
+		int32_t L_68 = *(L_67);
+		V_9 = L_68;
+		int32_t L_69 = V_9;
+		*(L_67) = ((int32_t)il2cpp_codegen_add(L_69, 1));
+		int32_t L_70 = V_9;
+		V_2 = L_70;
+	}
+
+IL_0107:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:743>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_71 = ___0_data;
+		NullCheck(L_71);
+		uint8_t* L_72 = L_71->___keys;
+		int32_t L_73 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_74 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_72, L_73, L_74, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:744>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_75 = ___0_data;
+		NullCheck(L_75);
+		uint8_t* L_76 = L_75->___values;
+		int32_t L_77 = V_2;
+		ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 L_78 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34_m8D438B85B0802D13AAEA2AB811178EF1DFC77F13_inline((void*)L_76, L_77, L_78, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:746>
+		int32_t L_79;
+		L_79 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_80 = ___0_data;
+		NullCheck(L_80);
+		int32_t L_81 = L_80->___bucketCapacityMask;
+		V_4 = ((int32_t)(L_79&L_81));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:748>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_82 = ___0_data;
+		NullCheck(L_82);
+		uint8_t* L_83 = L_82->___buckets;
+		V_5 = (int32_t*)L_83;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:749>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_84 = ___0_data;
+		NullCheck(L_84);
+		uint8_t* L_85 = L_84->___next;
+		V_3 = (int32_t*)L_85;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:750>
+		int32_t* L_86 = V_3;
+		int32_t L_87 = V_2;
+		intptr_t L_88 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_87,NULL));
+		int32_t* L_89 = V_5;
+		int32_t L_90 = V_4;
+		intptr_t L_91 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_90,NULL));
+		int32_t L_92 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_89, ((intptr_t)il2cpp_codegen_multiply(L_91, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_86, ((intptr_t)il2cpp_codegen_multiply(L_88, 4))))) = L_92;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:751>
+		int32_t* L_93 = V_5;
+		int32_t L_94 = V_4;
+		intptr_t L_95 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_94,NULL));
+		int32_t L_96 = V_2;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_93, ((intptr_t)il2cpp_codegen_multiply(L_95, 4))))) = L_96;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:753>
+		return (bool)1;
+	}
+
+IL_0162:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:756>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 114141
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UnsafeParallelHashMapBase_2_Remove_mB758EC5D88A39076EB71FEB521CC709167F94294 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, bool ___2_isMultiHashMap, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	int32_t V_5 = 0;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:761>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		int32_t L_1 = L_0->___keyCapacity;
+		if (L_1)
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:763>
+		return 0;
+	}
+
+IL_000a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:766>
+		V_0 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:769>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___buckets;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:770>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		uint8_t* L_5 = L_4->___next;
+		V_2 = (int32_t*)L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:771>
+		int32_t L_6;
+		L_6 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_6&L_8));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:772>
+		V_4 = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:773>
+		int32_t* L_9 = V_1;
+		int32_t L_10 = V_3;
+		intptr_t L_11 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_10,NULL));
+		int32_t L_12 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_9, ((intptr_t)il2cpp_codegen_multiply(L_11, 4)))));
+		V_5 = L_12;
+		goto IL_00bb;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:777>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_13 = ___0_data;
+		NullCheck(L_13);
+		uint8_t* L_14 = L_13->___keys;
+		int32_t L_15 = V_5;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_16;
+		L_16 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_14, L_15, NULL);
+		V_6 = L_16;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_17 = ___1_key;
+		bool L_18;
+		L_18 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_6), L_17, NULL);
+		if (!L_18)
+		{
+			goto IL_00ad;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:779>
+		int32_t L_19 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:782>
+		int32_t L_20 = V_4;
+		if ((((int32_t)L_20) >= ((int32_t)0)))
+		{
+			goto IL_0076;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:784>
+		int32_t* L_21 = V_1;
+		int32_t L_22 = V_3;
+		intptr_t L_23 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_22,NULL));
+		int32_t* L_24 = V_2;
+		int32_t L_25 = V_5;
+		intptr_t L_26 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_25,NULL));
+		int32_t L_27 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_24, ((intptr_t)il2cpp_codegen_multiply(L_26, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_21, ((intptr_t)il2cpp_codegen_multiply(L_23, 4))))) = L_27;
+		goto IL_0086;
+	}
+
+IL_0076:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:788>
+		int32_t* L_28 = V_2;
+		int32_t L_29 = V_4;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t* L_31 = V_2;
+		int32_t L_32 = V_5;
+		intptr_t L_33 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_32,NULL));
+		int32_t L_34 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_31, ((intptr_t)il2cpp_codegen_multiply(L_33, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4))))) = L_34;
+	}
+
+IL_0086:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:792>
+		int32_t* L_35 = V_2;
+		int32_t L_36 = V_5;
+		intptr_t L_37 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_36,NULL));
+		int32_t L_38 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_35, ((intptr_t)il2cpp_codegen_multiply(L_37, 4)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:793>
+		int32_t* L_39 = V_2;
+		int32_t L_40 = V_5;
+		intptr_t L_41 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_40,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_42 = ___0_data;
+		int32_t* L_43;
+		L_43 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_42, NULL);
+		int32_t L_44 = *(L_43);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_39, ((intptr_t)il2cpp_codegen_multiply(L_41, 4))))) = L_44;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:794>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_45 = ___0_data;
+		int32_t* L_46;
+		L_46 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_45, NULL);
+		int32_t L_47 = V_5;
+		*(L_46) = L_47;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:795>
+		V_5 = L_38;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:798>
+		bool L_48 = ___2_isMultiHashMap;
+		if (L_48)
+		{
+			goto IL_00bb;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:800>
+		goto IL_00cd;
+	}
+
+IL_00ad:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:805>
+		int32_t L_49 = V_5;
+		V_4 = L_49;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:806>
+		int32_t* L_50 = V_2;
+		int32_t L_51 = V_5;
+		intptr_t L_52 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_51,NULL));
+		int32_t L_53 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_50, ((intptr_t)il2cpp_codegen_multiply(L_52, 4)))));
+		V_5 = L_53;
+	}
+
+IL_00bb:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:775>
+		int32_t L_54 = V_5;
+		if ((((int32_t)L_54) < ((int32_t)0)))
+		{
+			goto IL_00cd;
+		}
+	}
+	{
+		int32_t L_55 = V_5;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_56 = ___0_data;
+		NullCheck(L_56);
+		int32_t L_57 = L_56->___keyCapacity;
+		if ((((int32_t)L_55) < ((int32_t)L_57)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_00cd:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:810>
+		int32_t L_58 = V_0;
+		return L_58;
+	}
+}
+// Method Definition Index: 114142
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_Remove_mBCE8463869D71384B8B4A02A051C69A3364DC14E (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A ___1_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t* V_1 = NULL;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:816>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		uint8_t* L_1 = L_0->___buckets;
+		V_0 = (int32_t*)L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:817>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___next;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:818>
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* L_4 = (EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8*)(&(&___1_it)->___key);
+		int32_t L_5;
+		L_5 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410(L_4, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___bucketCapacityMask;
+		V_2 = ((int32_t)(L_5&L_7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:820>
+		int32_t* L_8 = V_0;
+		int32_t L_9 = V_2;
+		intptr_t L_10 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_9,NULL));
+		int32_t L_11 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_8, ((intptr_t)il2cpp_codegen_multiply(L_10, 4)))));
+		V_3 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:822>
+		int32_t L_12 = V_3;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_13 = ___1_it;
+		int32_t L_14 = L_13.___EntryIndex;
+		if ((!(((uint32_t)L_12) == ((uint32_t)L_14))))
+		{
+			goto IL_0051;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:824>
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_2;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t* L_18 = V_1;
+		int32_t L_19 = V_3;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4))))) = L_21;
+		goto IL_007b;
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:830>
+		int32_t* L_22 = V_1;
+		int32_t L_23 = V_3;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4)))));
+		V_3 = L_25;
+	}
+
+IL_0051:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:828>
+		int32_t L_26 = V_3;
+		if ((((int32_t)L_26) < ((int32_t)0)))
+		{
+			goto IL_0064;
+		}
+	}
+	{
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_3;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_31 = ___1_it;
+		int32_t L_32 = L_31.___EntryIndex;
+		if ((!(((uint32_t)L_30) == ((uint32_t)L_32))))
+		{
+			goto IL_0049;
+		}
+	}
+
+IL_0064:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:833>
+		int32_t L_33 = V_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:838>
+		int32_t* L_34 = V_1;
+		int32_t L_35 = V_3;
+		intptr_t L_36 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_35,NULL));
+		int32_t* L_37 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_38 = ___1_it;
+		int32_t L_39 = L_38.___EntryIndex;
+		intptr_t L_40 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_39,NULL));
+		int32_t L_41 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_37, ((intptr_t)il2cpp_codegen_multiply(L_40, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_34, ((intptr_t)il2cpp_codegen_multiply(L_36, 4))))) = L_41;
+	}
+
+IL_007b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:842>
+		int32_t* L_42 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_43 = ___1_it;
+		int32_t L_44 = L_43.___EntryIndex;
+		intptr_t L_45 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_44,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		int32_t* L_47;
+		L_47 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_46, NULL);
+		int32_t L_48 = *(L_47);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_42, ((intptr_t)il2cpp_codegen_multiply(L_45, 4))))) = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:843>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t* L_50;
+		L_50 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_49, NULL);
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_51 = ___1_it;
+		int32_t L_52 = L_51.___EntryIndex;
+		*(L_50) = L_52;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:844>
+		return;
+	}
+}
+// Method Definition Index: 114144
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mAD54FD58F95BDF41E5901E0F4C7700CBE3E9C580 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:891>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___3_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		L_0->___key = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:893>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		int32_t L_3 = L_2->___allocatedIndexLength;
+		if ((((int32_t)L_3) > ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:895>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_4 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_5 = ___3_it;
+		V_2 = (-1);
+		L_5->___NextEntryIndex = (-1);
+		int32_t L_6 = V_2;
+		L_4->___EntryIndex = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:896>
+		ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34* L_7 = ___2_item;
+		il2cpp_codegen_initobj(L_7, sizeof(ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:897>
+		return (bool)0;
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:901>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		NullCheck(L_8);
+		uint8_t* L_9 = L_8->___buckets;
+		V_0 = (int32_t*)L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:902>
+		int32_t L_10;
+		L_10 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_11 = ___0_data;
+		NullCheck(L_11);
+		int32_t L_12 = L_11->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_10&L_12));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:903>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_13 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_14 = ___3_it;
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_1;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t L_18 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4)))));
+		int32_t L_19 = L_18;
+		V_2 = L_19;
+		L_14->___NextEntryIndex = L_19;
+		int32_t L_20 = V_2;
+		L_13->___EntryIndex = L_20;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:904>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_21 = ___0_data;
+		ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34* L_22 = ___2_item;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___3_it;
+		bool L_24;
+		L_24 = UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m0532C5529B43AAC04B048F3AB6C2E6B8310B398C(L_21, L_22, L_23, NULL);
+		return L_24;
+	}
+}
+// Method Definition Index: 114145
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m0532C5529B43AAC04B048F3AB6C2E6B8310B398C (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:909>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___2_it;
+		int32_t L_1 = L_0->___NextEntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:910>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_2 = ___2_it;
+		L_2->___NextEntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:911>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_3 = ___2_it;
+		L_3->___EntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:912>
+		ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34* L_4 = ___1_item;
+		il2cpp_codegen_initobj(L_4, sizeof(ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:913>
+		int32_t L_5 = V_0;
+		if ((((int32_t)L_5) < ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		int32_t L_6 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___keyCapacity;
+		if ((((int32_t)L_6) < ((int32_t)L_8)))
+		{
+			goto IL_002b;
+		}
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:915>
+		return (bool)0;
+	}
+
+IL_002b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:918>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_9 = ___0_data;
+		NullCheck(L_9);
+		uint8_t* L_10 = L_9->___next;
+		V_1 = (int32_t*)L_10;
+		goto IL_004b;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:921>
+		int32_t* L_11 = V_1;
+		int32_t L_12 = V_0;
+		intptr_t L_13 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_12,NULL));
+		int32_t L_14 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_11, ((intptr_t)il2cpp_codegen_multiply(L_13, 4)))));
+		V_0 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:922>
+		int32_t L_15 = V_0;
+		if ((((int32_t)L_15) < ((int32_t)0)))
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		int32_t L_16 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		int32_t L_18 = L_17->___keyCapacity;
+		if ((((int32_t)L_16) < ((int32_t)L_18)))
+		{
+			goto IL_004b;
+		}
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:924>
+		return (bool)0;
+	}
+
+IL_004b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:919>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_19 = ___0_data;
+		NullCheck(L_19);
+		uint8_t* L_20 = L_19->___keys;
+		int32_t L_21 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_22;
+		L_22 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_20, L_21, NULL);
+		V_2 = L_22;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___2_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_24 = L_23->___key;
+		bool L_25;
+		L_25 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_2), L_24, NULL);
+		if (!L_25)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:928>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_26 = ___2_it;
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_0;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		L_26->___NextEntryIndex = L_30;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:929>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_31 = ___2_it;
+		int32_t L_32 = V_0;
+		L_31->___EntryIndex = L_32;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:932>
+		ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34* L_33 = ___1_item;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		NullCheck(L_34);
+		uint8_t* L_35 = L_34->___values;
+		int32_t L_36 = V_0;
+		ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 L_37;
+		L_37 = UnsafeUtility_ReadArrayElement_TisObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34_mE58B4F1760FFD6336280C8CE25D4F53232E04A94_inline((void*)L_35, L_36, NULL);
+		*(ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34*)L_33 = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:934>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114146
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_SetValue_mA4B247DA0DB965D07971748F398FCAA4FFD3FAA5 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___1_it, ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34* ___2_item, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:939>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___1_it;
+		int32_t L_1 = L_0->___EntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:940>
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) < ((int32_t)0)))
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___keyCapacity;
+		if ((((int32_t)L_3) < ((int32_t)L_5)))
+		{
+			goto IL_0016;
+		}
+	}
+
+IL_0014:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:942>
+		return (bool)0;
+	}
+
+IL_0016:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:945>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___values;
+		int32_t L_8 = V_0;
+		ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34* L_9 = ___2_item;
+		ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 L_10 = (*(ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34*)L_9);
+		UnsafeUtility_WriteArrayElement_TisObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34_m8D438B85B0802D13AAEA2AB811178EF1DFC77F13_inline((void*)L_7, L_8, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:946>
+		return (bool)1;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 114135
+// Method Definition Index: 114136
+// Method Definition Index: 114137
+// Method Definition Index: 114138
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAddAtomic_mD530F65D61E1C31EFF23BAAC36BA5FC36CC4C0FC (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:621>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		bool L_2;
+		L_2 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m35E6D9995FA63BAB61FD5BD880805B1028D50FEE(L_0, L_1, (&V_0), (&V_1), NULL);
+		if (!L_2)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:623>
+		return (bool)0;
+	}
+
+IL_000f:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:627>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		int32_t L_4 = ___3_threadIndex;
+		int32_t L_5;
+		L_5 = UnsafeParallelHashMapBase_2_AllocEntry_mEEDE2314B9BFB1B6EAD80880F5C6FC42EB3C9E29(L_3, L_4, NULL);
+		V_2 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:630>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___keys;
+		int32_t L_8 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_9 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_7, L_8, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:631>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_10 = ___0_data;
+		NullCheck(L_10);
+		uint8_t* L_11 = L_10->___values;
+		int32_t L_12 = V_2;
+		ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C L_13 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C_m0B6FE71EB48D1069FC7ACCBEA9E882B89DECC965_inline((void*)L_11, L_12, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:633>
+		int32_t L_14;
+		L_14 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_15 = ___0_data;
+		NullCheck(L_15);
+		int32_t L_16 = L_15->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_14&L_16));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:635>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		uint8_t* L_18 = L_17->___buckets;
+		V_4 = (int32_t*)L_18;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:639>
+		int32_t* L_19 = V_4;
+		int32_t L_20 = V_3;
+		intptr_t L_21 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_20,NULL));
+		int32_t L_22 = V_2;
+		int32_t L_23;
+		L_23 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_19, ((intptr_t)il2cpp_codegen_multiply(L_21, 4)))), L_22, (-1));
+		if ((((int32_t)L_23) == ((int32_t)(-1))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:641>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		NullCheck(L_24);
+		uint8_t* L_25 = L_24->___next;
+		V_5 = (int32_t*)L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:642>
+		V_6 = (-1);
+	}
+
+IL_006a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:649>
+		int32_t* L_26 = V_4;
+		int32_t L_27 = V_3;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))));
+		V_6 = L_29;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:650>
+		int32_t* L_30 = V_5;
+		int32_t L_31 = V_2;
+		intptr_t L_32 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_31,NULL));
+		int32_t L_33 = V_6;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_30, ((intptr_t)il2cpp_codegen_multiply(L_32, 4))))) = L_33;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:653>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_35 = ___1_key;
+		bool L_36;
+		L_36 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m35E6D9995FA63BAB61FD5BD880805B1028D50FEE(L_34, L_35, (&V_0), (&V_1), NULL);
+		if (!L_36)
+		{
+			goto IL_0095;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:656>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_37 = ___0_data;
+		int32_t L_38 = V_2;
+		int32_t L_39 = ___3_threadIndex;
+		UnsafeParallelHashMapBase_2_FreeEntry_m30A78F9DDA9CAD90BA51178FDA74CF50BEE90724(L_37, L_38, L_39, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:658>
+		return (bool)0;
+	}
+
+IL_0095:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:661>
+		int32_t* L_40 = V_4;
+		int32_t L_41 = V_3;
+		intptr_t L_42 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_41,NULL));
+		int32_t L_43 = V_2;
+		int32_t L_44 = V_6;
+		int32_t L_45;
+		L_45 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_40, ((intptr_t)il2cpp_codegen_multiply(L_42, 4)))), L_43, L_44);
+		int32_t L_46 = V_6;
+		if ((!(((uint32_t)L_45) == ((uint32_t)L_46))))
+		{
+			goto IL_006a;
+		}
+	}
+
+IL_00a8:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:664>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114139
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_AddAtomicMulti_m059C493B3C7347C86D1F7B47AB4DF43ADEE6AA85 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:670>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		int32_t L_1 = ___3_threadIndex;
+		int32_t L_2;
+		L_2 = UnsafeParallelHashMapBase_2_AllocEntry_mEEDE2314B9BFB1B6EAD80880F5C6FC42EB3C9E29(L_0, L_1, NULL);
+		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:673>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		NullCheck(L_3);
+		uint8_t* L_4 = L_3->___keys;
+		int32_t L_5 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_6 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_4, L_5, L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:674>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		uint8_t* L_8 = L_7->___values;
+		int32_t L_9 = V_0;
+		ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C L_10 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C_m0B6FE71EB48D1069FC7ACCBEA9E882B89DECC965_inline((void*)L_8, L_9, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:676>
+		int32_t L_11;
+		L_11 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		NullCheck(L_12);
+		int32_t L_13 = L_12->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_11&L_13));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:678>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_14 = ___0_data;
+		NullCheck(L_14);
+		uint8_t* L_15 = L_14->___buckets;
+		V_2 = (int32_t*)L_15;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:681>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_16 = ___0_data;
+		NullCheck(L_16);
+		uint8_t* L_17 = L_16->___next;
+		V_4 = (int32_t*)L_17;
+	}
+
+IL_0046:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:684>
+		int32_t* L_18 = V_2;
+		int32_t L_19 = V_1;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_3 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:685>
+		int32_t* L_22 = V_4;
+		int32_t L_23 = V_0;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = V_3;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4))))) = L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:687>
+		int32_t* L_26 = V_2;
+		int32_t L_27 = V_1;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = V_0;
+		int32_t L_30 = V_3;
+		int32_t L_31;
+		L_31 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))), L_29, L_30);
+		int32_t L_32 = V_3;
+		if ((!(((uint32_t)L_31) == ((uint32_t)L_32))))
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:688>
+		return;
+	}
+}
+// Method Definition Index: 114140
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAdd_mABE24C1710189A8574973D9623AD8A3E16C201F8 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C ___2_item, bool ___3_isMultiHashMap, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___4_allocation, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit);
+	ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t* V_3 = NULL;
+	int32_t V_4 = 0;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	int32_t V_7 = 0;
+	int32_t V_8 = 0;
+	int32_t V_9 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:695>
+		bool L_0 = ___3_isMultiHashMap;
+		if (L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_1 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_2 = ___1_key;
+		bool L_3;
+		L_3 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m35E6D9995FA63BAB61FD5BD880805B1028D50FEE(L_1, L_2, (&V_0), (&V_1), NULL);
+		if (L_3)
+		{
+			goto IL_0162;
+		}
+	}
+
+IL_0013:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:701>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___allocatedIndexLength;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___keyCapacity;
+		if ((((int32_t)L_5) < ((int32_t)L_7)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		int32_t* L_9;
+		L_9 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_8, NULL);
+		int32_t L_10 = *(L_9);
+		if ((((int32_t)L_10) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:703>
+		CHECKED_LOCAL_INIT(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit,(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_11;
+		L_11 = JobsUtility_get_ThreadIndexCount_mACE01CF323EEA395955468DBF3138A5447879526(NULL);
+		V_6 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		V_7 = 1;
+		goto IL_0097;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:706>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		int32_t* L_13;
+		L_13 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_12, NULL);
+		int32_t L_14 = V_7;
+		intptr_t L_15 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_14, ((int32_t)16))),NULL));
+		int32_t L_16 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_13, ((intptr_t)il2cpp_codegen_multiply(L_15, 4)))));
+		if ((((int32_t)L_16) < ((int32_t)0)))
+		{
+			goto IL_0091;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:708>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		int32_t* L_18;
+		L_18 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_17, NULL);
+		int32_t L_19 = V_7;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_19, ((int32_t)16))),NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_2 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:709>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_22 = ___0_data;
+		NullCheck(L_22);
+		uint8_t* L_23 = L_22->___next;
+		V_3 = (int32_t*)L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:710>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		int32_t* L_25;
+		L_25 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_24, NULL);
+		int32_t L_26 = V_7;
+		intptr_t L_27 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_26, ((int32_t)16))),NULL));
+		int32_t* L_28 = V_3;
+		int32_t L_29 = V_2;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t L_31 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_25, ((intptr_t)il2cpp_codegen_multiply(L_27, 4))))) = L_31;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:711>
+		int32_t* L_32 = V_3;
+		int32_t L_33 = V_2;
+		intptr_t L_34 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_33,NULL));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_32, ((intptr_t)il2cpp_codegen_multiply(L_34, 4))))) = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:712>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_35 = ___0_data;
+		int32_t* L_36;
+		L_36 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_35, NULL);
+		int32_t L_37 = V_2;
+		*(L_36) = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:713>
+		goto IL_009d;
+	}
+
+IL_0091:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_38 = V_7;
+		V_7 = ((int32_t)il2cpp_codegen_add(L_38, 1));
+	}
+
+IL_0097:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_39 = V_7;
+		int32_t L_40 = V_6;
+		if ((((int32_t)L_39) < ((int32_t)L_40)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_009d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:717>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_41 = ___0_data;
+		int32_t* L_42;
+		L_42 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_41, NULL);
+		int32_t L_43 = *(L_42);
+		if ((((int32_t)L_43) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:719>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_44 = ___0_data;
+		NullCheck(L_44);
+		int32_t L_45 = L_44->___keyCapacity;
+		if ((!(((uint32_t)L_45) == ((uint32_t)((int32_t)1073741823)))))
+		{
+			goto IL_00b6;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:721>
+		return (bool)0;
+	}
+
+IL_00b6:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:724>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		NullCheck(L_46);
+		int32_t L_47 = L_46->___keyCapacity;
+		int32_t L_48;
+		L_48 = UnsafeParallelHashMapData_GrowCapacity_m6E0EA2E9EE0A62622C294168DE5E971FDAB37FC6(L_47, NULL);
+		V_8 = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:725>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t L_50 = V_8;
+		int32_t L_51 = V_8;
+		int64_t L_52;
+		L_52 = UnsafeParallelHashMapData_GetBucketSize_m0BDD781341A8273DAE2364FC171828DFD42F7FEE(L_51, NULL);
+		AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A L_53 = ___4_allocation;
+		UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C_m13845822ED0BC66C8AE8A03C4A956FC84341AA3C(L_49, L_50, L_52, L_53, NULL);
+	}
+
+IL_00d4:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:729>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_54 = ___0_data;
+		int32_t* L_55;
+		L_55 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_54, NULL);
+		int32_t L_56 = *(L_55);
+		V_2 = L_56;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:731>
+		int32_t L_57 = V_2;
+		if ((((int32_t)L_57) < ((int32_t)0)))
+		{
+			goto IL_00f5;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:733>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_58 = ___0_data;
+		int32_t* L_59;
+		L_59 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_58, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_60 = ___0_data;
+		NullCheck(L_60);
+		uint8_t* L_61 = L_60->___next;
+		int32_t L_62 = V_2;
+		intptr_t L_63 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_62,NULL));
+		int32_t L_64 = *(((int32_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_61, ((intptr_t)il2cpp_codegen_multiply(L_63, 4))))));
+		*(L_59) = L_64;
+		goto IL_0107;
+	}
+
+IL_00f5:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:737>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_65 = ___0_data;
+		NullCheck(L_65);
+		int32_t* L_66 = (int32_t*)(&L_65->___allocatedIndexLength);
+		int32_t* L_67 = L_66;
+		int32_t L_68 = *(L_67);
+		V_9 = L_68;
+		int32_t L_69 = V_9;
+		*(L_67) = ((int32_t)il2cpp_codegen_add(L_69, 1));
+		int32_t L_70 = V_9;
+		V_2 = L_70;
+	}
+
+IL_0107:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:743>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_71 = ___0_data;
+		NullCheck(L_71);
+		uint8_t* L_72 = L_71->___keys;
+		int32_t L_73 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_74 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_72, L_73, L_74, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:744>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_75 = ___0_data;
+		NullCheck(L_75);
+		uint8_t* L_76 = L_75->___values;
+		int32_t L_77 = V_2;
+		ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C L_78 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C_m0B6FE71EB48D1069FC7ACCBEA9E882B89DECC965_inline((void*)L_76, L_77, L_78, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:746>
+		int32_t L_79;
+		L_79 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_80 = ___0_data;
+		NullCheck(L_80);
+		int32_t L_81 = L_80->___bucketCapacityMask;
+		V_4 = ((int32_t)(L_79&L_81));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:748>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_82 = ___0_data;
+		NullCheck(L_82);
+		uint8_t* L_83 = L_82->___buckets;
+		V_5 = (int32_t*)L_83;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:749>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_84 = ___0_data;
+		NullCheck(L_84);
+		uint8_t* L_85 = L_84->___next;
+		V_3 = (int32_t*)L_85;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:750>
+		int32_t* L_86 = V_3;
+		int32_t L_87 = V_2;
+		intptr_t L_88 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_87,NULL));
+		int32_t* L_89 = V_5;
+		int32_t L_90 = V_4;
+		intptr_t L_91 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_90,NULL));
+		int32_t L_92 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_89, ((intptr_t)il2cpp_codegen_multiply(L_91, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_86, ((intptr_t)il2cpp_codegen_multiply(L_88, 4))))) = L_92;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:751>
+		int32_t* L_93 = V_5;
+		int32_t L_94 = V_4;
+		intptr_t L_95 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_94,NULL));
+		int32_t L_96 = V_2;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_93, ((intptr_t)il2cpp_codegen_multiply(L_95, 4))))) = L_96;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:753>
+		return (bool)1;
+	}
+
+IL_0162:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:756>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 114141
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UnsafeParallelHashMapBase_2_Remove_m00516F2B262403DC8E9BD853ADF078EC9BDCDE90 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, bool ___2_isMultiHashMap, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	int32_t V_5 = 0;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:761>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		int32_t L_1 = L_0->___keyCapacity;
+		if (L_1)
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:763>
+		return 0;
+	}
+
+IL_000a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:766>
+		V_0 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:769>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___buckets;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:770>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		uint8_t* L_5 = L_4->___next;
+		V_2 = (int32_t*)L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:771>
+		int32_t L_6;
+		L_6 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_6&L_8));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:772>
+		V_4 = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:773>
+		int32_t* L_9 = V_1;
+		int32_t L_10 = V_3;
+		intptr_t L_11 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_10,NULL));
+		int32_t L_12 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_9, ((intptr_t)il2cpp_codegen_multiply(L_11, 4)))));
+		V_5 = L_12;
+		goto IL_00bb;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:777>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_13 = ___0_data;
+		NullCheck(L_13);
+		uint8_t* L_14 = L_13->___keys;
+		int32_t L_15 = V_5;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_16;
+		L_16 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_14, L_15, NULL);
+		V_6 = L_16;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_17 = ___1_key;
+		bool L_18;
+		L_18 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_6), L_17, NULL);
+		if (!L_18)
+		{
+			goto IL_00ad;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:779>
+		int32_t L_19 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:782>
+		int32_t L_20 = V_4;
+		if ((((int32_t)L_20) >= ((int32_t)0)))
+		{
+			goto IL_0076;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:784>
+		int32_t* L_21 = V_1;
+		int32_t L_22 = V_3;
+		intptr_t L_23 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_22,NULL));
+		int32_t* L_24 = V_2;
+		int32_t L_25 = V_5;
+		intptr_t L_26 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_25,NULL));
+		int32_t L_27 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_24, ((intptr_t)il2cpp_codegen_multiply(L_26, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_21, ((intptr_t)il2cpp_codegen_multiply(L_23, 4))))) = L_27;
+		goto IL_0086;
+	}
+
+IL_0076:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:788>
+		int32_t* L_28 = V_2;
+		int32_t L_29 = V_4;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t* L_31 = V_2;
+		int32_t L_32 = V_5;
+		intptr_t L_33 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_32,NULL));
+		int32_t L_34 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_31, ((intptr_t)il2cpp_codegen_multiply(L_33, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4))))) = L_34;
+	}
+
+IL_0086:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:792>
+		int32_t* L_35 = V_2;
+		int32_t L_36 = V_5;
+		intptr_t L_37 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_36,NULL));
+		int32_t L_38 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_35, ((intptr_t)il2cpp_codegen_multiply(L_37, 4)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:793>
+		int32_t* L_39 = V_2;
+		int32_t L_40 = V_5;
+		intptr_t L_41 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_40,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_42 = ___0_data;
+		int32_t* L_43;
+		L_43 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_42, NULL);
+		int32_t L_44 = *(L_43);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_39, ((intptr_t)il2cpp_codegen_multiply(L_41, 4))))) = L_44;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:794>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_45 = ___0_data;
+		int32_t* L_46;
+		L_46 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_45, NULL);
+		int32_t L_47 = V_5;
+		*(L_46) = L_47;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:795>
+		V_5 = L_38;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:798>
+		bool L_48 = ___2_isMultiHashMap;
+		if (L_48)
+		{
+			goto IL_00bb;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:800>
+		goto IL_00cd;
+	}
+
+IL_00ad:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:805>
+		int32_t L_49 = V_5;
+		V_4 = L_49;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:806>
+		int32_t* L_50 = V_2;
+		int32_t L_51 = V_5;
+		intptr_t L_52 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_51,NULL));
+		int32_t L_53 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_50, ((intptr_t)il2cpp_codegen_multiply(L_52, 4)))));
+		V_5 = L_53;
+	}
+
+IL_00bb:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:775>
+		int32_t L_54 = V_5;
+		if ((((int32_t)L_54) < ((int32_t)0)))
+		{
+			goto IL_00cd;
+		}
+	}
+	{
+		int32_t L_55 = V_5;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_56 = ___0_data;
+		NullCheck(L_56);
+		int32_t L_57 = L_56->___keyCapacity;
+		if ((((int32_t)L_55) < ((int32_t)L_57)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_00cd:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:810>
+		int32_t L_58 = V_0;
+		return L_58;
+	}
+}
+// Method Definition Index: 114142
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_Remove_m01A9BCE34F2985778D064812F6E8871844E87930 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A ___1_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t* V_1 = NULL;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:816>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		uint8_t* L_1 = L_0->___buckets;
+		V_0 = (int32_t*)L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:817>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___next;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:818>
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* L_4 = (EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8*)(&(&___1_it)->___key);
+		int32_t L_5;
+		L_5 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410(L_4, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___bucketCapacityMask;
+		V_2 = ((int32_t)(L_5&L_7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:820>
+		int32_t* L_8 = V_0;
+		int32_t L_9 = V_2;
+		intptr_t L_10 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_9,NULL));
+		int32_t L_11 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_8, ((intptr_t)il2cpp_codegen_multiply(L_10, 4)))));
+		V_3 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:822>
+		int32_t L_12 = V_3;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_13 = ___1_it;
+		int32_t L_14 = L_13.___EntryIndex;
+		if ((!(((uint32_t)L_12) == ((uint32_t)L_14))))
+		{
+			goto IL_0051;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:824>
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_2;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t* L_18 = V_1;
+		int32_t L_19 = V_3;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4))))) = L_21;
+		goto IL_007b;
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:830>
+		int32_t* L_22 = V_1;
+		int32_t L_23 = V_3;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4)))));
+		V_3 = L_25;
+	}
+
+IL_0051:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:828>
+		int32_t L_26 = V_3;
+		if ((((int32_t)L_26) < ((int32_t)0)))
+		{
+			goto IL_0064;
+		}
+	}
+	{
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_3;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_31 = ___1_it;
+		int32_t L_32 = L_31.___EntryIndex;
+		if ((!(((uint32_t)L_30) == ((uint32_t)L_32))))
+		{
+			goto IL_0049;
+		}
+	}
+
+IL_0064:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:833>
+		int32_t L_33 = V_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:838>
+		int32_t* L_34 = V_1;
+		int32_t L_35 = V_3;
+		intptr_t L_36 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_35,NULL));
+		int32_t* L_37 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_38 = ___1_it;
+		int32_t L_39 = L_38.___EntryIndex;
+		intptr_t L_40 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_39,NULL));
+		int32_t L_41 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_37, ((intptr_t)il2cpp_codegen_multiply(L_40, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_34, ((intptr_t)il2cpp_codegen_multiply(L_36, 4))))) = L_41;
+	}
+
+IL_007b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:842>
+		int32_t* L_42 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_43 = ___1_it;
+		int32_t L_44 = L_43.___EntryIndex;
+		intptr_t L_45 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_44,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		int32_t* L_47;
+		L_47 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_46, NULL);
+		int32_t L_48 = *(L_47);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_42, ((intptr_t)il2cpp_codegen_multiply(L_45, 4))))) = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:843>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t* L_50;
+		L_50 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_49, NULL);
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_51 = ___1_it;
+		int32_t L_52 = L_51.___EntryIndex;
+		*(L_50) = L_52;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:844>
+		return;
+	}
+}
+// Method Definition Index: 114144
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_m35E6D9995FA63BAB61FD5BD880805B1028D50FEE (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:891>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___3_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		L_0->___key = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:893>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		int32_t L_3 = L_2->___allocatedIndexLength;
+		if ((((int32_t)L_3) > ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:895>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_4 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_5 = ___3_it;
+		V_2 = (-1);
+		L_5->___NextEntryIndex = (-1);
+		int32_t L_6 = V_2;
+		L_4->___EntryIndex = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:896>
+		ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C* L_7 = ___2_item;
+		il2cpp_codegen_initobj(L_7, sizeof(ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:897>
+		return (bool)0;
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:901>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		NullCheck(L_8);
+		uint8_t* L_9 = L_8->___buckets;
+		V_0 = (int32_t*)L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:902>
+		int32_t L_10;
+		L_10 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_11 = ___0_data;
+		NullCheck(L_11);
+		int32_t L_12 = L_11->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_10&L_12));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:903>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_13 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_14 = ___3_it;
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_1;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t L_18 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4)))));
+		int32_t L_19 = L_18;
+		V_2 = L_19;
+		L_14->___NextEntryIndex = L_19;
+		int32_t L_20 = V_2;
+		L_13->___EntryIndex = L_20;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:904>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_21 = ___0_data;
+		ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C* L_22 = ___2_item;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___3_it;
+		bool L_24;
+		L_24 = UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m77C6445B2F701D79702F307E951F38089B3F0C48(L_21, L_22, L_23, NULL);
+		return L_24;
+	}
+}
+// Method Definition Index: 114145
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m77C6445B2F701D79702F307E951F38089B3F0C48 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:909>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___2_it;
+		int32_t L_1 = L_0->___NextEntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:910>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_2 = ___2_it;
+		L_2->___NextEntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:911>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_3 = ___2_it;
+		L_3->___EntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:912>
+		ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C* L_4 = ___1_item;
+		il2cpp_codegen_initobj(L_4, sizeof(ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:913>
+		int32_t L_5 = V_0;
+		if ((((int32_t)L_5) < ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		int32_t L_6 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___keyCapacity;
+		if ((((int32_t)L_6) < ((int32_t)L_8)))
+		{
+			goto IL_002b;
+		}
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:915>
+		return (bool)0;
+	}
+
+IL_002b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:918>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_9 = ___0_data;
+		NullCheck(L_9);
+		uint8_t* L_10 = L_9->___next;
+		V_1 = (int32_t*)L_10;
+		goto IL_004b;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:921>
+		int32_t* L_11 = V_1;
+		int32_t L_12 = V_0;
+		intptr_t L_13 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_12,NULL));
+		int32_t L_14 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_11, ((intptr_t)il2cpp_codegen_multiply(L_13, 4)))));
+		V_0 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:922>
+		int32_t L_15 = V_0;
+		if ((((int32_t)L_15) < ((int32_t)0)))
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		int32_t L_16 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		int32_t L_18 = L_17->___keyCapacity;
+		if ((((int32_t)L_16) < ((int32_t)L_18)))
+		{
+			goto IL_004b;
+		}
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:924>
+		return (bool)0;
+	}
+
+IL_004b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:919>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_19 = ___0_data;
+		NullCheck(L_19);
+		uint8_t* L_20 = L_19->___keys;
+		int32_t L_21 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_22;
+		L_22 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_20, L_21, NULL);
+		V_2 = L_22;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___2_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_24 = L_23->___key;
+		bool L_25;
+		L_25 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_2), L_24, NULL);
+		if (!L_25)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:928>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_26 = ___2_it;
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_0;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		L_26->___NextEntryIndex = L_30;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:929>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_31 = ___2_it;
+		int32_t L_32 = V_0;
+		L_31->___EntryIndex = L_32;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:932>
+		ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C* L_33 = ___1_item;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		NullCheck(L_34);
+		uint8_t* L_35 = L_34->___values;
+		int32_t L_36 = V_0;
+		ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C L_37;
+		L_37 = UnsafeUtility_ReadArrayElement_TisObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C_m499111B078F92E75BC325FD846CD695ABCBFF9C4_inline((void*)L_35, L_36, NULL);
+		*(ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C*)L_33 = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:934>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114146
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_SetValue_mD428EBA9AA2B978CCE0808C21835A5654A34E2A9 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___1_it, ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C* ___2_item, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:939>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___1_it;
+		int32_t L_1 = L_0->___EntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:940>
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) < ((int32_t)0)))
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___keyCapacity;
+		if ((((int32_t)L_3) < ((int32_t)L_5)))
+		{
+			goto IL_0016;
+		}
+	}
+
+IL_0014:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:942>
+		return (bool)0;
+	}
+
+IL_0016:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:945>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___values;
+		int32_t L_8 = V_0;
+		ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C* L_9 = ___2_item;
+		ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C L_10 = (*(ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C*)L_9);
+		UnsafeUtility_WriteArrayElement_TisObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C_m0B6FE71EB48D1069FC7ACCBEA9E882B89DECC965_inline((void*)L_7, L_8, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:946>
+		return (bool)1;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 114135
+// Method Definition Index: 114136
+// Method Definition Index: 114137
+// Method Definition Index: 114138
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAddAtomic_m39EBD2A4B6F2FD05112468BF3AFDE3AF31CA14C6 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:621>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		bool L_2;
+		L_2 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mC7386BB8ED6B643A9A17E4C725F1B287D184213F(L_0, L_1, (&V_0), (&V_1), NULL);
+		if (!L_2)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:623>
+		return (bool)0;
+	}
+
+IL_000f:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:627>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		int32_t L_4 = ___3_threadIndex;
+		int32_t L_5;
+		L_5 = UnsafeParallelHashMapBase_2_AllocEntry_m485E375CD6D33382C83CB4E80AA0E29F6F7FAC61(L_3, L_4, NULL);
+		V_2 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:630>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___keys;
+		int32_t L_8 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_9 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_7, L_8, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:631>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_10 = ___0_data;
+		NullCheck(L_10);
+		uint8_t* L_11 = L_10->___values;
+		int32_t L_12 = V_2;
+		ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA L_13 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA_m71E93A15A8E5C3B5019AF3CBD807936928ED5F51_inline((void*)L_11, L_12, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:633>
+		int32_t L_14;
+		L_14 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_15 = ___0_data;
+		NullCheck(L_15);
+		int32_t L_16 = L_15->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_14&L_16));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:635>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		uint8_t* L_18 = L_17->___buckets;
+		V_4 = (int32_t*)L_18;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:639>
+		int32_t* L_19 = V_4;
+		int32_t L_20 = V_3;
+		intptr_t L_21 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_20,NULL));
+		int32_t L_22 = V_2;
+		int32_t L_23;
+		L_23 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_19, ((intptr_t)il2cpp_codegen_multiply(L_21, 4)))), L_22, (-1));
+		if ((((int32_t)L_23) == ((int32_t)(-1))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:641>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		NullCheck(L_24);
+		uint8_t* L_25 = L_24->___next;
+		V_5 = (int32_t*)L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:642>
+		V_6 = (-1);
+	}
+
+IL_006a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:649>
+		int32_t* L_26 = V_4;
+		int32_t L_27 = V_3;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))));
+		V_6 = L_29;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:650>
+		int32_t* L_30 = V_5;
+		int32_t L_31 = V_2;
+		intptr_t L_32 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_31,NULL));
+		int32_t L_33 = V_6;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_30, ((intptr_t)il2cpp_codegen_multiply(L_32, 4))))) = L_33;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:653>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_35 = ___1_key;
+		bool L_36;
+		L_36 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mC7386BB8ED6B643A9A17E4C725F1B287D184213F(L_34, L_35, (&V_0), (&V_1), NULL);
+		if (!L_36)
+		{
+			goto IL_0095;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:656>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_37 = ___0_data;
+		int32_t L_38 = V_2;
+		int32_t L_39 = ___3_threadIndex;
+		UnsafeParallelHashMapBase_2_FreeEntry_m19012FFD6C226F15314081FE8F19F0A4ABF78FB6(L_37, L_38, L_39, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:658>
+		return (bool)0;
+	}
+
+IL_0095:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:661>
+		int32_t* L_40 = V_4;
+		int32_t L_41 = V_3;
+		intptr_t L_42 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_41,NULL));
+		int32_t L_43 = V_2;
+		int32_t L_44 = V_6;
+		int32_t L_45;
+		L_45 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_40, ((intptr_t)il2cpp_codegen_multiply(L_42, 4)))), L_43, L_44);
+		int32_t L_46 = V_6;
+		if ((!(((uint32_t)L_45) == ((uint32_t)L_46))))
+		{
+			goto IL_006a;
+		}
+	}
+
+IL_00a8:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:664>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114139
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_AddAtomicMulti_mF840E5783EBC3F0096FCF2130759C1010AF79B29 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:670>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		int32_t L_1 = ___3_threadIndex;
+		int32_t L_2;
+		L_2 = UnsafeParallelHashMapBase_2_AllocEntry_m485E375CD6D33382C83CB4E80AA0E29F6F7FAC61(L_0, L_1, NULL);
+		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:673>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		NullCheck(L_3);
+		uint8_t* L_4 = L_3->___keys;
+		int32_t L_5 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_6 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_4, L_5, L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:674>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		uint8_t* L_8 = L_7->___values;
+		int32_t L_9 = V_0;
+		ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA L_10 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA_m71E93A15A8E5C3B5019AF3CBD807936928ED5F51_inline((void*)L_8, L_9, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:676>
+		int32_t L_11;
+		L_11 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		NullCheck(L_12);
+		int32_t L_13 = L_12->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_11&L_13));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:678>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_14 = ___0_data;
+		NullCheck(L_14);
+		uint8_t* L_15 = L_14->___buckets;
+		V_2 = (int32_t*)L_15;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:681>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_16 = ___0_data;
+		NullCheck(L_16);
+		uint8_t* L_17 = L_16->___next;
+		V_4 = (int32_t*)L_17;
+	}
+
+IL_0046:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:684>
+		int32_t* L_18 = V_2;
+		int32_t L_19 = V_1;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_3 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:685>
+		int32_t* L_22 = V_4;
+		int32_t L_23 = V_0;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = V_3;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4))))) = L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:687>
+		int32_t* L_26 = V_2;
+		int32_t L_27 = V_1;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = V_0;
+		int32_t L_30 = V_3;
+		int32_t L_31;
+		L_31 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))), L_29, L_30);
+		int32_t L_32 = V_3;
+		if ((!(((uint32_t)L_31) == ((uint32_t)L_32))))
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:688>
+		return;
+	}
+}
+// Method Definition Index: 114140
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAdd_mB953F3C33424FA09A4DF084C6B655DC3AD66A646 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA ___2_item, bool ___3_isMultiHashMap, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___4_allocation, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit);
+	ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t* V_3 = NULL;
+	int32_t V_4 = 0;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	int32_t V_7 = 0;
+	int32_t V_8 = 0;
+	int32_t V_9 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:695>
+		bool L_0 = ___3_isMultiHashMap;
+		if (L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_1 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_2 = ___1_key;
+		bool L_3;
+		L_3 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mC7386BB8ED6B643A9A17E4C725F1B287D184213F(L_1, L_2, (&V_0), (&V_1), NULL);
+		if (L_3)
+		{
+			goto IL_0162;
+		}
+	}
+
+IL_0013:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:701>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___allocatedIndexLength;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___keyCapacity;
+		if ((((int32_t)L_5) < ((int32_t)L_7)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		int32_t* L_9;
+		L_9 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_8, NULL);
+		int32_t L_10 = *(L_9);
+		if ((((int32_t)L_10) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:703>
+		CHECKED_LOCAL_INIT(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit,(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_11;
+		L_11 = JobsUtility_get_ThreadIndexCount_mACE01CF323EEA395955468DBF3138A5447879526(NULL);
+		V_6 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		V_7 = 1;
+		goto IL_0097;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:706>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		int32_t* L_13;
+		L_13 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_12, NULL);
+		int32_t L_14 = V_7;
+		intptr_t L_15 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_14, ((int32_t)16))),NULL));
+		int32_t L_16 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_13, ((intptr_t)il2cpp_codegen_multiply(L_15, 4)))));
+		if ((((int32_t)L_16) < ((int32_t)0)))
+		{
+			goto IL_0091;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:708>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		int32_t* L_18;
+		L_18 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_17, NULL);
+		int32_t L_19 = V_7;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_19, ((int32_t)16))),NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_2 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:709>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_22 = ___0_data;
+		NullCheck(L_22);
+		uint8_t* L_23 = L_22->___next;
+		V_3 = (int32_t*)L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:710>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		int32_t* L_25;
+		L_25 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_24, NULL);
+		int32_t L_26 = V_7;
+		intptr_t L_27 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_26, ((int32_t)16))),NULL));
+		int32_t* L_28 = V_3;
+		int32_t L_29 = V_2;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t L_31 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_25, ((intptr_t)il2cpp_codegen_multiply(L_27, 4))))) = L_31;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:711>
+		int32_t* L_32 = V_3;
+		int32_t L_33 = V_2;
+		intptr_t L_34 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_33,NULL));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_32, ((intptr_t)il2cpp_codegen_multiply(L_34, 4))))) = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:712>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_35 = ___0_data;
+		int32_t* L_36;
+		L_36 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_35, NULL);
+		int32_t L_37 = V_2;
+		*(L_36) = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:713>
+		goto IL_009d;
+	}
+
+IL_0091:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_38 = V_7;
+		V_7 = ((int32_t)il2cpp_codegen_add(L_38, 1));
+	}
+
+IL_0097:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_39 = V_7;
+		int32_t L_40 = V_6;
+		if ((((int32_t)L_39) < ((int32_t)L_40)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_009d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:717>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_41 = ___0_data;
+		int32_t* L_42;
+		L_42 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_41, NULL);
+		int32_t L_43 = *(L_42);
+		if ((((int32_t)L_43) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:719>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_44 = ___0_data;
+		NullCheck(L_44);
+		int32_t L_45 = L_44->___keyCapacity;
+		if ((!(((uint32_t)L_45) == ((uint32_t)((int32_t)1073741823)))))
+		{
+			goto IL_00b6;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:721>
+		return (bool)0;
+	}
+
+IL_00b6:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:724>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		NullCheck(L_46);
+		int32_t L_47 = L_46->___keyCapacity;
+		int32_t L_48;
+		L_48 = UnsafeParallelHashMapData_GrowCapacity_m6E0EA2E9EE0A62622C294168DE5E971FDAB37FC6(L_47, NULL);
+		V_8 = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:725>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t L_50 = V_8;
+		int32_t L_51 = V_8;
+		int64_t L_52;
+		L_52 = UnsafeParallelHashMapData_GetBucketSize_m0BDD781341A8273DAE2364FC171828DFD42F7FEE(L_51, NULL);
+		AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A L_53 = ___4_allocation;
+		UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA_mCCCB3CF7CE336FC8C2FCFB9ED092619E5242951E(L_49, L_50, L_52, L_53, NULL);
+	}
+
+IL_00d4:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:729>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_54 = ___0_data;
+		int32_t* L_55;
+		L_55 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_54, NULL);
+		int32_t L_56 = *(L_55);
+		V_2 = L_56;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:731>
+		int32_t L_57 = V_2;
+		if ((((int32_t)L_57) < ((int32_t)0)))
+		{
+			goto IL_00f5;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:733>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_58 = ___0_data;
+		int32_t* L_59;
+		L_59 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_58, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_60 = ___0_data;
+		NullCheck(L_60);
+		uint8_t* L_61 = L_60->___next;
+		int32_t L_62 = V_2;
+		intptr_t L_63 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_62,NULL));
+		int32_t L_64 = *(((int32_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_61, ((intptr_t)il2cpp_codegen_multiply(L_63, 4))))));
+		*(L_59) = L_64;
+		goto IL_0107;
+	}
+
+IL_00f5:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:737>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_65 = ___0_data;
+		NullCheck(L_65);
+		int32_t* L_66 = (int32_t*)(&L_65->___allocatedIndexLength);
+		int32_t* L_67 = L_66;
+		int32_t L_68 = *(L_67);
+		V_9 = L_68;
+		int32_t L_69 = V_9;
+		*(L_67) = ((int32_t)il2cpp_codegen_add(L_69, 1));
+		int32_t L_70 = V_9;
+		V_2 = L_70;
+	}
+
+IL_0107:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:743>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_71 = ___0_data;
+		NullCheck(L_71);
+		uint8_t* L_72 = L_71->___keys;
+		int32_t L_73 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_74 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_72, L_73, L_74, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:744>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_75 = ___0_data;
+		NullCheck(L_75);
+		uint8_t* L_76 = L_75->___values;
+		int32_t L_77 = V_2;
+		ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA L_78 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA_m71E93A15A8E5C3B5019AF3CBD807936928ED5F51_inline((void*)L_76, L_77, L_78, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:746>
+		int32_t L_79;
+		L_79 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_80 = ___0_data;
+		NullCheck(L_80);
+		int32_t L_81 = L_80->___bucketCapacityMask;
+		V_4 = ((int32_t)(L_79&L_81));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:748>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_82 = ___0_data;
+		NullCheck(L_82);
+		uint8_t* L_83 = L_82->___buckets;
+		V_5 = (int32_t*)L_83;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:749>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_84 = ___0_data;
+		NullCheck(L_84);
+		uint8_t* L_85 = L_84->___next;
+		V_3 = (int32_t*)L_85;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:750>
+		int32_t* L_86 = V_3;
+		int32_t L_87 = V_2;
+		intptr_t L_88 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_87,NULL));
+		int32_t* L_89 = V_5;
+		int32_t L_90 = V_4;
+		intptr_t L_91 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_90,NULL));
+		int32_t L_92 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_89, ((intptr_t)il2cpp_codegen_multiply(L_91, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_86, ((intptr_t)il2cpp_codegen_multiply(L_88, 4))))) = L_92;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:751>
+		int32_t* L_93 = V_5;
+		int32_t L_94 = V_4;
+		intptr_t L_95 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_94,NULL));
+		int32_t L_96 = V_2;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_93, ((intptr_t)il2cpp_codegen_multiply(L_95, 4))))) = L_96;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:753>
+		return (bool)1;
+	}
+
+IL_0162:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:756>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 114141
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UnsafeParallelHashMapBase_2_Remove_mC5A450E5C9E430DB4C00270A100EBB107045F788 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, bool ___2_isMultiHashMap, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	int32_t V_5 = 0;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:761>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		int32_t L_1 = L_0->___keyCapacity;
+		if (L_1)
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:763>
+		return 0;
+	}
+
+IL_000a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:766>
+		V_0 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:769>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___buckets;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:770>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		uint8_t* L_5 = L_4->___next;
+		V_2 = (int32_t*)L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:771>
+		int32_t L_6;
+		L_6 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_6&L_8));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:772>
+		V_4 = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:773>
+		int32_t* L_9 = V_1;
+		int32_t L_10 = V_3;
+		intptr_t L_11 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_10,NULL));
+		int32_t L_12 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_9, ((intptr_t)il2cpp_codegen_multiply(L_11, 4)))));
+		V_5 = L_12;
+		goto IL_00bb;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:777>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_13 = ___0_data;
+		NullCheck(L_13);
+		uint8_t* L_14 = L_13->___keys;
+		int32_t L_15 = V_5;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_16;
+		L_16 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_14, L_15, NULL);
+		V_6 = L_16;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_17 = ___1_key;
+		bool L_18;
+		L_18 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_6), L_17, NULL);
+		if (!L_18)
+		{
+			goto IL_00ad;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:779>
+		int32_t L_19 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:782>
+		int32_t L_20 = V_4;
+		if ((((int32_t)L_20) >= ((int32_t)0)))
+		{
+			goto IL_0076;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:784>
+		int32_t* L_21 = V_1;
+		int32_t L_22 = V_3;
+		intptr_t L_23 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_22,NULL));
+		int32_t* L_24 = V_2;
+		int32_t L_25 = V_5;
+		intptr_t L_26 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_25,NULL));
+		int32_t L_27 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_24, ((intptr_t)il2cpp_codegen_multiply(L_26, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_21, ((intptr_t)il2cpp_codegen_multiply(L_23, 4))))) = L_27;
+		goto IL_0086;
+	}
+
+IL_0076:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:788>
+		int32_t* L_28 = V_2;
+		int32_t L_29 = V_4;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t* L_31 = V_2;
+		int32_t L_32 = V_5;
+		intptr_t L_33 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_32,NULL));
+		int32_t L_34 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_31, ((intptr_t)il2cpp_codegen_multiply(L_33, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4))))) = L_34;
+	}
+
+IL_0086:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:792>
+		int32_t* L_35 = V_2;
+		int32_t L_36 = V_5;
+		intptr_t L_37 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_36,NULL));
+		int32_t L_38 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_35, ((intptr_t)il2cpp_codegen_multiply(L_37, 4)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:793>
+		int32_t* L_39 = V_2;
+		int32_t L_40 = V_5;
+		intptr_t L_41 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_40,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_42 = ___0_data;
+		int32_t* L_43;
+		L_43 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_42, NULL);
+		int32_t L_44 = *(L_43);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_39, ((intptr_t)il2cpp_codegen_multiply(L_41, 4))))) = L_44;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:794>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_45 = ___0_data;
+		int32_t* L_46;
+		L_46 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_45, NULL);
+		int32_t L_47 = V_5;
+		*(L_46) = L_47;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:795>
+		V_5 = L_38;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:798>
+		bool L_48 = ___2_isMultiHashMap;
+		if (L_48)
+		{
+			goto IL_00bb;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:800>
+		goto IL_00cd;
+	}
+
+IL_00ad:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:805>
+		int32_t L_49 = V_5;
+		V_4 = L_49;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:806>
+		int32_t* L_50 = V_2;
+		int32_t L_51 = V_5;
+		intptr_t L_52 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_51,NULL));
+		int32_t L_53 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_50, ((intptr_t)il2cpp_codegen_multiply(L_52, 4)))));
+		V_5 = L_53;
+	}
+
+IL_00bb:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:775>
+		int32_t L_54 = V_5;
+		if ((((int32_t)L_54) < ((int32_t)0)))
+		{
+			goto IL_00cd;
+		}
+	}
+	{
+		int32_t L_55 = V_5;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_56 = ___0_data;
+		NullCheck(L_56);
+		int32_t L_57 = L_56->___keyCapacity;
+		if ((((int32_t)L_55) < ((int32_t)L_57)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_00cd:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:810>
+		int32_t L_58 = V_0;
+		return L_58;
+	}
+}
+// Method Definition Index: 114142
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_Remove_mB9FD6868F548F653C5E845AA874DA2E02CA0E654 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A ___1_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t* V_1 = NULL;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:816>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		uint8_t* L_1 = L_0->___buckets;
+		V_0 = (int32_t*)L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:817>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___next;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:818>
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* L_4 = (EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8*)(&(&___1_it)->___key);
+		int32_t L_5;
+		L_5 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410(L_4, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___bucketCapacityMask;
+		V_2 = ((int32_t)(L_5&L_7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:820>
+		int32_t* L_8 = V_0;
+		int32_t L_9 = V_2;
+		intptr_t L_10 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_9,NULL));
+		int32_t L_11 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_8, ((intptr_t)il2cpp_codegen_multiply(L_10, 4)))));
+		V_3 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:822>
+		int32_t L_12 = V_3;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_13 = ___1_it;
+		int32_t L_14 = L_13.___EntryIndex;
+		if ((!(((uint32_t)L_12) == ((uint32_t)L_14))))
+		{
+			goto IL_0051;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:824>
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_2;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t* L_18 = V_1;
+		int32_t L_19 = V_3;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4))))) = L_21;
+		goto IL_007b;
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:830>
+		int32_t* L_22 = V_1;
+		int32_t L_23 = V_3;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4)))));
+		V_3 = L_25;
+	}
+
+IL_0051:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:828>
+		int32_t L_26 = V_3;
+		if ((((int32_t)L_26) < ((int32_t)0)))
+		{
+			goto IL_0064;
+		}
+	}
+	{
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_3;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_31 = ___1_it;
+		int32_t L_32 = L_31.___EntryIndex;
+		if ((!(((uint32_t)L_30) == ((uint32_t)L_32))))
+		{
+			goto IL_0049;
+		}
+	}
+
+IL_0064:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:833>
+		int32_t L_33 = V_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:838>
+		int32_t* L_34 = V_1;
+		int32_t L_35 = V_3;
+		intptr_t L_36 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_35,NULL));
+		int32_t* L_37 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_38 = ___1_it;
+		int32_t L_39 = L_38.___EntryIndex;
+		intptr_t L_40 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_39,NULL));
+		int32_t L_41 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_37, ((intptr_t)il2cpp_codegen_multiply(L_40, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_34, ((intptr_t)il2cpp_codegen_multiply(L_36, 4))))) = L_41;
+	}
+
+IL_007b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:842>
+		int32_t* L_42 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_43 = ___1_it;
+		int32_t L_44 = L_43.___EntryIndex;
+		intptr_t L_45 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_44,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		int32_t* L_47;
+		L_47 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_46, NULL);
+		int32_t L_48 = *(L_47);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_42, ((intptr_t)il2cpp_codegen_multiply(L_45, 4))))) = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:843>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t* L_50;
+		L_50 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_49, NULL);
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_51 = ___1_it;
+		int32_t L_52 = L_51.___EntryIndex;
+		*(L_50) = L_52;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:844>
+		return;
+	}
+}
+// Method Definition Index: 114144
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mC7386BB8ED6B643A9A17E4C725F1B287D184213F (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:891>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___3_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		L_0->___key = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:893>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		int32_t L_3 = L_2->___allocatedIndexLength;
+		if ((((int32_t)L_3) > ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:895>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_4 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_5 = ___3_it;
+		V_2 = (-1);
+		L_5->___NextEntryIndex = (-1);
+		int32_t L_6 = V_2;
+		L_4->___EntryIndex = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:896>
+		ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA* L_7 = ___2_item;
+		il2cpp_codegen_initobj(L_7, sizeof(ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:897>
+		return (bool)0;
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:901>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		NullCheck(L_8);
+		uint8_t* L_9 = L_8->___buckets;
+		V_0 = (int32_t*)L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:902>
+		int32_t L_10;
+		L_10 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_11 = ___0_data;
+		NullCheck(L_11);
+		int32_t L_12 = L_11->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_10&L_12));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:903>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_13 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_14 = ___3_it;
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_1;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t L_18 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4)))));
+		int32_t L_19 = L_18;
+		V_2 = L_19;
+		L_14->___NextEntryIndex = L_19;
+		int32_t L_20 = V_2;
+		L_13->___EntryIndex = L_20;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:904>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_21 = ___0_data;
+		ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA* L_22 = ___2_item;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___3_it;
+		bool L_24;
+		L_24 = UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m9087945F7BD2304EF9003895B1E301C77E70F8CF(L_21, L_22, L_23, NULL);
+		return L_24;
+	}
+}
+// Method Definition Index: 114145
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m9087945F7BD2304EF9003895B1E301C77E70F8CF (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:909>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___2_it;
+		int32_t L_1 = L_0->___NextEntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:910>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_2 = ___2_it;
+		L_2->___NextEntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:911>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_3 = ___2_it;
+		L_3->___EntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:912>
+		ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA* L_4 = ___1_item;
+		il2cpp_codegen_initobj(L_4, sizeof(ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:913>
+		int32_t L_5 = V_0;
+		if ((((int32_t)L_5) < ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		int32_t L_6 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___keyCapacity;
+		if ((((int32_t)L_6) < ((int32_t)L_8)))
+		{
+			goto IL_002b;
+		}
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:915>
+		return (bool)0;
+	}
+
+IL_002b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:918>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_9 = ___0_data;
+		NullCheck(L_9);
+		uint8_t* L_10 = L_9->___next;
+		V_1 = (int32_t*)L_10;
+		goto IL_004b;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:921>
+		int32_t* L_11 = V_1;
+		int32_t L_12 = V_0;
+		intptr_t L_13 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_12,NULL));
+		int32_t L_14 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_11, ((intptr_t)il2cpp_codegen_multiply(L_13, 4)))));
+		V_0 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:922>
+		int32_t L_15 = V_0;
+		if ((((int32_t)L_15) < ((int32_t)0)))
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		int32_t L_16 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		int32_t L_18 = L_17->___keyCapacity;
+		if ((((int32_t)L_16) < ((int32_t)L_18)))
+		{
+			goto IL_004b;
+		}
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:924>
+		return (bool)0;
+	}
+
+IL_004b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:919>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_19 = ___0_data;
+		NullCheck(L_19);
+		uint8_t* L_20 = L_19->___keys;
+		int32_t L_21 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_22;
+		L_22 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_20, L_21, NULL);
+		V_2 = L_22;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___2_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_24 = L_23->___key;
+		bool L_25;
+		L_25 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_2), L_24, NULL);
+		if (!L_25)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:928>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_26 = ___2_it;
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_0;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		L_26->___NextEntryIndex = L_30;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:929>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_31 = ___2_it;
+		int32_t L_32 = V_0;
+		L_31->___EntryIndex = L_32;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:932>
+		ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA* L_33 = ___1_item;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		NullCheck(L_34);
+		uint8_t* L_35 = L_34->___values;
+		int32_t L_36 = V_0;
+		ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA L_37;
+		L_37 = UnsafeUtility_ReadArrayElement_TisObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA_mB2D793E7A4693215F989F93D5DD9E4077E2406AF_inline((void*)L_35, L_36, NULL);
+		*(ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA*)L_33 = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:934>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114146
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_SetValue_mC7F18D4AF0A83244B8E56883D161027A4FA5C25F (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___1_it, ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA* ___2_item, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:939>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___1_it;
+		int32_t L_1 = L_0->___EntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:940>
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) < ((int32_t)0)))
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___keyCapacity;
+		if ((((int32_t)L_3) < ((int32_t)L_5)))
+		{
+			goto IL_0016;
+		}
+	}
+
+IL_0014:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:942>
+		return (bool)0;
+	}
+
+IL_0016:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:945>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___values;
+		int32_t L_8 = V_0;
+		ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA* L_9 = ___2_item;
+		ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA L_10 = (*(ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA*)L_9);
+		UnsafeUtility_WriteArrayElement_TisObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA_m71E93A15A8E5C3B5019AF3CBD807936928ED5F51_inline((void*)L_7, L_8, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:946>
+		return (bool)1;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 114135
+// Method Definition Index: 114136
+// Method Definition Index: 114137
+// Method Definition Index: 114138
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAddAtomic_mF7A9C74E4F21A1F321A6EBD3940C23E03124B19F (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:621>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		bool L_2;
+		L_2 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mFAE22C69C62A7145552D86382D86AC1A167E60A8(L_0, L_1, (&V_0), (&V_1), NULL);
+		if (!L_2)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:623>
+		return (bool)0;
+	}
+
+IL_000f:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:627>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		int32_t L_4 = ___3_threadIndex;
+		int32_t L_5;
+		L_5 = UnsafeParallelHashMapBase_2_AllocEntry_m26202E68D39C048DC9689A6C9CBA75AD7581D68E(L_3, L_4, NULL);
+		V_2 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:630>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___keys;
+		int32_t L_8 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_9 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_7, L_8, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:631>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_10 = ___0_data;
+		NullCheck(L_10);
+		uint8_t* L_11 = L_10->___values;
+		int32_t L_12 = V_2;
+		UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 L_13 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisUnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750_mD368F0121242E308CA4DE066DC4A24031D96D837_inline((void*)L_11, L_12, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:633>
+		int32_t L_14;
+		L_14 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_15 = ___0_data;
+		NullCheck(L_15);
+		int32_t L_16 = L_15->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_14&L_16));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:635>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		uint8_t* L_18 = L_17->___buckets;
+		V_4 = (int32_t*)L_18;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:639>
+		int32_t* L_19 = V_4;
+		int32_t L_20 = V_3;
+		intptr_t L_21 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_20,NULL));
+		int32_t L_22 = V_2;
+		int32_t L_23;
+		L_23 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_19, ((intptr_t)il2cpp_codegen_multiply(L_21, 4)))), L_22, (-1));
+		if ((((int32_t)L_23) == ((int32_t)(-1))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:641>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		NullCheck(L_24);
+		uint8_t* L_25 = L_24->___next;
+		V_5 = (int32_t*)L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:642>
+		V_6 = (-1);
+	}
+
+IL_006a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:649>
+		int32_t* L_26 = V_4;
+		int32_t L_27 = V_3;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))));
+		V_6 = L_29;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:650>
+		int32_t* L_30 = V_5;
+		int32_t L_31 = V_2;
+		intptr_t L_32 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_31,NULL));
+		int32_t L_33 = V_6;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_30, ((intptr_t)il2cpp_codegen_multiply(L_32, 4))))) = L_33;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:653>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_35 = ___1_key;
+		bool L_36;
+		L_36 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mFAE22C69C62A7145552D86382D86AC1A167E60A8(L_34, L_35, (&V_0), (&V_1), NULL);
+		if (!L_36)
+		{
+			goto IL_0095;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:656>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_37 = ___0_data;
+		int32_t L_38 = V_2;
+		int32_t L_39 = ___3_threadIndex;
+		UnsafeParallelHashMapBase_2_FreeEntry_m8D35E2317D768B38C977041A308A96FC0F2323BC(L_37, L_38, L_39, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:658>
+		return (bool)0;
+	}
+
+IL_0095:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:661>
+		int32_t* L_40 = V_4;
+		int32_t L_41 = V_3;
+		intptr_t L_42 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_41,NULL));
+		int32_t L_43 = V_2;
+		int32_t L_44 = V_6;
+		int32_t L_45;
+		L_45 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_40, ((intptr_t)il2cpp_codegen_multiply(L_42, 4)))), L_43, L_44);
+		int32_t L_46 = V_6;
+		if ((!(((uint32_t)L_45) == ((uint32_t)L_46))))
+		{
+			goto IL_006a;
+		}
+	}
+
+IL_00a8:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:664>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114139
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_AddAtomicMulti_m66461C811A7736ADFC888F2360DA559035C0DDB5 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:670>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		int32_t L_1 = ___3_threadIndex;
+		int32_t L_2;
+		L_2 = UnsafeParallelHashMapBase_2_AllocEntry_m26202E68D39C048DC9689A6C9CBA75AD7581D68E(L_0, L_1, NULL);
+		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:673>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		NullCheck(L_3);
+		uint8_t* L_4 = L_3->___keys;
+		int32_t L_5 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_6 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_4, L_5, L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:674>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		uint8_t* L_8 = L_7->___values;
+		int32_t L_9 = V_0;
+		UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 L_10 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisUnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750_mD368F0121242E308CA4DE066DC4A24031D96D837_inline((void*)L_8, L_9, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:676>
+		int32_t L_11;
+		L_11 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		NullCheck(L_12);
+		int32_t L_13 = L_12->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_11&L_13));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:678>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_14 = ___0_data;
+		NullCheck(L_14);
+		uint8_t* L_15 = L_14->___buckets;
+		V_2 = (int32_t*)L_15;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:681>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_16 = ___0_data;
+		NullCheck(L_16);
+		uint8_t* L_17 = L_16->___next;
+		V_4 = (int32_t*)L_17;
+	}
+
+IL_0046:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:684>
+		int32_t* L_18 = V_2;
+		int32_t L_19 = V_1;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_3 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:685>
+		int32_t* L_22 = V_4;
+		int32_t L_23 = V_0;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = V_3;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4))))) = L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:687>
+		int32_t* L_26 = V_2;
+		int32_t L_27 = V_1;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = V_0;
+		int32_t L_30 = V_3;
+		int32_t L_31;
+		L_31 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))), L_29, L_30);
+		int32_t L_32 = V_3;
+		if ((!(((uint32_t)L_31) == ((uint32_t)L_32))))
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:688>
+		return;
+	}
+}
+// Method Definition Index: 114140
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAdd_mEFEC6AF5F3C108ED1DA4C811F474DB8F075F9F0D (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 ___2_item, bool ___3_isMultiHashMap, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___4_allocation, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit);
+	UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t* V_3 = NULL;
+	int32_t V_4 = 0;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	int32_t V_7 = 0;
+	int32_t V_8 = 0;
+	int32_t V_9 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:695>
+		bool L_0 = ___3_isMultiHashMap;
+		if (L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_1 = ___0_data;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_2 = ___1_key;
+		bool L_3;
+		L_3 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mFAE22C69C62A7145552D86382D86AC1A167E60A8(L_1, L_2, (&V_0), (&V_1), NULL);
+		if (L_3)
+		{
+			goto IL_0162;
+		}
+	}
+
+IL_0013:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:701>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___allocatedIndexLength;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___keyCapacity;
+		if ((((int32_t)L_5) < ((int32_t)L_7)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		int32_t* L_9;
+		L_9 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_8, NULL);
+		int32_t L_10 = *(L_9);
+		if ((((int32_t)L_10) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:703>
+		CHECKED_LOCAL_INIT(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit,(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_11;
+		L_11 = JobsUtility_get_ThreadIndexCount_mACE01CF323EEA395955468DBF3138A5447879526(NULL);
+		V_6 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		V_7 = 1;
+		goto IL_0097;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:706>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		int32_t* L_13;
+		L_13 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_12, NULL);
+		int32_t L_14 = V_7;
+		intptr_t L_15 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_14, ((int32_t)16))),NULL));
+		int32_t L_16 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_13, ((intptr_t)il2cpp_codegen_multiply(L_15, 4)))));
+		if ((((int32_t)L_16) < ((int32_t)0)))
+		{
+			goto IL_0091;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:708>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		int32_t* L_18;
+		L_18 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_17, NULL);
+		int32_t L_19 = V_7;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_19, ((int32_t)16))),NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_2 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:709>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_22 = ___0_data;
+		NullCheck(L_22);
+		uint8_t* L_23 = L_22->___next;
+		V_3 = (int32_t*)L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:710>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		int32_t* L_25;
+		L_25 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_24, NULL);
+		int32_t L_26 = V_7;
+		intptr_t L_27 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_26, ((int32_t)16))),NULL));
+		int32_t* L_28 = V_3;
+		int32_t L_29 = V_2;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t L_31 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_25, ((intptr_t)il2cpp_codegen_multiply(L_27, 4))))) = L_31;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:711>
+		int32_t* L_32 = V_3;
+		int32_t L_33 = V_2;
+		intptr_t L_34 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_33,NULL));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_32, ((intptr_t)il2cpp_codegen_multiply(L_34, 4))))) = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:712>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_35 = ___0_data;
+		int32_t* L_36;
+		L_36 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_35, NULL);
+		int32_t L_37 = V_2;
+		*(L_36) = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:713>
+		goto IL_009d;
+	}
+
+IL_0091:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_38 = V_7;
+		V_7 = ((int32_t)il2cpp_codegen_add(L_38, 1));
+	}
+
+IL_0097:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_39 = V_7;
+		int32_t L_40 = V_6;
+		if ((((int32_t)L_39) < ((int32_t)L_40)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_009d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:717>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_41 = ___0_data;
+		int32_t* L_42;
+		L_42 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_41, NULL);
+		int32_t L_43 = *(L_42);
+		if ((((int32_t)L_43) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:719>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_44 = ___0_data;
+		NullCheck(L_44);
+		int32_t L_45 = L_44->___keyCapacity;
+		if ((!(((uint32_t)L_45) == ((uint32_t)((int32_t)1073741823)))))
+		{
+			goto IL_00b6;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:721>
+		return (bool)0;
+	}
+
+IL_00b6:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:724>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		NullCheck(L_46);
+		int32_t L_47 = L_46->___keyCapacity;
+		int32_t L_48;
+		L_48 = UnsafeParallelHashMapData_GrowCapacity_m6E0EA2E9EE0A62622C294168DE5E971FDAB37FC6(L_47, NULL);
+		V_8 = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:725>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t L_50 = V_8;
+		int32_t L_51 = V_8;
+		int64_t L_52;
+		L_52 = UnsafeParallelHashMapData_GetBucketSize_m0BDD781341A8273DAE2364FC171828DFD42F7FEE(L_51, NULL);
+		AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A L_53 = ___4_allocation;
+		UnsafeParallelHashMapData_ReallocateHashMap_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_TisUnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750_m659DF1CD13BEE9A46D82371510EA72BE20239E86(L_49, L_50, L_52, L_53, NULL);
+	}
+
+IL_00d4:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:729>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_54 = ___0_data;
+		int32_t* L_55;
+		L_55 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_54, NULL);
+		int32_t L_56 = *(L_55);
+		V_2 = L_56;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:731>
+		int32_t L_57 = V_2;
+		if ((((int32_t)L_57) < ((int32_t)0)))
+		{
+			goto IL_00f5;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:733>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_58 = ___0_data;
+		int32_t* L_59;
+		L_59 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_58, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_60 = ___0_data;
+		NullCheck(L_60);
+		uint8_t* L_61 = L_60->___next;
+		int32_t L_62 = V_2;
+		intptr_t L_63 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_62,NULL));
+		int32_t L_64 = *(((int32_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_61, ((intptr_t)il2cpp_codegen_multiply(L_63, 4))))));
+		*(L_59) = L_64;
+		goto IL_0107;
+	}
+
+IL_00f5:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:737>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_65 = ___0_data;
+		NullCheck(L_65);
+		int32_t* L_66 = (int32_t*)(&L_65->___allocatedIndexLength);
+		int32_t* L_67 = L_66;
+		int32_t L_68 = *(L_67);
+		V_9 = L_68;
+		int32_t L_69 = V_9;
+		*(L_67) = ((int32_t)il2cpp_codegen_add(L_69, 1));
+		int32_t L_70 = V_9;
+		V_2 = L_70;
+	}
+
+IL_0107:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:743>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_71 = ___0_data;
+		NullCheck(L_71);
+		uint8_t* L_72 = L_71->___keys;
+		int32_t L_73 = V_2;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_74 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline((void*)L_72, L_73, L_74, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:744>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_75 = ___0_data;
+		NullCheck(L_75);
+		uint8_t* L_76 = L_75->___values;
+		int32_t L_77 = V_2;
+		UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 L_78 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisUnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750_mD368F0121242E308CA4DE066DC4A24031D96D837_inline((void*)L_76, L_77, L_78, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:746>
+		int32_t L_79;
+		L_79 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_80 = ___0_data;
+		NullCheck(L_80);
+		int32_t L_81 = L_80->___bucketCapacityMask;
+		V_4 = ((int32_t)(L_79&L_81));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:748>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_82 = ___0_data;
+		NullCheck(L_82);
+		uint8_t* L_83 = L_82->___buckets;
+		V_5 = (int32_t*)L_83;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:749>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_84 = ___0_data;
+		NullCheck(L_84);
+		uint8_t* L_85 = L_84->___next;
+		V_3 = (int32_t*)L_85;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:750>
+		int32_t* L_86 = V_3;
+		int32_t L_87 = V_2;
+		intptr_t L_88 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_87,NULL));
+		int32_t* L_89 = V_5;
+		int32_t L_90 = V_4;
+		intptr_t L_91 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_90,NULL));
+		int32_t L_92 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_89, ((intptr_t)il2cpp_codegen_multiply(L_91, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_86, ((intptr_t)il2cpp_codegen_multiply(L_88, 4))))) = L_92;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:751>
+		int32_t* L_93 = V_5;
+		int32_t L_94 = V_4;
+		intptr_t L_95 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_94,NULL));
+		int32_t L_96 = V_2;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_93, ((intptr_t)il2cpp_codegen_multiply(L_95, 4))))) = L_96;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:753>
+		return (bool)1;
+	}
+
+IL_0162:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:756>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 114141
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UnsafeParallelHashMapBase_2_Remove_mF4E8961DAA7E9E2190FBA6E3E42712CCAE2C46A3 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, bool ___2_isMultiHashMap, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	int32_t V_5 = 0;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:761>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		int32_t L_1 = L_0->___keyCapacity;
+		if (L_1)
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:763>
+		return 0;
+	}
+
+IL_000a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:766>
+		V_0 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:769>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___buckets;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:770>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		uint8_t* L_5 = L_4->___next;
+		V_2 = (int32_t*)L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:771>
+		int32_t L_6;
+		L_6 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_6&L_8));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:772>
+		V_4 = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:773>
+		int32_t* L_9 = V_1;
+		int32_t L_10 = V_3;
+		intptr_t L_11 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_10,NULL));
+		int32_t L_12 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_9, ((intptr_t)il2cpp_codegen_multiply(L_11, 4)))));
+		V_5 = L_12;
+		goto IL_00bb;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:777>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_13 = ___0_data;
+		NullCheck(L_13);
+		uint8_t* L_14 = L_13->___keys;
+		int32_t L_15 = V_5;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_16;
+		L_16 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_14, L_15, NULL);
+		V_6 = L_16;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_17 = ___1_key;
+		bool L_18;
+		L_18 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_6), L_17, NULL);
+		if (!L_18)
+		{
+			goto IL_00ad;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:779>
+		int32_t L_19 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:782>
+		int32_t L_20 = V_4;
+		if ((((int32_t)L_20) >= ((int32_t)0)))
+		{
+			goto IL_0076;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:784>
+		int32_t* L_21 = V_1;
+		int32_t L_22 = V_3;
+		intptr_t L_23 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_22,NULL));
+		int32_t* L_24 = V_2;
+		int32_t L_25 = V_5;
+		intptr_t L_26 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_25,NULL));
+		int32_t L_27 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_24, ((intptr_t)il2cpp_codegen_multiply(L_26, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_21, ((intptr_t)il2cpp_codegen_multiply(L_23, 4))))) = L_27;
+		goto IL_0086;
+	}
+
+IL_0076:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:788>
+		int32_t* L_28 = V_2;
+		int32_t L_29 = V_4;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t* L_31 = V_2;
+		int32_t L_32 = V_5;
+		intptr_t L_33 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_32,NULL));
+		int32_t L_34 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_31, ((intptr_t)il2cpp_codegen_multiply(L_33, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4))))) = L_34;
+	}
+
+IL_0086:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:792>
+		int32_t* L_35 = V_2;
+		int32_t L_36 = V_5;
+		intptr_t L_37 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_36,NULL));
+		int32_t L_38 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_35, ((intptr_t)il2cpp_codegen_multiply(L_37, 4)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:793>
+		int32_t* L_39 = V_2;
+		int32_t L_40 = V_5;
+		intptr_t L_41 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_40,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_42 = ___0_data;
+		int32_t* L_43;
+		L_43 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_42, NULL);
+		int32_t L_44 = *(L_43);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_39, ((intptr_t)il2cpp_codegen_multiply(L_41, 4))))) = L_44;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:794>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_45 = ___0_data;
+		int32_t* L_46;
+		L_46 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_45, NULL);
+		int32_t L_47 = V_5;
+		*(L_46) = L_47;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:795>
+		V_5 = L_38;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:798>
+		bool L_48 = ___2_isMultiHashMap;
+		if (L_48)
+		{
+			goto IL_00bb;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:800>
+		goto IL_00cd;
+	}
+
+IL_00ad:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:805>
+		int32_t L_49 = V_5;
+		V_4 = L_49;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:806>
+		int32_t* L_50 = V_2;
+		int32_t L_51 = V_5;
+		intptr_t L_52 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_51,NULL));
+		int32_t L_53 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_50, ((intptr_t)il2cpp_codegen_multiply(L_52, 4)))));
+		V_5 = L_53;
+	}
+
+IL_00bb:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:775>
+		int32_t L_54 = V_5;
+		if ((((int32_t)L_54) < ((int32_t)0)))
+		{
+			goto IL_00cd;
+		}
+	}
+	{
+		int32_t L_55 = V_5;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_56 = ___0_data;
+		NullCheck(L_56);
+		int32_t L_57 = L_56->___keyCapacity;
+		if ((((int32_t)L_55) < ((int32_t)L_57)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_00cd:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:810>
+		int32_t L_58 = V_0;
+		return L_58;
+	}
+}
+// Method Definition Index: 114142
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_Remove_mEE25D3078495DA21F58A21A5FC2B38CA46423041 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A ___1_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t* V_1 = NULL;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:816>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		uint8_t* L_1 = L_0->___buckets;
+		V_0 = (int32_t*)L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:817>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___next;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:818>
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* L_4 = (EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8*)(&(&___1_it)->___key);
+		int32_t L_5;
+		L_5 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410(L_4, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___bucketCapacityMask;
+		V_2 = ((int32_t)(L_5&L_7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:820>
+		int32_t* L_8 = V_0;
+		int32_t L_9 = V_2;
+		intptr_t L_10 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_9,NULL));
+		int32_t L_11 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_8, ((intptr_t)il2cpp_codegen_multiply(L_10, 4)))));
+		V_3 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:822>
+		int32_t L_12 = V_3;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_13 = ___1_it;
+		int32_t L_14 = L_13.___EntryIndex;
+		if ((!(((uint32_t)L_12) == ((uint32_t)L_14))))
+		{
+			goto IL_0051;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:824>
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_2;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t* L_18 = V_1;
+		int32_t L_19 = V_3;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4))))) = L_21;
+		goto IL_007b;
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:830>
+		int32_t* L_22 = V_1;
+		int32_t L_23 = V_3;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4)))));
+		V_3 = L_25;
+	}
+
+IL_0051:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:828>
+		int32_t L_26 = V_3;
+		if ((((int32_t)L_26) < ((int32_t)0)))
+		{
+			goto IL_0064;
+		}
+	}
+	{
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_3;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_31 = ___1_it;
+		int32_t L_32 = L_31.___EntryIndex;
+		if ((!(((uint32_t)L_30) == ((uint32_t)L_32))))
+		{
+			goto IL_0049;
+		}
+	}
+
+IL_0064:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:833>
+		int32_t L_33 = V_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:838>
+		int32_t* L_34 = V_1;
+		int32_t L_35 = V_3;
+		intptr_t L_36 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_35,NULL));
+		int32_t* L_37 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_38 = ___1_it;
+		int32_t L_39 = L_38.___EntryIndex;
+		intptr_t L_40 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_39,NULL));
+		int32_t L_41 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_37, ((intptr_t)il2cpp_codegen_multiply(L_40, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_34, ((intptr_t)il2cpp_codegen_multiply(L_36, 4))))) = L_41;
+	}
+
+IL_007b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:842>
+		int32_t* L_42 = V_1;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_43 = ___1_it;
+		int32_t L_44 = L_43.___EntryIndex;
+		intptr_t L_45 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_44,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		int32_t* L_47;
+		L_47 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_46, NULL);
+		int32_t L_48 = *(L_47);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_42, ((intptr_t)il2cpp_codegen_multiply(L_45, 4))))) = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:843>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t* L_50;
+		L_50 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_49, NULL);
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A L_51 = ___1_it;
+		int32_t L_52 = L_51.___EntryIndex;
+		*(L_50) = L_52;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:844>
+		return;
+	}
+}
+// Method Definition Index: 114144
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mFAE22C69C62A7145552D86382D86AC1A167E60A8 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___1_key, UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750* ___2_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___3_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:891>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___3_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = ___1_key;
+		L_0->___key = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:893>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		int32_t L_3 = L_2->___allocatedIndexLength;
+		if ((((int32_t)L_3) > ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:895>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_4 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_5 = ___3_it;
+		V_2 = (-1);
+		L_5->___NextEntryIndex = (-1);
+		int32_t L_6 = V_2;
+		L_4->___EntryIndex = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:896>
+		UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750* L_7 = ___2_item;
+		il2cpp_codegen_initobj(L_7, sizeof(UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:897>
+		return (bool)0;
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:901>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		NullCheck(L_8);
+		uint8_t* L_9 = L_8->___buckets;
+		V_0 = (int32_t*)L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:902>
+		int32_t L_10;
+		L_10 = EntityId_GetHashCode_m7B7BE3CC221C5EEAB3D2E64BD632F057E7931410((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_11 = ___0_data;
+		NullCheck(L_11);
+		int32_t L_12 = L_11->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_10&L_12));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:903>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_13 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_14 = ___3_it;
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_1;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t L_18 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4)))));
+		int32_t L_19 = L_18;
+		V_2 = L_19;
+		L_14->___NextEntryIndex = L_19;
+		int32_t L_20 = V_2;
+		L_13->___EntryIndex = L_20;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:904>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_21 = ___0_data;
+		UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750* L_22 = ___2_item;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___3_it;
+		bool L_24;
+		L_24 = UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m0A9A7FB0BF628352DE65EFBCAD7D808B33A39C2F(L_21, L_22, L_23, NULL);
+		return L_24;
+	}
+}
+// Method Definition Index: 114145
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_m0A9A7FB0BF628352DE65EFBCAD7D808B33A39C2F (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750* ___1_item, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___2_it, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:909>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___2_it;
+		int32_t L_1 = L_0->___NextEntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:910>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_2 = ___2_it;
+		L_2->___NextEntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:911>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_3 = ___2_it;
+		L_3->___EntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:912>
+		UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750* L_4 = ___1_item;
+		il2cpp_codegen_initobj(L_4, sizeof(UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:913>
+		int32_t L_5 = V_0;
+		if ((((int32_t)L_5) < ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		int32_t L_6 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___keyCapacity;
+		if ((((int32_t)L_6) < ((int32_t)L_8)))
+		{
+			goto IL_002b;
+		}
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:915>
+		return (bool)0;
+	}
+
+IL_002b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:918>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_9 = ___0_data;
+		NullCheck(L_9);
+		uint8_t* L_10 = L_9->___next;
+		V_1 = (int32_t*)L_10;
+		goto IL_004b;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:921>
+		int32_t* L_11 = V_1;
+		int32_t L_12 = V_0;
+		intptr_t L_13 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_12,NULL));
+		int32_t L_14 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_11, ((intptr_t)il2cpp_codegen_multiply(L_13, 4)))));
+		V_0 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:922>
+		int32_t L_15 = V_0;
+		if ((((int32_t)L_15) < ((int32_t)0)))
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		int32_t L_16 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		int32_t L_18 = L_17->___keyCapacity;
+		if ((((int32_t)L_16) < ((int32_t)L_18)))
+		{
+			goto IL_004b;
+		}
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:924>
+		return (bool)0;
+	}
+
+IL_004b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:919>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_19 = ___0_data;
+		NullCheck(L_19);
+		uint8_t* L_20 = L_19->___keys;
+		int32_t L_21 = V_0;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_22;
+		L_22 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline((void*)L_20, L_21, NULL);
+		V_2 = L_22;
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_23 = ___2_it;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_24 = L_23->___key;
+		bool L_25;
+		L_25 = EntityId_Equals_mF0F102A496CE0685C89D0C8EF34E77F9EE064EB8((&V_2), L_24, NULL);
+		if (!L_25)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:928>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_26 = ___2_it;
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_0;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		L_26->___NextEntryIndex = L_30;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:929>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_31 = ___2_it;
+		int32_t L_32 = V_0;
+		L_31->___EntryIndex = L_32;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:932>
+		UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750* L_33 = ___1_item;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		NullCheck(L_34);
+		uint8_t* L_35 = L_34->___values;
+		int32_t L_36 = V_0;
+		UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 L_37;
+		L_37 = UnsafeUtility_ReadArrayElement_TisUnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750_m78D393244AE9DB6087289F62A03CC8D511DD59AD_inline((void*)L_35, L_36, NULL);
+		*(UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750*)L_33 = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:934>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114146
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_SetValue_m6650B3CDC3E7ACC4F03C86BDCF284B8EC5A0B759 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* ___1_it, UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750* ___2_item, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:939>
+		NativeParallelMultiHashMapIterator_1_tBAB78109AB4F68B818048C442A3F566AB22F0D5A* L_0 = ___1_it;
+		int32_t L_1 = L_0->___EntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:940>
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) < ((int32_t)0)))
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___keyCapacity;
+		if ((((int32_t)L_3) < ((int32_t)L_5)))
+		{
+			goto IL_0016;
+		}
+	}
+
+IL_0014:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:942>
+		return (bool)0;
+	}
+
+IL_0016:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:945>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___values;
+		int32_t L_8 = V_0;
+		UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750* L_9 = ___2_item;
+		UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 L_10 = (*(UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750*)L_9);
+		UnsafeUtility_WriteArrayElement_TisUnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750_mD368F0121242E308CA4DE066DC4A24031D96D837_inline((void*)L_7, L_8, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:946>
+		return (bool)1;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 114135
+// Method Definition Index: 114136
+// Method Definition Index: 114137
+// Method Definition Index: 114138
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAddAtomic_m55FA9B157C300CDED9FBFA6EC0B4E183F232761B (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 ___1_key, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:621>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 L_1 = ___1_key;
+		bool L_2;
+		L_2 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mE4028D32CD5F80E8F9AF07295F4BEA868934C9BE(L_0, L_1, (&V_0), (&V_1), NULL);
+		if (!L_2)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:623>
+		return (bool)0;
+	}
+
+IL_000f:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:627>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		int32_t L_4 = ___3_threadIndex;
+		int32_t L_5;
+		L_5 = UnsafeParallelHashMapBase_2_AllocEntry_m12A916081789604196D206374CDD6E075DF8EFE3(L_3, L_4, NULL);
+		V_2 = L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:630>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___keys;
+		int32_t L_8 = V_2;
+		EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 L_9 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4_m6EFD5738776BF31FA393C0F9B7DB8CE207F57846_inline((void*)L_7, L_8, L_9, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:631>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_10 = ___0_data;
+		NullCheck(L_10);
+		uint8_t* L_11 = L_10->___values;
+		int32_t L_12 = V_2;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD L_13 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m0532D363E8E84635AAB2C9BC9F8EA85C5300A9A8_inline((void*)L_11, L_12, L_13, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:633>
+		int32_t L_14;
+		L_14 = EntityPrefabReference_GetHashCode_mD196C830580BB8D49D656347EC9DED820440C56A((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_15 = ___0_data;
+		NullCheck(L_15);
+		int32_t L_16 = L_15->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_14&L_16));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:635>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		uint8_t* L_18 = L_17->___buckets;
+		V_4 = (int32_t*)L_18;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:639>
+		int32_t* L_19 = V_4;
+		int32_t L_20 = V_3;
+		intptr_t L_21 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_20,NULL));
+		int32_t L_22 = V_2;
+		int32_t L_23;
+		L_23 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_19, ((intptr_t)il2cpp_codegen_multiply(L_21, 4)))), L_22, (-1));
+		if ((((int32_t)L_23) == ((int32_t)(-1))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:641>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		NullCheck(L_24);
+		uint8_t* L_25 = L_24->___next;
+		V_5 = (int32_t*)L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:642>
+		V_6 = (-1);
+	}
+
+IL_006a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:649>
+		int32_t* L_26 = V_4;
+		int32_t L_27 = V_3;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))));
+		V_6 = L_29;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:650>
+		int32_t* L_30 = V_5;
+		int32_t L_31 = V_2;
+		intptr_t L_32 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_31,NULL));
+		int32_t L_33 = V_6;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_30, ((intptr_t)il2cpp_codegen_multiply(L_32, 4))))) = L_33;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:653>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 L_35 = ___1_key;
+		bool L_36;
+		L_36 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mE4028D32CD5F80E8F9AF07295F4BEA868934C9BE(L_34, L_35, (&V_0), (&V_1), NULL);
+		if (!L_36)
+		{
+			goto IL_0095;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:656>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_37 = ___0_data;
+		int32_t L_38 = V_2;
+		int32_t L_39 = ___3_threadIndex;
+		UnsafeParallelHashMapBase_2_FreeEntry_m27F8C3BE18C19F14360FDF5FB9DC35D8468586BB(L_37, L_38, L_39, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:658>
+		return (bool)0;
+	}
+
+IL_0095:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:661>
+		int32_t* L_40 = V_4;
+		int32_t L_41 = V_3;
+		intptr_t L_42 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_41,NULL));
+		int32_t L_43 = V_2;
+		int32_t L_44 = V_6;
+		int32_t L_45;
+		L_45 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_40, ((intptr_t)il2cpp_codegen_multiply(L_42, 4)))), L_43, L_44);
+		int32_t L_46 = V_6;
+		if ((!(((uint32_t)L_45) == ((uint32_t)L_46))))
+		{
+			goto IL_006a;
+		}
+	}
+
+IL_00a8:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:664>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114139
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_AddAtomicMulti_m509DDA5860E646323E28ACAE014CCB772C5811F9 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 ___1_key, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD ___2_item, int32_t ___3_threadIndex, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t* V_4 = NULL;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:670>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		int32_t L_1 = ___3_threadIndex;
+		int32_t L_2;
+		L_2 = UnsafeParallelHashMapBase_2_AllocEntry_m12A916081789604196D206374CDD6E075DF8EFE3(L_0, L_1, NULL);
+		V_0 = L_2;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:673>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_3 = ___0_data;
+		NullCheck(L_3);
+		uint8_t* L_4 = L_3->___keys;
+		int32_t L_5 = V_0;
+		EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 L_6 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4_m6EFD5738776BF31FA393C0F9B7DB8CE207F57846_inline((void*)L_4, L_5, L_6, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:674>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		uint8_t* L_8 = L_7->___values;
+		int32_t L_9 = V_0;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD L_10 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m0532D363E8E84635AAB2C9BC9F8EA85C5300A9A8_inline((void*)L_8, L_9, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:676>
+		int32_t L_11;
+		L_11 = EntityPrefabReference_GetHashCode_mD196C830580BB8D49D656347EC9DED820440C56A((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		NullCheck(L_12);
+		int32_t L_13 = L_12->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_11&L_13));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:678>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_14 = ___0_data;
+		NullCheck(L_14);
+		uint8_t* L_15 = L_14->___buckets;
+		V_2 = (int32_t*)L_15;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:681>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_16 = ___0_data;
+		NullCheck(L_16);
+		uint8_t* L_17 = L_16->___next;
+		V_4 = (int32_t*)L_17;
+	}
+
+IL_0046:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:684>
+		int32_t* L_18 = V_2;
+		int32_t L_19 = V_1;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_3 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:685>
+		int32_t* L_22 = V_4;
+		int32_t L_23 = V_0;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = V_3;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4))))) = L_25;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:687>
+		int32_t* L_26 = V_2;
+		int32_t L_27 = V_1;
+		intptr_t L_28 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_27,NULL));
+		int32_t L_29 = V_0;
+		int32_t L_30 = V_3;
+		int32_t L_31;
+		L_31 = il2cpp_intrinsic_interlocked_compare_exchange((int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_26, ((intptr_t)il2cpp_codegen_multiply(L_28, 4)))), L_29, L_30);
+		int32_t L_32 = V_3;
+		if ((!(((uint32_t)L_31) == ((uint32_t)L_32))))
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:688>
+		return;
+	}
+}
+// Method Definition Index: 114140
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryAdd_m59E405366572FB26F078A25D5FD6DA51056D222F (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 ___1_key, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD ___2_item, bool ___3_isMultiHashMap, AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A ___4_allocation, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit);
+	Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	int32_t V_2 = 0;
+	int32_t* V_3 = NULL;
+	int32_t V_4 = 0;
+	int32_t* V_5 = NULL;
+	int32_t V_6 = 0;
+	int32_t V_7 = 0;
+	int32_t V_8 = 0;
+	int32_t V_9 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:695>
+		bool L_0 = ___3_isMultiHashMap;
+		if (L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_1 = ___0_data;
+		EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 L_2 = ___1_key;
+		bool L_3;
+		L_3 = UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mE4028D32CD5F80E8F9AF07295F4BEA868934C9BE(L_1, L_2, (&V_0), (&V_1), NULL);
+		if (L_3)
+		{
+			goto IL_0162;
+		}
+	}
+
+IL_0013:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:701>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___allocatedIndexLength;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___keyCapacity;
+		if ((((int32_t)L_5) < ((int32_t)L_7)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		int32_t* L_9;
+		L_9 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_8, NULL);
+		int32_t L_10 = *(L_9);
+		if ((((int32_t)L_10) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:703>
+		CHECKED_LOCAL_INIT(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_StaticInit,(JobsUtility_t8687E9CE52DC18243F13A78574E6144EB982F1A8_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_11;
+		L_11 = JobsUtility_get_ThreadIndexCount_mACE01CF323EEA395955468DBF3138A5447879526(NULL);
+		V_6 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		V_7 = 1;
+		goto IL_0097;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:706>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_12 = ___0_data;
+		int32_t* L_13;
+		L_13 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_12, NULL);
+		int32_t L_14 = V_7;
+		intptr_t L_15 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_14, ((int32_t)16))),NULL));
+		int32_t L_16 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_13, ((intptr_t)il2cpp_codegen_multiply(L_15, 4)))));
+		if ((((int32_t)L_16) < ((int32_t)0)))
+		{
+			goto IL_0091;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:708>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		int32_t* L_18;
+		L_18 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_17, NULL);
+		int32_t L_19 = V_7;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_19, ((int32_t)16))),NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		V_2 = L_21;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:709>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_22 = ___0_data;
+		NullCheck(L_22);
+		uint8_t* L_23 = L_22->___next;
+		V_3 = (int32_t*)L_23;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:710>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_24 = ___0_data;
+		int32_t* L_25;
+		L_25 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_24, NULL);
+		int32_t L_26 = V_7;
+		intptr_t L_27 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_26, ((int32_t)16))),NULL));
+		int32_t* L_28 = V_3;
+		int32_t L_29 = V_2;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t L_31 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_25, ((intptr_t)il2cpp_codegen_multiply(L_27, 4))))) = L_31;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:711>
+		int32_t* L_32 = V_3;
+		int32_t L_33 = V_2;
+		intptr_t L_34 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_33,NULL));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_32, ((intptr_t)il2cpp_codegen_multiply(L_34, 4))))) = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:712>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_35 = ___0_data;
+		int32_t* L_36;
+		L_36 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_35, NULL);
+		int32_t L_37 = V_2;
+		*(L_36) = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:713>
+		goto IL_009d;
+	}
+
+IL_0091:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_38 = V_7;
+		V_7 = ((int32_t)il2cpp_codegen_add(L_38, 1));
+	}
+
+IL_0097:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:704>
+		int32_t L_39 = V_7;
+		int32_t L_40 = V_6;
+		if ((((int32_t)L_39) < ((int32_t)L_40)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_009d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:717>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_41 = ___0_data;
+		int32_t* L_42;
+		L_42 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_41, NULL);
+		int32_t L_43 = *(L_42);
+		if ((((int32_t)L_43) >= ((int32_t)0)))
+		{
+			goto IL_00d4;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:719>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_44 = ___0_data;
+		NullCheck(L_44);
+		int32_t L_45 = L_44->___keyCapacity;
+		if ((!(((uint32_t)L_45) == ((uint32_t)((int32_t)1073741823)))))
+		{
+			goto IL_00b6;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:721>
+		return (bool)0;
+	}
+
+IL_00b6:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:724>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		NullCheck(L_46);
+		int32_t L_47 = L_46->___keyCapacity;
+		int32_t L_48;
+		L_48 = UnsafeParallelHashMapData_GrowCapacity_m6E0EA2E9EE0A62622C294168DE5E971FDAB37FC6(L_47, NULL);
+		V_8 = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:725>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t L_50 = V_8;
+		int32_t L_51 = V_8;
+		int64_t L_52;
+		L_52 = UnsafeParallelHashMapData_GetBucketSize_m0BDD781341A8273DAE2364FC171828DFD42F7FEE(L_51, NULL);
+		AllocatorHandle_t12F4856645D7120D30EF364B136EF798E86F620A L_53 = ___4_allocation;
+		UnsafeParallelHashMapData_ReallocateHashMap_TisEntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_mFAE14DBE9C8260C43FFD9190B8C8A19E022CDDF3(L_49, L_50, L_52, L_53, NULL);
+	}
+
+IL_00d4:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:729>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_54 = ___0_data;
+		int32_t* L_55;
+		L_55 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_54, NULL);
+		int32_t L_56 = *(L_55);
+		V_2 = L_56;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:731>
+		int32_t L_57 = V_2;
+		if ((((int32_t)L_57) < ((int32_t)0)))
+		{
+			goto IL_00f5;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:733>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_58 = ___0_data;
+		int32_t* L_59;
+		L_59 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_58, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_60 = ___0_data;
+		NullCheck(L_60);
+		uint8_t* L_61 = L_60->___next;
+		int32_t L_62 = V_2;
+		intptr_t L_63 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_62,NULL));
+		int32_t L_64 = *(((int32_t*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_61, ((intptr_t)il2cpp_codegen_multiply(L_63, 4))))));
+		*(L_59) = L_64;
+		goto IL_0107;
+	}
+
+IL_00f5:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:737>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_65 = ___0_data;
+		NullCheck(L_65);
+		int32_t* L_66 = (int32_t*)(&L_65->___allocatedIndexLength);
+		int32_t* L_67 = L_66;
+		int32_t L_68 = *(L_67);
+		V_9 = L_68;
+		int32_t L_69 = V_9;
+		*(L_67) = ((int32_t)il2cpp_codegen_add(L_69, 1));
+		int32_t L_70 = V_9;
+		V_2 = L_70;
+	}
+
+IL_0107:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:743>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_71 = ___0_data;
+		NullCheck(L_71);
+		uint8_t* L_72 = L_71->___keys;
+		int32_t L_73 = V_2;
+		EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 L_74 = ___1_key;
+		UnsafeUtility_WriteArrayElement_TisEntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4_m6EFD5738776BF31FA393C0F9B7DB8CE207F57846_inline((void*)L_72, L_73, L_74, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:744>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_75 = ___0_data;
+		NullCheck(L_75);
+		uint8_t* L_76 = L_75->___values;
+		int32_t L_77 = V_2;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD L_78 = ___2_item;
+		UnsafeUtility_WriteArrayElement_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m0532D363E8E84635AAB2C9BC9F8EA85C5300A9A8_inline((void*)L_76, L_77, L_78, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:746>
+		int32_t L_79;
+		L_79 = EntityPrefabReference_GetHashCode_mD196C830580BB8D49D656347EC9DED820440C56A((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_80 = ___0_data;
+		NullCheck(L_80);
+		int32_t L_81 = L_80->___bucketCapacityMask;
+		V_4 = ((int32_t)(L_79&L_81));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:748>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_82 = ___0_data;
+		NullCheck(L_82);
+		uint8_t* L_83 = L_82->___buckets;
+		V_5 = (int32_t*)L_83;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:749>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_84 = ___0_data;
+		NullCheck(L_84);
+		uint8_t* L_85 = L_84->___next;
+		V_3 = (int32_t*)L_85;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:750>
+		int32_t* L_86 = V_3;
+		int32_t L_87 = V_2;
+		intptr_t L_88 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_87,NULL));
+		int32_t* L_89 = V_5;
+		int32_t L_90 = V_4;
+		intptr_t L_91 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_90,NULL));
+		int32_t L_92 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_89, ((intptr_t)il2cpp_codegen_multiply(L_91, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_86, ((intptr_t)il2cpp_codegen_multiply(L_88, 4))))) = L_92;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:751>
+		int32_t* L_93 = V_5;
+		int32_t L_94 = V_4;
+		intptr_t L_95 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_94,NULL));
+		int32_t L_96 = V_2;
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_93, ((intptr_t)il2cpp_codegen_multiply(L_95, 4))))) = L_96;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:753>
+		return (bool)1;
+	}
+
+IL_0162:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:756>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 114141
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UnsafeParallelHashMapBase_2_Remove_mDA82467176DB9B524ABFB98F93E204434978ABC1 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 ___1_key, bool ___2_isMultiHashMap, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	int32_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	int32_t V_5 = 0;
+	EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:761>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		int32_t L_1 = L_0->___keyCapacity;
+		if (L_1)
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:763>
+		return 0;
+	}
+
+IL_000a:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:766>
+		V_0 = 0;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:769>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___buckets;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:770>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		uint8_t* L_5 = L_4->___next;
+		V_2 = (int32_t*)L_5;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:771>
+		int32_t L_6;
+		L_6 = EntityPrefabReference_GetHashCode_mD196C830580BB8D49D656347EC9DED820440C56A((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___bucketCapacityMask;
+		V_3 = ((int32_t)(L_6&L_8));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:772>
+		V_4 = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:773>
+		int32_t* L_9 = V_1;
+		int32_t L_10 = V_3;
+		intptr_t L_11 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_10,NULL));
+		int32_t L_12 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_9, ((intptr_t)il2cpp_codegen_multiply(L_11, 4)))));
+		V_5 = L_12;
+		goto IL_00bb;
+	}
+
+IL_003d:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:777>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_13 = ___0_data;
+		NullCheck(L_13);
+		uint8_t* L_14 = L_13->___keys;
+		int32_t L_15 = V_5;
+		EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 L_16;
+		L_16 = UnsafeUtility_ReadArrayElement_TisEntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4_mCBCD3CEC5D4F510013E4BAE84DBD9BB217147262_inline((void*)L_14, L_15, NULL);
+		V_6 = L_16;
+		EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 L_17 = ___1_key;
+		bool L_18;
+		L_18 = EntityPrefabReference_Equals_m913D162FDE3E538E55A862CB1871A916EC8F4171((&V_6), L_17, NULL);
+		if (!L_18)
+		{
+			goto IL_00ad;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:779>
+		int32_t L_19 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:782>
+		int32_t L_20 = V_4;
+		if ((((int32_t)L_20) >= ((int32_t)0)))
+		{
+			goto IL_0076;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:784>
+		int32_t* L_21 = V_1;
+		int32_t L_22 = V_3;
+		intptr_t L_23 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_22,NULL));
+		int32_t* L_24 = V_2;
+		int32_t L_25 = V_5;
+		intptr_t L_26 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_25,NULL));
+		int32_t L_27 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_24, ((intptr_t)il2cpp_codegen_multiply(L_26, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_21, ((intptr_t)il2cpp_codegen_multiply(L_23, 4))))) = L_27;
+		goto IL_0086;
+	}
+
+IL_0076:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:788>
+		int32_t* L_28 = V_2;
+		int32_t L_29 = V_4;
+		intptr_t L_30 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_29,NULL));
+		int32_t* L_31 = V_2;
+		int32_t L_32 = V_5;
+		intptr_t L_33 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_32,NULL));
+		int32_t L_34 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_31, ((intptr_t)il2cpp_codegen_multiply(L_33, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_28, ((intptr_t)il2cpp_codegen_multiply(L_30, 4))))) = L_34;
+	}
+
+IL_0086:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:792>
+		int32_t* L_35 = V_2;
+		int32_t L_36 = V_5;
+		intptr_t L_37 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_36,NULL));
+		int32_t L_38 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_35, ((intptr_t)il2cpp_codegen_multiply(L_37, 4)))));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:793>
+		int32_t* L_39 = V_2;
+		int32_t L_40 = V_5;
+		intptr_t L_41 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_40,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_42 = ___0_data;
+		int32_t* L_43;
+		L_43 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_42, NULL);
+		int32_t L_44 = *(L_43);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_39, ((intptr_t)il2cpp_codegen_multiply(L_41, 4))))) = L_44;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:794>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_45 = ___0_data;
+		int32_t* L_46;
+		L_46 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_45, NULL);
+		int32_t L_47 = V_5;
+		*(L_46) = L_47;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:795>
+		V_5 = L_38;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:798>
+		bool L_48 = ___2_isMultiHashMap;
+		if (L_48)
+		{
+			goto IL_00bb;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:800>
+		goto IL_00cd;
+	}
+
+IL_00ad:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:805>
+		int32_t L_49 = V_5;
+		V_4 = L_49;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:806>
+		int32_t* L_50 = V_2;
+		int32_t L_51 = V_5;
+		intptr_t L_52 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_51,NULL));
+		int32_t L_53 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_50, ((intptr_t)il2cpp_codegen_multiply(L_52, 4)))));
+		V_5 = L_53;
+	}
+
+IL_00bb:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:775>
+		int32_t L_54 = V_5;
+		if ((((int32_t)L_54) < ((int32_t)0)))
+		{
+			goto IL_00cd;
+		}
+	}
+	{
+		int32_t L_55 = V_5;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_56 = ___0_data;
+		NullCheck(L_56);
+		int32_t L_57 = L_56->___keyCapacity;
+		if ((((int32_t)L_55) < ((int32_t)L_57)))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_00cd:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:810>
+		int32_t L_58 = V_0;
+		return L_58;
+	}
+}
+// Method Definition Index: 114142
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnsafeParallelHashMapBase_2_Remove_mBC60E1FA19DB05A62E1D3B71111ED1EA0BDC3DD5 (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682 ___1_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t* V_1 = NULL;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:816>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_0 = ___0_data;
+		NullCheck(L_0);
+		uint8_t* L_1 = L_0->___buckets;
+		V_0 = (int32_t*)L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:817>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		uint8_t* L_3 = L_2->___next;
+		V_1 = (int32_t*)L_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:818>
+		EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4* L_4 = (EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4*)(&(&___1_it)->___key);
+		int32_t L_5;
+		L_5 = EntityPrefabReference_GetHashCode_mD196C830580BB8D49D656347EC9DED820440C56A(L_4, NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___bucketCapacityMask;
+		V_2 = ((int32_t)(L_5&L_7));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:820>
+		int32_t* L_8 = V_0;
+		int32_t L_9 = V_2;
+		intptr_t L_10 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_9,NULL));
+		int32_t L_11 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_8, ((intptr_t)il2cpp_codegen_multiply(L_10, 4)))));
+		V_3 = L_11;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:822>
+		int32_t L_12 = V_3;
+		NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682 L_13 = ___1_it;
+		int32_t L_14 = L_13.___EntryIndex;
+		if ((!(((uint32_t)L_12) == ((uint32_t)L_14))))
+		{
+			goto IL_0051;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:824>
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_2;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t* L_18 = V_1;
+		int32_t L_19 = V_3;
+		intptr_t L_20 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_19,NULL));
+		int32_t L_21 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_18, ((intptr_t)il2cpp_codegen_multiply(L_20, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4))))) = L_21;
+		goto IL_007b;
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:830>
+		int32_t* L_22 = V_1;
+		int32_t L_23 = V_3;
+		intptr_t L_24 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_23,NULL));
+		int32_t L_25 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_22, ((intptr_t)il2cpp_codegen_multiply(L_24, 4)))));
+		V_3 = L_25;
+	}
+
+IL_0051:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:828>
+		int32_t L_26 = V_3;
+		if ((((int32_t)L_26) < ((int32_t)0)))
+		{
+			goto IL_0064;
+		}
+	}
+	{
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_3;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682 L_31 = ___1_it;
+		int32_t L_32 = L_31.___EntryIndex;
+		if ((!(((uint32_t)L_30) == ((uint32_t)L_32))))
+		{
+			goto IL_0049;
+		}
+	}
+
+IL_0064:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:833>
+		int32_t L_33 = V_3;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:838>
+		int32_t* L_34 = V_1;
+		int32_t L_35 = V_3;
+		intptr_t L_36 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_35,NULL));
+		int32_t* L_37 = V_1;
+		NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682 L_38 = ___1_it;
+		int32_t L_39 = L_38.___EntryIndex;
+		intptr_t L_40 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_39,NULL));
+		int32_t L_41 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_37, ((intptr_t)il2cpp_codegen_multiply(L_40, 4)))));
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_34, ((intptr_t)il2cpp_codegen_multiply(L_36, 4))))) = L_41;
+	}
+
+IL_007b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:842>
+		int32_t* L_42 = V_1;
+		NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682 L_43 = ___1_it;
+		int32_t L_44 = L_43.___EntryIndex;
+		intptr_t L_45 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_44,NULL));
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_46 = ___0_data;
+		int32_t* L_47;
+		L_47 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_46, NULL);
+		int32_t L_48 = *(L_47);
+		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_42, ((intptr_t)il2cpp_codegen_multiply(L_45, 4))))) = L_48;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:843>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_49 = ___0_data;
+		int32_t* L_50;
+		L_50 = UnsafeParallelHashMapData_get_firstFreeTLS_mEF25225AD7A726328EB342134F44F345163D2CD7((UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F*)L_49, NULL);
+		NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682 L_51 = ___1_it;
+		int32_t L_52 = L_51.___EntryIndex;
+		*(L_50) = L_52;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:844>
+		return;
+	}
+}
+// Method Definition Index: 114144
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetFirstValueAtomic_mE4028D32CD5F80E8F9AF07295F4BEA868934C9BE (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 ___1_key, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___2_item, NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682* ___3_it, const RuntimeMethod* method) 
+{
+	int32_t* V_0 = NULL;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:891>
+		NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682* L_0 = ___3_it;
+		EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 L_1 = ___1_key;
+		L_0->___key = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:893>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_2 = ___0_data;
+		NullCheck(L_2);
+		int32_t L_3 = L_2->___allocatedIndexLength;
+		if ((((int32_t)L_3) > ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:895>
+		NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682* L_4 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682* L_5 = ___3_it;
+		V_2 = (-1);
+		L_5->___NextEntryIndex = (-1);
+		int32_t L_6 = V_2;
+		L_4->___EntryIndex = L_6;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:896>
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* L_7 = ___2_item;
+		il2cpp_codegen_initobj(L_7, sizeof(Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:897>
+		return (bool)0;
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:901>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_8 = ___0_data;
+		NullCheck(L_8);
+		uint8_t* L_9 = L_8->___buckets;
+		V_0 = (int32_t*)L_9;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:902>
+		int32_t L_10;
+		L_10 = EntityPrefabReference_GetHashCode_mD196C830580BB8D49D656347EC9DED820440C56A((&___1_key), NULL);
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_11 = ___0_data;
+		NullCheck(L_11);
+		int32_t L_12 = L_11->___bucketCapacityMask;
+		V_1 = ((int32_t)(L_10&L_12));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:903>
+		NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682* L_13 = ___3_it;
+		NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682* L_14 = ___3_it;
+		int32_t* L_15 = V_0;
+		int32_t L_16 = V_1;
+		intptr_t L_17 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_16,NULL));
+		int32_t L_18 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_15, ((intptr_t)il2cpp_codegen_multiply(L_17, 4)))));
+		int32_t L_19 = L_18;
+		V_2 = L_19;
+		L_14->___NextEntryIndex = L_19;
+		int32_t L_20 = V_2;
+		L_13->___EntryIndex = L_20;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:904>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_21 = ___0_data;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* L_22 = ___2_item;
+		NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682* L_23 = ___3_it;
+		bool L_24;
+		L_24 = UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_mE4E34688100C37BACC901252548663E843A984AE(L_21, L_22, L_23, NULL);
+		return L_24;
+	}
+}
+// Method Definition Index: 114145
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_TryGetNextValueAtomic_mE4E34688100C37BACC901252548663E843A984AE (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___1_item, NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682* ___2_it, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t* V_1 = NULL;
+	EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:909>
+		NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682* L_0 = ___2_it;
+		int32_t L_1 = L_0->___NextEntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:910>
+		NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682* L_2 = ___2_it;
+		L_2->___NextEntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:911>
+		NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682* L_3 = ___2_it;
+		L_3->___EntryIndex = (-1);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:912>
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* L_4 = ___1_item;
+		il2cpp_codegen_initobj(L_4, sizeof(Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD));
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:913>
+		int32_t L_5 = V_0;
+		if ((((int32_t)L_5) < ((int32_t)0)))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		int32_t L_6 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_7 = ___0_data;
+		NullCheck(L_7);
+		int32_t L_8 = L_7->___keyCapacity;
+		if ((((int32_t)L_6) < ((int32_t)L_8)))
+		{
+			goto IL_002b;
+		}
+	}
+
+IL_0029:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:915>
+		return (bool)0;
+	}
+
+IL_002b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:918>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_9 = ___0_data;
+		NullCheck(L_9);
+		uint8_t* L_10 = L_9->___next;
+		V_1 = (int32_t*)L_10;
+		goto IL_004b;
+	}
+
+IL_0034:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:921>
+		int32_t* L_11 = V_1;
+		int32_t L_12 = V_0;
+		intptr_t L_13 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_12,NULL));
+		int32_t L_14 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_11, ((intptr_t)il2cpp_codegen_multiply(L_13, 4)))));
+		V_0 = L_14;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:922>
+		int32_t L_15 = V_0;
+		if ((((int32_t)L_15) < ((int32_t)0)))
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		int32_t L_16 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_17 = ___0_data;
+		NullCheck(L_17);
+		int32_t L_18 = L_17->___keyCapacity;
+		if ((((int32_t)L_16) < ((int32_t)L_18)))
+		{
+			goto IL_004b;
+		}
+	}
+
+IL_0049:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:924>
+		return (bool)0;
+	}
+
+IL_004b:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:919>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_19 = ___0_data;
+		NullCheck(L_19);
+		uint8_t* L_20 = L_19->___keys;
+		int32_t L_21 = V_0;
+		EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 L_22;
+		L_22 = UnsafeUtility_ReadArrayElement_TisEntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4_mCBCD3CEC5D4F510013E4BAE84DBD9BB217147262_inline((void*)L_20, L_21, NULL);
+		V_2 = L_22;
+		NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682* L_23 = ___2_it;
+		EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 L_24 = L_23->___key;
+		bool L_25;
+		L_25 = EntityPrefabReference_Equals_m913D162FDE3E538E55A862CB1871A916EC8F4171((&V_2), L_24, NULL);
+		if (!L_25)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:928>
+		NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682* L_26 = ___2_it;
+		int32_t* L_27 = V_1;
+		int32_t L_28 = V_0;
+		intptr_t L_29 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_28,NULL));
+		int32_t L_30 = *(((int32_t*)il2cpp_codegen_add((intptr_t)L_27, ((intptr_t)il2cpp_codegen_multiply(L_29, 4)))));
+		L_26->___NextEntryIndex = L_30;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:929>
+		NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682* L_31 = ___2_it;
+		int32_t L_32 = V_0;
+		L_31->___EntryIndex = L_32;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:932>
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* L_33 = ___1_item;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_34 = ___0_data;
+		NullCheck(L_34);
+		uint8_t* L_35 = L_34->___values;
+		int32_t L_36 = V_0;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD L_37;
+		L_37 = UnsafeUtility_ReadArrayElement_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m7B07E04AB0E256CD22CC1380134DC4E3903713C4_inline((void*)L_35, L_36, NULL);
+		*(Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD*)L_33 = L_37;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:934>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 114146
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnsafeParallelHashMapBase_2_SetValue_m0281C8938472B4F72125079E42FA415D386712CD (UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* ___0_data, NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682* ___1_it, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* ___2_item, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:939>
+		NativeParallelMultiHashMapIterator_1_tF2878D6CADF4AD9D602DA2B954CD3F03AFA29682* L_0 = ___1_it;
+		int32_t L_1 = L_0->___EntryIndex;
+		V_0 = L_1;
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:940>
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) < ((int32_t)0)))
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_4 = ___0_data;
+		NullCheck(L_4);
+		int32_t L_5 = L_4->___keyCapacity;
+		if ((((int32_t)L_3) < ((int32_t)L_5)))
+		{
+			goto IL_0016;
+		}
+	}
+
+IL_0014:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:942>
+		return (bool)0;
+	}
+
+IL_0016:
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:945>
+		UnsafeParallelHashMapData_tF077BD79D41E4246B78334F6F207A1EC6915D00F* L_6 = ___0_data;
+		NullCheck(L_6);
+		uint8_t* L_7 = L_6->___values;
+		int32_t L_8 = V_0;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD* L_9 = ___2_item;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD L_10 = (*(Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD*)L_9);
+		UnsafeUtility_WriteArrayElement_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m0532D363E8E84635AAB2C9BC9F8EA85C5300A9A8_inline((void*)L_7, L_8, L_10, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Collections/UnsafeParallelHashMap.cs:946>
+		return (bool)1;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Method Definition Index: 114322
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m95D1D41C72FE0F56703D1A2684998EFA344DA52F_inline (void* ___0_destination, int32_t ___1_index, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:60>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_2 = ___2_value;
+		UnsafeUtilityInternal_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m9C0FADCA718C9341E229CEE17C8FE4855AC72880_inline(L_0, L_1, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:61>
+		return;
+	}
+}
+// Method Definition Index: 114322
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisInstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B_m0424420FEBF3D36186DDF3DBAC96A0E9C9A47479_inline (void* ___0_destination, int32_t ___1_index, InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:60>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B L_2 = ___2_value;
+		UnsafeUtilityInternal_WriteArrayElement_TisInstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B_m39E616761CBEF0A17EEAB0E1991D403D973B807F_inline(L_0, L_1, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:61>
+		return;
+	}
+}
+// Method Definition Index: 114320
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m0A7C9371090E28182262A63816AB3145D8E6C427_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:39>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_2;
+		L_2 = UnsafeUtilityInternal_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_mDC8A7125EE74C940B9F940440D412BA4B3A42575_inline(L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 114320
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B UnsafeUtility_ReadArrayElement_TisInstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B_m736A750F62D9A13A3FFF65BC1596C698C032BA62_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:39>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B L_2;
+		L_2 = UnsafeUtilityInternal_ReadArrayElement_TisInstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B_m6FD81C4AA7D25C02FAA41E4FDDA346959381646F_inline(L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 114322
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m5835CBF6969B1FAF4DBB11DB39F73EFD9A9E7F76_inline (void* ___0_destination, int32_t ___1_index, int32_t ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:60>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		int32_t L_2 = ___2_value;
+		UnsafeUtilityInternal_WriteArrayElement_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m6CE8AF6F42FA98657985C680DB85747DAC856E2F_inline(L_0, L_1, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:61>
+		return;
+	}
+}
+// Method Definition Index: 114320
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_ReadArrayElement_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m1F4F087E5CA558F8696DD081979FB6367B1F6BED_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:39>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		int32_t L_2;
+		L_2 = UnsafeUtilityInternal_ReadArrayElement_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m0B7B877C8F00DCC1C95D7124B3B0D83C6D492345_inline(L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 114322
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisMeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254_m3EF22E77FD89D3F173F2765EB48D7B5444253A4A_inline (void* ___0_destination, int32_t ___1_index, MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:60>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 L_2 = ___2_value;
+		UnsafeUtilityInternal_WriteArrayElement_TisMeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254_m6CD1CF498DA3ED862B05EC97BA62DCA6066D8FB4_inline(L_0, L_1, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:61>
+		return;
+	}
+}
+// Method Definition Index: 114320
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 UnsafeUtility_ReadArrayElement_TisMeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254_mD47E81510996E6745448C158008FE1D951F7CEF7_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:39>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 L_2;
+		L_2 = UnsafeUtilityInternal_ReadArrayElement_TisMeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254_m11FC059EDD11872BC9AA0E4A69DE23575103FCB9_inline(L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 114322
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisPrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751_m92D593ED6C307F992AB2FED4973AEB35789845FD_inline (void* ___0_destination, int32_t ___1_index, PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:60>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 L_2 = ___2_value;
+		UnsafeUtilityInternal_WriteArrayElement_TisPrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751_mFC711A83685FDB75D9C59F33D580E9F5F39DFF59_inline(L_0, L_1, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:61>
+		return;
+	}
+}
+// Method Definition Index: 114320
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 UnsafeUtility_ReadArrayElement_TisPrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751_m51ED51F90EF4FB8D5BE3E6F2B6D4478CCE1D36D1_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:39>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 L_2;
+		L_2 = UnsafeUtilityInternal_ReadArrayElement_TisPrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751_mEE2B4EACD7B538B6836957EB8FB29AA8205E04B8_inline(L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 114322
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA_m67E7903A5470129D12EDDBFC1C6CC725D0FAEE88_inline (void* ___0_destination, int32_t ___1_index, ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:60>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA L_2 = ___2_value;
+		UnsafeUtilityInternal_WriteArrayElement_TisActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA_mD1DFB1F7481E005E9363863E9C25A2F2EB84D013_inline(L_0, L_1, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:61>
+		return;
+	}
+}
+// Method Definition Index: 114320
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA UnsafeUtility_ReadArrayElement_TisActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA_m1F39CE5B7AB9CE0D0250E062468D7316660223D9_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:39>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA L_2;
+		L_2 = UnsafeUtilityInternal_ReadArrayElement_TisActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA_mD6791F6F0596B4C7CBA1446852760624BCF770ED_inline(L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 114322
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisGetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE_mDB78804EA3D927D67A30E26C69B1C76E457B3543_inline (void* ___0_destination, int32_t ___1_index, GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:60>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE L_2 = ___2_value;
+		UnsafeUtilityInternal_WriteArrayElement_TisGetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE_m4D87F599032A99D776E64572FA8BE88ACBA8B3EA_inline(L_0, L_1, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:61>
+		return;
+	}
+}
+// Method Definition Index: 114320
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE UnsafeUtility_ReadArrayElement_TisGetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE_mEEA15398541E5337C75C6BABB0D8F991BFE564C6_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:39>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE L_2;
+		L_2 = UnsafeUtilityInternal_ReadArrayElement_TisGetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE_m27D4164F56F112C99A59A9E6678DF3C6634656D0_inline(L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 114322
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisGetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E_mF26DCA4D767F8B496D025E1FF0F9ECC15EE1C608_inline (void* ___0_destination, int32_t ___1_index, GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:60>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E L_2 = ___2_value;
+		UnsafeUtilityInternal_WriteArrayElement_TisGetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E_m5207D9208548D129B6A7EF170062C06D893A6213_inline(L_0, L_1, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:61>
+		return;
+	}
+}
+// Method Definition Index: 114320
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E UnsafeUtility_ReadArrayElement_TisGetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E_m60B247B6E09D2E8045923AB015E1194CFF00A143_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:39>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E L_2;
+		L_2 = UnsafeUtilityInternal_ReadArrayElement_TisGetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E_mE2496FF893D43778F1DD1F489DAC3DD15197CEE3_inline(L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 114322
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisGetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B_m41F2EC05E767EF76E815A7258401D937CD9C9DC4_inline (void* ___0_destination, int32_t ___1_index, GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:60>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B L_2 = ___2_value;
+		UnsafeUtilityInternal_WriteArrayElement_TisGetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B_mA4BAB8EEBCC46B84C6BD4898CE4D354EAEA11734_inline(L_0, L_1, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:61>
+		return;
+	}
+}
+// Method Definition Index: 114320
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B UnsafeUtility_ReadArrayElement_TisGetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B_m15EED61EF7AE04EA598AB026689568BE7A711392_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:39>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B L_2;
+		L_2 = UnsafeUtilityInternal_ReadArrayElement_TisGetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B_mC61CB7B16CDB61E73EFAA4A1680C7198419F716B_inline(L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 114322
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisGetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452_m1BEE1938CDD4B12927F0D656DF2F3180EB95B000_inline (void* ___0_destination, int32_t ___1_index, GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:60>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 L_2 = ___2_value;
+		UnsafeUtilityInternal_WriteArrayElement_TisGetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452_mBCD378AAC66CEF94C092DE6335261D6D52924859_inline(L_0, L_1, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:61>
+		return;
+	}
+}
+// Method Definition Index: 114320
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 UnsafeUtility_ReadArrayElement_TisGetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452_m1D900B7163D63C0F5682057D9C549DF15AE23A4E_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:39>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 L_2;
+		L_2 = UnsafeUtilityInternal_ReadArrayElement_TisGetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452_m5515AE230D6F725D7D5FDF08466CBBB5BE6E197C_inline(L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 114322
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34_m8D438B85B0802D13AAEA2AB811178EF1DFC77F13_inline (void* ___0_destination, int32_t ___1_index, ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:60>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 L_2 = ___2_value;
+		UnsafeUtilityInternal_WriteArrayElement_TisObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34_m39E7988CDA12B5B5269DAFE282F24E40FC129F6A_inline(L_0, L_1, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:61>
+		return;
+	}
+}
+// Method Definition Index: 114320
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 UnsafeUtility_ReadArrayElement_TisObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34_mE58B4F1760FFD6336280C8CE25D4F53232E04A94_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:39>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 L_2;
+		L_2 = UnsafeUtilityInternal_ReadArrayElement_TisObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34_m8DAF819F2145E1E76D864582010086D81EEC98CF_inline(L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 114322
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C_m0B6FE71EB48D1069FC7ACCBEA9E882B89DECC965_inline (void* ___0_destination, int32_t ___1_index, ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:60>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C L_2 = ___2_value;
+		UnsafeUtilityInternal_WriteArrayElement_TisObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C_m67C6EA2C3F548CA1C21D5F70F1F50489CE50ADAB_inline(L_0, L_1, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:61>
+		return;
+	}
+}
+// Method Definition Index: 114320
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C UnsafeUtility_ReadArrayElement_TisObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C_m499111B078F92E75BC325FD846CD695ABCBFF9C4_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:39>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C L_2;
+		L_2 = UnsafeUtilityInternal_ReadArrayElement_TisObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C_m4E02D419415CE98DFDC4A720C870AEAFDDD83BCE_inline(L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 114322
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA_m71E93A15A8E5C3B5019AF3CBD807936928ED5F51_inline (void* ___0_destination, int32_t ___1_index, ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:60>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA L_2 = ___2_value;
+		UnsafeUtilityInternal_WriteArrayElement_TisObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA_m429E6DF2D53B1EB0C0D57DDB70117885E3E8046A_inline(L_0, L_1, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:61>
+		return;
+	}
+}
+// Method Definition Index: 114320
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA UnsafeUtility_ReadArrayElement_TisObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA_mB2D793E7A4693215F989F93D5DD9E4077E2406AF_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:39>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA L_2;
+		L_2 = UnsafeUtilityInternal_ReadArrayElement_TisObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA_m416DCD104B9B32951A673AAA3FF8B82CA63C3470_inline(L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 114322
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisUnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750_mD368F0121242E308CA4DE066DC4A24031D96D837_inline (void* ___0_destination, int32_t ___1_index, UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:60>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 L_2 = ___2_value;
+		UnsafeUtilityInternal_WriteArrayElement_TisUnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750_m65C4B6E992246FAE83AA242138AF39C72B71BF01_inline(L_0, L_1, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:61>
+		return;
+	}
+}
+// Method Definition Index: 114320
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 UnsafeUtility_ReadArrayElement_TisUnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750_m78D393244AE9DB6087289F62A03CC8D511DD59AD_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:39>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 L_2;
+		L_2 = UnsafeUtilityInternal_ReadArrayElement_TisUnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750_m25474EB27C8162D7A4BDF444168565682AC81612_inline(L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 114322
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisEntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4_m6EFD5738776BF31FA393C0F9B7DB8CE207F57846_inline (void* ___0_destination, int32_t ___1_index, EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:60>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 L_2 = ___2_value;
+		UnsafeUtilityInternal_WriteArrayElement_TisEntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4_m792D2784DC891A282722E3405ED387EEA8B227D5_inline(L_0, L_1, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:61>
+		return;
+	}
+}
+// Method Definition Index: 114322
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m0532D363E8E84635AAB2C9BC9F8EA85C5300A9A8_inline (void* ___0_destination, int32_t ___1_index, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:60>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD L_2 = ___2_value;
+		UnsafeUtilityInternal_WriteArrayElement_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m2D545E1155304165CCC73D90146F2E70D2F89D03_inline(L_0, L_1, L_2, NULL);
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:61>
+		return;
+	}
+}
+// Method Definition Index: 114320
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 UnsafeUtility_ReadArrayElement_TisEntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4_mCBCD3CEC5D4F510013E4BAE84DBD9BB217147262_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:39>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 L_2;
+		L_2 = UnsafeUtilityInternal_ReadArrayElement_TisEntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4_m122C7301F755CB4AE01264E2A3532B97D2AF917A_inline(L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 114320
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD UnsafeUtility_ReadArrayElement_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m7B07E04AB0E256CD22CC1380134DC4E3903713C4_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/ManagedKernel/Managed/Unsafe/UnsafeUtilityPatchedForwarder.cs:39>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD L_2;
+		L_2 = UnsafeUtilityInternal_ReadArrayElement_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_mE46994FF55B447A52047A4449E2B91E0FCE22D36_inline(L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 134531
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m9C0FADCA718C9341E229CEE17C8FE4855AC72880_inline (void* ___0_destination, int32_t ___1_index, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:66>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_6 = ___2_value;
+		*(EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)) = L_6;
+		return;
+	}
+}
+// Method Definition Index: 134531
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisInstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B_m39E616761CBEF0A17EEAB0E1991D403D973B807F_inline (void* ___0_destination, int32_t ___1_index, InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:66>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B L_6 = ___2_value;
+		*(InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)) = L_6;
+		return;
+	}
+}
+// Method Definition Index: 134529
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 UnsafeUtilityInternal_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_mDC8A7125EE74C940B9F940440D412BA4B3A42575_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:52>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_6 = (*(EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)));
+		return L_6;
+	}
+}
+// Method Definition Index: 134529
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B UnsafeUtilityInternal_ReadArrayElement_TisInstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B_m6FD81C4AA7D25C02FAA41E4FDDA346959381646F_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:52>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B L_6 = (*(InstanceHandle_tE8D892B001AFFDB8FA53EB19F2B356436AC36C3B*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)));
+		return L_6;
+	}
+}
+// Method Definition Index: 134531
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m6CE8AF6F42FA98657985C680DB85747DAC856E2F_inline (void* ___0_destination, int32_t ___1_index, int32_t ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:66>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(int32_t);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		int32_t L_6 = ___2_value;
+		*(int32_t*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)) = L_6;
+		return;
+	}
+}
+// Method Definition Index: 134529
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtilityInternal_ReadArrayElement_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m0B7B877C8F00DCC1C95D7124B3B0D83C6D492345_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:52>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(int32_t);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		int32_t L_6 = (*(int32_t*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)));
+		return L_6;
+	}
+}
+// Method Definition Index: 134531
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisMeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254_m6CD1CF498DA3ED862B05EC97BA62DCA6066D8FB4_inline (void* ___0_destination, int32_t ___1_index, MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:66>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 L_6 = ___2_value;
+		*(MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)) = L_6;
+		return;
+	}
+}
+// Method Definition Index: 134529
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 UnsafeUtilityInternal_ReadArrayElement_TisMeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254_m11FC059EDD11872BC9AA0E4A69DE23575103FCB9_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:52>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254 L_6 = (*(MeshInfo_tCFDEE32B5DCE649CF99B2376DAAC45BBB9C34254*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)));
+		return L_6;
+	}
+}
+// Method Definition Index: 134531
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisPrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751_mFC711A83685FDB75D9C59F33D580E9F5F39DFF59_inline (void* ___0_destination, int32_t ___1_index, PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:66>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 L_6 = ___2_value;
+		*(PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)) = L_6;
+		return;
+	}
+}
+// Method Definition Index: 134529
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 UnsafeUtilityInternal_ReadArrayElement_TisPrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751_mEE2B4EACD7B538B6836957EB8FB29AA8205E04B8_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:52>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751 L_6 = (*(PrefabState_tE65B9DFE4119E82D14D57789235BAB749C428751*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)));
+		return L_6;
+	}
+}
+// Method Definition Index: 134531
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA_mD1DFB1F7481E005E9363863E9C25A2F2EB84D013_inline (void* ___0_destination, int32_t ___1_index, ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:66>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA L_6 = ___2_value;
+		*(ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)) = L_6;
+		return;
+	}
+}
+// Method Definition Index: 134529
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA UnsafeUtilityInternal_ReadArrayElement_TisActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA_mD6791F6F0596B4C7CBA1446852760624BCF770ED_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:52>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA L_6 = (*(ActiveDependency_tC1F9FBBCE44F2B897933C00A33183602D43BF6FA*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)));
+		return L_6;
+	}
+}
+// Method Definition Index: 134531
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisGetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE_m4D87F599032A99D776E64572FA8BE88ACBA8B3EA_inline (void* ___0_destination, int32_t ___1_index, GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:66>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE L_6 = ___2_value;
+		*(GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)) = L_6;
+		return;
+	}
+}
+// Method Definition Index: 134529
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE UnsafeUtilityInternal_ReadArrayElement_TisGetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE_m27D4164F56F112C99A59A9E6678DF3C6634656D0_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:52>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE L_6 = (*(GetComponentDependency_t3F54BF9E046922C57AAFB157719C6DD50C12A3CE*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)));
+		return L_6;
+	}
+}
+// Method Definition Index: 134531
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisGetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E_m5207D9208548D129B6A7EF170062C06D893A6213_inline (void* ___0_destination, int32_t ___1_index, GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:66>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E L_6 = ___2_value;
+		*(GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)) = L_6;
+		return;
+	}
+}
+// Method Definition Index: 134529
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E UnsafeUtilityInternal_ReadArrayElement_TisGetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E_mE2496FF893D43778F1DD1F489DAC3DD15197CEE3_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:52>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E L_6 = (*(GetComponentsDependency_t1F8EAEB73EA922D18FAD295F0A9946775CF2E01E*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)));
+		return L_6;
+	}
+}
+// Method Definition Index: 134531
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisGetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B_mA4BAB8EEBCC46B84C6BD4898CE4D354EAEA11734_inline (void* ___0_destination, int32_t ___1_index, GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:66>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B L_6 = ___2_value;
+		*(GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)) = L_6;
+		return;
+	}
+}
+// Method Definition Index: 134529
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B UnsafeUtilityInternal_ReadArrayElement_TisGetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B_mC61CB7B16CDB61E73EFAA4A1680C7198419F716B_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:52>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B L_6 = (*(GetHierarchyDependency_t69464853DF7BA91ADAE660BFFA7E11C7E197EB8B*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)));
+		return L_6;
+	}
+}
+// Method Definition Index: 134531
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisGetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452_mBCD378AAC66CEF94C092DE6335261D6D52924859_inline (void* ___0_destination, int32_t ___1_index, GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:66>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 L_6 = ___2_value;
+		*(GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)) = L_6;
+		return;
+	}
+}
+// Method Definition Index: 134529
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 UnsafeUtilityInternal_ReadArrayElement_TisGetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452_m5515AE230D6F725D7D5FDF08466CBBB5BE6E197C_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:52>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452 L_6 = (*(GetHierarchySingleDependency_t91AFD8F80072EE0AF9CB1E03880D6666BE500452*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)));
+		return L_6;
+	}
+}
+// Method Definition Index: 134531
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34_m39E7988CDA12B5B5269DAFE282F24E40FC129F6A_inline (void* ___0_destination, int32_t ___1_index, ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:66>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 L_6 = ___2_value;
+		*(ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)) = L_6;
+		return;
+	}
+}
+// Method Definition Index: 134529
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 UnsafeUtilityInternal_ReadArrayElement_TisObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34_m8DAF819F2145E1E76D864582010086D81EEC98CF_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:52>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34 L_6 = (*(ObjectExistDependency_t0342AECE7F49F22501C91A124F9E30A82E1C0A34*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)));
+		return L_6;
+	}
+}
+// Method Definition Index: 134531
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C_m67C6EA2C3F548CA1C21D5F70F1F50489CE50ADAB_inline (void* ___0_destination, int32_t ___1_index, ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:66>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C L_6 = ___2_value;
+		*(ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)) = L_6;
+		return;
+	}
+}
+// Method Definition Index: 134529
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C UnsafeUtilityInternal_ReadArrayElement_TisObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C_m4E02D419415CE98DFDC4A720C870AEAFDDD83BCE_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:52>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C L_6 = (*(ObjectPropertyDependency_t48398FAF5893225449E1BB1A2BC533F303DD342C*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)));
+		return L_6;
+	}
+}
+// Method Definition Index: 134531
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA_m429E6DF2D53B1EB0C0D57DDB70117885E3E8046A_inline (void* ___0_destination, int32_t ___1_index, ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:66>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA L_6 = ___2_value;
+		*(ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)) = L_6;
+		return;
+	}
+}
+// Method Definition Index: 134529
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA UnsafeUtilityInternal_ReadArrayElement_TisObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA_m416DCD104B9B32951A673AAA3FF8B82CA63C3470_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:52>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA L_6 = (*(ObjectStaticDependency_t5293BD8C2BFBFE86258EB509EDF9512034ADD3EA*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)));
+		return L_6;
+	}
+}
+// Method Definition Index: 134531
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisUnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750_m65C4B6E992246FAE83AA242138AF39C72B71BF01_inline (void* ___0_destination, int32_t ___1_index, UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:66>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 L_6 = ___2_value;
+		*(UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)) = L_6;
+		return;
+	}
+}
+// Method Definition Index: 134529
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 UnsafeUtilityInternal_ReadArrayElement_TisUnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750_m25474EB27C8162D7A4BDF444168565682AC81612_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:52>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750 L_6 = (*(UnsafePerCameraInstanceData_tFE00A87578E2CC5C4A5CD6F93975B35DE6D78750*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)));
+		return L_6;
+	}
+}
+// Method Definition Index: 134531
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisEntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4_m792D2784DC891A282722E3405ED387EEA8B227D5_inline (void* ___0_destination, int32_t ___1_index, EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:66>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 L_6 = ___2_value;
+		*(EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)) = L_6;
+		return;
+	}
+}
+// Method Definition Index: 134531
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtilityInternal_WriteArrayElement_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_m2D545E1155304165CCC73D90146F2E70D2F89D03_inline (void* ___0_destination, int32_t ___1_index, Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD ___2_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:66>
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD L_6 = ___2_value;
+		*(Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)) = L_6;
+		return;
+	}
+}
+// Method Definition Index: 134529
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 UnsafeUtilityInternal_ReadArrayElement_TisEntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4_m122C7301F755CB4AE01264E2A3532B97D2AF917A_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:52>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4 L_6 = (*(EntityPrefabReference_tB1CCEB52D81E222455C57723C8942155529D87F4*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)));
+		return L_6;
+	}
+}
+// Method Definition Index: 134529
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD UnsafeUtilityInternal_ReadArrayElement_TisEntity_t56176FC78C475061A82383D9E0CEE352C6C52ABD_mE46994FF55B447A52047A4449E2B91E0FCE22D36_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/Users/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:52>
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
+		uint32_t L_3 = sizeof(Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD);
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,uint32_t,int32_t,false,false>(L_3,NULL));
+		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int64_t,int64_t,false,false>(((int64_t)il2cpp_codegen_multiply(L_2, L_4)),NULL));
+		Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD L_6 = (*(Entity_t56176FC78C475061A82383D9E0CEE352C6C52ABD*)((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)));
+		return L_6;
+	}
+}

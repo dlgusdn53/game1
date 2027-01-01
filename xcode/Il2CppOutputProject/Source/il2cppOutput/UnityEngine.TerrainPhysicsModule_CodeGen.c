@@ -1,0 +1,41 @@
+﻿#include "pch-c.h"
+
+
+#include "codegen/il2cpp-codegen-metadata.h"
+
+
+
+
+
+extern void EmbeddedAttribute__ctor_m0EEF84936FC4A2F39F0DB41D607DB8C52E217720 (void);
+extern void RefSafetyRulesAttribute__ctor_m80C39D73F251C8BD5F31B40E0B3FEE70CC4EE92F (void);
+extern void __UnityModuleInitialization_Initialize_m40608B5864434D661D75740C351624AC3023E78E (void);
+extern void UnityEngine__TerrainPhysicsModule__SFR_F6dXV_m43177B9582A6E0310461DAF4042EAA806152D5FA (void);
+extern void UnityEngine__TerrainPhysicsModule__SFR_F6wOL_mDD2F2ECD4B31DA8681A717022EDD9600EEA96B9C (void);
+extern void UnityEngine__TerrainPhysicsModule__SFR_Register_mFA93BB009AC455B70D316DCED05D4F7B5757279A (void);
+extern void UnityEngine__TerrainPhysicsModule__SFR_RegisterLifecycleMethod_m1D6006BB98F110005330BFEA30F076FA00E49779 (void);
+static Il2CppMethodPointer s_methodPointers[7] = 
+{
+	EmbeddedAttribute__ctor_m0EEF84936FC4A2F39F0DB41D607DB8C52E217720,
+	RefSafetyRulesAttribute__ctor_m80C39D73F251C8BD5F31B40E0B3FEE70CC4EE92F,
+	__UnityModuleInitialization_Initialize_m40608B5864434D661D75740C351624AC3023E78E,
+	UnityEngine__TerrainPhysicsModule__SFR_F6dXV_m43177B9582A6E0310461DAF4042EAA806152D5FA,
+	UnityEngine__TerrainPhysicsModule__SFR_F6wOL_mDD2F2ECD4B31DA8681A717022EDD9600EEA96B9C,
+	UnityEngine__TerrainPhysicsModule__SFR_Register_mFA93BB009AC455B70D316DCED05D4F7B5757279A,
+	UnityEngine__TerrainPhysicsModule__SFR_RegisterLifecycleMethod_m1D6006BB98F110005330BFEA30F076FA00E49779,
+};
+IL2CPP_EXTERN_C const Il2CppCodeGenModule g_UnityEngine_TerrainPhysicsModule_CodeGenModule;
+const Il2CppCodeGenModule g_UnityEngine_TerrainPhysicsModule_CodeGenModule = 
+{
+	"UnityEngine.TerrainPhysicsModule.dll",
+	7,
+	s_methodPointers,
+	0,
+	NULL,
+	0,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+};

@@ -1,0 +1,98 @@
+# 고래섬 iOS 빌드 (Codemagic)
+# - 유니티(Windows)에서 만든 Xcode 프로젝트(xcode/ 폴더)를 Mac에서 빌드해서 TestFlight에 올려요.
+# - main 브랜치에 올리면(push) 저절로 시작해요. Codemagic 화면에서 직접 눌러도 돼요.
+workflows:
+  ios-testflight:
+    name: 고래섬 iOS → TestFlight
+    max_build_duration: 120
+    instance_type: mac_mini_m2
+    integrations:
+      app_store_connect: WhaleIsland ASC   # Codemagic 팀 설정 > Integrations 에 등록한 API 키 이름과 똑같이
+    environment:
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.hyunmong.whaleisland
+      xcode: latest                        # 애플이 요구하는 Xcode 26 이상
+      cocoapods: default
+    triggering:
+      events:
+        - push
+      branch_patterns:
+        - pattern: main
+          include: true
+    scripts:
+      - name: 큰 파일(Git LFS) 받기
+        script: |
+          git lfs install
+          git lfs pull
+      - name: 실행 권한 되살리기 (Windows에서 올리면 빠져요)
+        script: |
+          chmod +x xcode/*.sh xcode/usymtool xcode/usymtoolarm64 2>/dev/null || true
+          find xcode/Il2CppOutputProject/IL2CPP/build -type f \( -perm -u+r \) -exec chmod +x {} + 2>/dev/null || true
+          find xcode -name "*.sh" -exec chmod +x {} + 2>/dev/null || true
+          ls -l xcode/*.sh xcode/usymtool* || true
+      - name: 프로젝트 확인
+        script: |
+          if [ ! -d xcode/Unity-iPhone.xcodeproj ]; then
+            echo "xcode/Unity-iPhone.xcodeproj 가 없어요. 유니티 메뉴 WhaleIsland > iOS 빌드 (Codemagic) 로 먼저 만들어 올려 주세요"
+            exit 1
+          fi
+      - name: CocoaPods (광고 SDK · LevelPlay)
+        script: |
+          # Windows 유니티는 Podfile 을 못 만들거나 광고 SDK 를 빼고 만들어요 → 광고 SDK 가 없으면 여기서 새로 써요
+          # (버전 = Assets/LevelPlay/Editor/*Dependencies.xml 에 적힌 것)
+          cd xcode
+          if ! grep -q IronSourceSDK Podfile 2>/dev/null; then
+          cat > Podfile <<'EOF'
+          source 'https://cdn.cocoapods.org/'
+          platform :ios, '16.0'
+          use_frameworks! :linkage => :static
+          target 'UnityFramework' do
+            pod 'IronSourceSDK', '9.8.0.0'
+            pod 'IronSourceUnityAdsAdapter', '5.14.0.0'
+          end
+          target 'Unity-iPhone' do
+          end
+          post_install do |installer|
+            installer.pods_project.targets.each do |t|
+              t.build_configurations.each do |c|
+                c.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '16.0'
+                c.build_settings['ENABLE_USER_SCRIPT_SANDBOXING'] = 'NO'
+                c.build_settings['CODE_SIGNING_ALLOWED'] = 'NO'
+              end
+            end
+          end
+          EOF
+          fi
+          cat Podfile
+          pod install --repo-update
+      - name: 서명 프로파일 적용
+        script: xcode-project use-profiles
+      - name: 빌드 번호 (Codemagic 빌드마다 1씩 올라가요)
+        script: |
+          for p in xcode/Info.plist xcode/UnityFramework/Info.plist; do
+            [ -f "$p" ] && /usr/libexec/PlistBuddy -c "Set :CFBundleVersion $BUILD_NUMBER" "$p" || true
+          done
+      - name: IPA 만들기
+        script: |
+          # Xcode 15 이상 + CocoaPods: 스크립트 샌드박스를 꺼야 Pods 복사 단계가 막히지 않아요
+          XC='ENABLE_USER_SCRIPT_SANDBOXING=NO'
+          set +e
+          if [ -d xcode/Unity-iPhone.xcworkspace ]; then
+            xcode-project build-ipa --workspace xcode/Unity-iPhone.xcworkspace --scheme Unity-iPhone --archive-xcargs "$XC"
+          else
+            xcode-project build-ipa --project xcode/Unity-iPhone.xcodeproj --scheme Unity-iPhone --archive-xcargs "$XC"
+          fi
+          rc=$?
+          if [ $rc -ne 0 ]; then
+            echo "===== 실패 원인 (error 줄) ====="
+            grep -h -E "error:|\*\* ARCHIVE FAILED|requires a provisioning profile|does not support provisioning profiles|Sandbox:" /tmp/xcodebuild_logs/*.log | sort -u | head -60
+            exit $rc
+          fi
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
